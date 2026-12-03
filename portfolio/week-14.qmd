@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -18,8 +18,59 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Communication design
 
-{{< include ../includes/evidence-template.md >}}
+**Persons:** Saya (Fakhri) sebagai perancang dokumentasi uji coba, Koordinator Helpdesk sebagai peninjau operasional berwenang, perwakilan Tim Back-End sebagai peninjau keamanan, serta peserta kegiatan sebagai pembaca.  
+**Objective:** Menyusun panduan Tanya-Jawab (FAQ) resmi terkait kendala registrasi dan cek status mandiri secara ringkas dan akurat tanpa menyerahkan otoritas keputusan maupun privasi data anggota kepada AI.
+
+| Tugas | AI role | Human responsibility |
+|---|---|---|
+| Mengelompokkan 15 pertanyaan masuk yang sudah dianonimkan | *Pattern & clustering assistant* | Menghapus seluruh identitas (NIM/nama) sebelum input dan memeriksa ketepatan pengelompokan |
+| Menyusun draf awal jawaban FAQ | *Language drafting assistant* | Memastikan kesesuaian fakta teknis, nada komunikasi, dan batas kewenangan |
+| Menangani komplain peserta yang datanya belum sinkron | Tidak digunakan | Petugas meja bantuan memverifikasi identitas dan mengambil keputusan langsung |
+| Menyetujui penerbitan dokumen FAQ | Tidak digunakan | Koordinator Helpdesk dan Tim Back-End memberikan *approval* akhir |
+
+## Prompt dan output
+
+> “Kelompokkan 15 pertanyaan anonim peserta berikut ke dalam maksimal 4 kategori, lalu susun draf jawaban FAQ dalam bahasa Indonesia yang ringkas. Gunakan hanya fakta dari dokumen SOP terlampir. Jika jawaban tidak tercantum di SOP, tulis `[PERLU KONFIRMASI KOORDINATOR]`. Jangan menjanjikan waktu penyelesaian instan.”
+
+**Temuan pada Output AI:** Meskipun sudah dibatasi dengan *prompt*, output AI sempat menuliskan kalimat *"Data Anda dijamin 100% aman di server kami"* serta *"Status token diperbarui secara real-time setiap detik"*. Kedua klaim ini keliru karena pembaruan sinkronisasi berjalan berkala setiap 5 menit dan klaim jaminan keamanan absolut melampaui wewenang tim uji coba.
+
+## Human revision
+
+| Output AI | Revisi manusia | Alasan |
+|---|---|---|
+| “Status token diperbarui secara real-time setiap detik” | “Status disinkronkan secara berkala setiap 5 menit” | Akurasi teknis sesuai arsitektur sistem |
+| “Data Anda dijamin 100% aman di server kami” | “Laman ini tidak menyimpan riwayat pencarian dan hanya menampilkan indikator status umum” | Klaim faktual yang dapat diverifikasi dan sesuai batas otoritas |
+| “Hubungi sistem kami untuk aktivasi ulang” | “Silakan menuju Meja Bantuan B dengan membawa kartu identitas mahasiswa” | Kejelasan jalur eskalasi manusia (*human-in-the-loop*) |
+| Penjelasan teknis sepanjang 95 kata | Instruksi langkah praktis sepanjang 38 kata | Keterbacaan cepat bagi peserta di lokasi acara |
+
+Saat peninjauan akhir, Koordinator Helpdesk mengoreksi nomor meja layanan khusus dari Meja B menjadi Meja C. Saya memperbarui detail tersebut berdasarkan jadwal layout terbaru sebelum dokumen disetujui.
+
+## Privacy, authority, dan alasan berhenti
+
+- **Perlindungan Privasi:** Seluruh log pertanyaan peserta dibersihkan dari NIM, nama, maupun potongan nomor telepon sebelum diproses oleh AI.
+- **Batas Otoritas:** AI tidak diberi kewenangan untuk memutuskan kelayakan hak pilih/registrasi maupun menjawab sengketa data anggota.
+- **Alasan Tidak Menggunakan Lebih Banyak AI:** Saya memutuskan **tidak membangun chatbot AI generatif otomatis** untuk menjawab peserta secara langsung karena skala pertanyaan selama 3 jam acara masih dapat ditangani oleh FAQ statis + 2 petugas meja bantuan, serta kasus pengecualian (data pusat belum sinkron) memerlukan pemeriksaan empatik dan otoritas manusia secara langsung.
+- **Evidence:** Tersimpan berkas log *prompt*, keluaran mentah AI, tabel *change log* revisi manusia, dan persetujuan publikasi dari Koordinator Helpdesk.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Pembagian peran antara perancang, peninjau berwenang, dan batas alat bantu AI tegas |
+| Objective & State | 3 | Tujuan penyusunan FAQ dan jalur eskalasi kasus pengecualian terdefinisi jelas |
+| Repertoire, Language & AI | 4 | *Prompt*, koreksi halusinasi output AI, perlindungan privasi, dan alasan batas AI terdokumentasi |
+| Response & Adaptation | 4 | Koreksi nomor meja dari Koordinator langsung diintegrasikan sebelum rilis |
+| Agreement, Action & Relationship | 4 | Otoritas persetujuan tetap di tangan pengelola kegiatan dan hubungan kepercayaan terjaga |
+
+**Total: 19/20 — Lanjut.**
+
+::: assessor-only
+### Assessment dosen
+
+**Skor:** — / 20\
+**Evidence yang mendukung:** —\
+**Prioritas perbaikan:** —\
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

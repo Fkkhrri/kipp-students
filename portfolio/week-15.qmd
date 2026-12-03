@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -18,8 +18,62 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Person, character, dan performance plan
 
-{{< include ../includes/evidence-template.md >}}
+Saya memfasilitasi pertemuan evaluasi akhir bersama Ketua Umum Organisasi, Koordinator Helpdesk & Registrasi, perwakilan Tim Pengembang Back-End, dan Perwakilan Anggota untuk memutuskan kelanjutan sistem pencarian satu layar dan laman cek status mandiri setelah selesainya masa uji coba acara puncak.
+
+- **Character:** Fasilitator evaluasi dan pengembang prototipe mahasiswa; bukan pemilik kebijakan maupun pengelola infrastruktur permanen.
+- **Initial states:** Koordinator Helpdesk merasakan penurunan antrean tetapi khawatir beban pemeliharaan data; Tim Back-End menyetujui arsitektur *read-only* dengan batas keamanan ketat; Perwakilan Anggota menginginkan fitur kirim ulang token otomatis; Ketua Umum menunggu rekomendasi berbasis bukti.
+- **Objective:** Menghasilkan keputusan berbasis bukti lapangan—dilanjutkan dengan pengalihan kepemilikan resmi, dimodifikasi, atau dihentikan—lengkap dengan penanggung jawab (*owner*), batas risiko, catatan keberatan (*dissent*), dan jadwal peninjauan ulang.
+- **Plan:** Paparan ringkasan bukti 3 menit $\rightarrow$ verifikasi interpretasi bersama $\rightarrow$ diskusi opsi keberlanjutan $\rightarrow$ negosiasi kepemilikan (*ownership transition*) $\rightarrow$ penutupan dengan kesepakatan tertulis.
+
+## Evidence dan decisive adaptation
+
+Data uji coba acara puncak mencatat 64 akses laman cek status mandiri, penurunan median waktu layanan di meja verifikasi dari kisaran `3–4 menit` menjadi `35 detik`, terdapat 2 keterlambatan sinkronisasi akibat gangguan jaringan lokal selama 4 menit, dan **0 insiden kebocoran data pribadi**. Sampel berasal dari satu rangkaian acara organisasi tanpa kelompok kontrol eksperimental penuh.
+
+> **Saya (Fakhri):** “Data hasil uji coba mendukung penerapan permanen sistem ini beserta penambahan fitur kirim ulang token mandiri untuk seluruh kegiatan organisasi ke depan.”  
+> **Koordinator Helpdesk:** “Saya keberatan jika langsung ditambah fitur kirim ulang token mandiri tanpa penambahan staf. Dua kali gangguan sinkronisasi kemarin saja sudah membuat petugas kami kewalahan menangani komplain manual.”  
+> **Saya (Fakhri):** “Saya terlalu terburu-buru mengusulkan perluasan fitur otomatis. Apakah kendala utama tim Anda terletak pada tampilan pencariannya, atau pada siapa yang bertanggung jawab menangani antrean saat sinkronisasi jaringan terganggu?”  
+> **Koordinator Helpdesk:** “Pada kejelasan penanggung jawab (*owner*). Saat jaringan melambat, petugas meja depan yang menerima komplain peserta, tetapi kami tidak punya akses untuk mereset antrean sinkronisasi.”  
+> **Tim Back-End:** “Kami bersedia memegang *monitoring* teknis dan pemeliharaan skrip *read-only* untuk kegiatan besar berikutnya, asalkan fitur tetap dibatasi pada cek status tanpa pengiriman token otomatis dari sisi pengguna.”
+
+Saya segera menghentikan usulan ekspansi fitur kirim ulang token mandiri. Respons dari Koordinator Helpdesk dan Tim Back-End menunjukkan adanya ketidaksesuaian antara ambisi fitur dan kesiapan kepemilikan risiko operasional (*risk ownership*).
+
+## Outcome
+
+**Agreement:** Sistem pencarian satu layar dan laman cek status mandiri (*read-only*) disetujui untuk diadopsi sebagai standar operasional kegiatan besar organisasi; Tim Pengembang Back-End resmi mengambil alih kepemilikan (*owner*) pemeliharaan teknis dan *monitoring* jaringan; petugas meja bantuan dilengkapi tombol pengalihan manual (*fallback*) tanpa beban memperbaiki skrip; saya menyelesaikan tugas sebagai pengembang prototipe setelah menyerahkan dokumentasi teknis dan melakukan masa transisi selama 1 minggu.
+
+**Specific disagreement:** Perwakilan Anggota tetap mencatat keberatan spesifik (*dissent*) karena peserta yang salah memasukkan alamat email saat pendaftaran belum dapat memicu pengiriman ulang token secara mandiri. Fitur tersebut ditunda hingga tersedia mekanisme verifikasi berlapis dan pengujian keamanan oleh Tim Back-End, yang akan ditinjau kembali pada rapat evaluasi awal kepengurusan berikutnya.
+
+**Relationship outcome:** Koordinator Helpdesk menyatakan kekhawatirannya terkait beban petugas benar-benar diakomodasi dalam keputusan; Tim Back-End menerima batas kepemilikan teknis yang realistis; keberatan Perwakilan Anggota terdokumentasi resmi dalam notulensi tanpa dihapus demi konsensus semu.
+
+## Observer feedback dan replay
+
+Rekan pengamat (*observer*) mencatat bahwa adaptasi keputusan saya sudah tepat dan substantif, namun pada kalimat pembuka saya menggunakan frasa *"data mendukung penerapan permanen"* yang terlalu menyimpulkan kausalitas. Pada sesi latihan ulang (*replay*), kalimat pembuka tersebut diperbaiki menjadi: *"Data awal uji coba menunjukkan waktu verifikasi di meja layanan cenderung membaik, sementara dua kejadian keterlambatan jaringan membuka isu kejelasan penanggung jawab teknis. Mari kita uji interpretasi ini bersama sebelum menentukan batas kelanjutannya."*
+
+## AI critique dan reflection
+
+AI dimanfaatkan untuk menyusun tabulasi ringkasan metrik dan memeriksa kelengkapan catatan mitigasi risiko pada draf notulensi. Saat diuji, AI sempat menghasilkan rekomendasi *"lanjutkan perluasan seluruh fitur otomatis berdasarkan tingginya angka 64 kunjungan"*—rekomendasi tersebut saya tolak karena mengabaikan kendala kapasitas petugas dan batas keamanan data. Seluruh perhitungan angka diverifikasi manual dan transkrip rapat tidak diunggah ke layanan AI.
+
+**Refleksi lintas semester:** Pelajaran paling mendasar dari seluruh rangkaian portofolio KIPP ini adalah bahwa komunikasi interpersonal dan publik yang efektif tidak diukur dari seberapa persuasif kita memaksakan solusi awal, melainkan dari **kesediaan membiarkan respons dan batasan nyata lawan bicara mengoreksi asumsi, tujuan, hingga desain solusi kita sendiri**. Menyerahkan kepemilikan sistem kepada unit yang berwenang dan mundur dari peran operator merupakan bentuk tanggung jawab profesional agar solusi tetap berkelanjutan tanpa bergantung pada satu individu.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran, otoritas, dan transisi kepemilikan seluruh pemangku kepentingan terpetakan utuh |
+| Objective & State | 4 | Perbedaan *state*, ketidakpastian data, dan tujuan tiap pihak dikelola secara seimbang |
+| Repertoire, Language & AI | 4 | Penyajian bukti terukur, fasilitasi diskusi, *replay* koreksi bahasa, dan kritik batas AI lengkap |
+| Response & Adaptation | 4 | Keberatan Koordinator langsung menghentikan ekspansi fitur dan memperjelas *risk ownership* |
+| Agreement, Action & Relationship | 4 | Kesepakatan resmi, catatan *dissent*, masa transisi 1 minggu, dan jadwal evaluasi terdokumentasi |
+
+**Total: 20/20 — Lanjut.** Penilaian diri ini didukung oleh ketersediaan notulensi rapat, log metrik uji coba, dokumentasi revisi, serta catatan refleksi yang terverifikasi.
+
+::: assessor-only
+### Assessment dosen
+
+**Skor:** — / 20\
+**Evidence yang mendukung:** —\
+**Prioritas perbaikan:** —\
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

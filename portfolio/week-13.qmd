@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -18,8 +18,58 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Public character, target, dan objective
 
-{{< include ../includes/evidence-template.md >}}
+Saya hadir sebagai **kontributor mahasiswa (*student developer & facilitator*)**, bukan juru bicara resmi Badan Pengurus Harian (BPH) organisasi maupun pengelola sistem TI kampus. Target publiknya adalah seluruh anggota organisasi yang akan mengikuti registrasi ulang kegiatan. Objective-nya adalah membimbing anggota memeriksa status aktivasi secara mandiri sebelum datang ke lokasi, sekaligus menegaskan bahwa halaman cek status tersebut merupakan instrumen uji coba terbatas, bukan pengganti resmi verifikasi meja bantuan.
+
+**TAIDA map:**
+- **Target:** Peserta registrasi ulang kegiatan organisasi.
+- **Attention:** Antrean panjang dan kebingungan status aktivasi token sebelum menuju meja registrasi.
+- **Interest:** Tampilan cek status mandiri berbasis 2 parameter (NIM + 4 digit nomor HP) tanpa perlu mengantre.
+- **Desire:** Kepastian kesiapan data sebelum tiba di lokasi acara.
+- **Action:** Membuka tautan cek status mandiri sebelum datang dan mengisi formulir umpan balik singkat jika menemukan kendala.
+
+## Public artifact
+
+Salinan teks infografis/carousel tiga panel yang dipublikasikan melalui kanal informasi peserta (disertai persetujuan Koordinator Helpdesk):
+
+> **Panel 1:** “Mau registrasi ulang, tapi belum yakin status aktivasi akun/tokenmu sudah siap?”  
+> **Panel 2:** “Gunakan Laman Cek Status Mandiri (Uji Coba Terbatas, 18–20 November). Masukkan NIM + 4 digit terakhir nomor HP terdaftar. Data disinkronkan secara berkala tiap 5 menit dari rekap panitia.”  
+> **Panel 3:** “Cek status sebelum tiba di lokasi. Untuk kendala data belum sinkron atau pengiriman ulang token, silakan langsung menuju Meja Bantuan B. Kirim masukan tanpa nama melalui tautan feedback.”
+
+**Sumber evidence:** Dicantumkan pada takarir (*caption*) publikasi, merujuk pada rekapitulasi waktu layanan uji coba sesi sebelumnya (20 sampel reguler) dan dokumen SOP alur registrasi panitia. Tidak ada data pribadi, NIM asli, maupun tangkapan layar identitas anggota yang ditampilkan.
+
+## Context-collapse dan reputation check
+
+Karena infografis diunggah di kanal publik yang dapat diteruskan ke luar lingkungan panitia (termasuk pihak kemahasiswaan atau peserta eksternal), saya menghapus kalimat draf awal *"sistem registrasi lama sering membuat antrean menumpuk dan lambat"* yang berisiko merusak reputasi tim panitia sebelumnya tanpa data komparatif yang adil. Saya juga menambahkan label keterangan eksplisit **"Inisiatif Uji Coba Mahasiswa — Terverifikasi Koordinator Helpdesk"** agar tidak disalahartikan sebagai pengumuman kebijakan permanen institusi.
+
+## Response dan correction
+
+Komentar publik pertama di kanal informasi menanyakan: *"Kalau status di laman cek mandiri sudah tertulis 'Aktif', apakah berarti saya bisa langsung masuk ruangan tanpa lewat meja verifikasi fisik?"* Kalimat pada draf awal Panel 3 memang kurang tegas membedakan cek kesiapan data dengan verifikasi kehadiran fisik. 
+
+Saya segera memperbarui teks Panel 3 dari *"Cek status sebelum tiba di lokasi"* menjadi *"Cek kesiapan data sebelum tiba di lokasi; verifikasi kehadiran fisik tetap dilakukan di Meja Registrasi"* dan mencatat riwayat pembaruan tersebut pada takarir.
+
+**Evidence response:** Tercatat 64 kunjungan pengecekan status mandiri, 15 isian formulir umpan balik anonim, dan 1 log koreksi publikasi (*correction log*). Angka kunjungan tersebut dilaporkan sebagai indikator keterpakaian alat bantu, bukan diklaim sebagai bukti mutlak selesainya seluruh masalah antrean.
+
+AI digunakan untuk menyusun draf teks alternatif aksesibilitas (*alt-text*) bagi pembaca layar dan memeriksa apakah ada kalimat yang mengandung janji absolut. Seluruh hasil pemeriksaan diverifikasi ulang secara manual sebelum diunggah.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Posisi sebagai kontributor uji coba dibedakan tegas dari juru bicara resmi organisasi |
+| Objective & State | 3 | TAIDA map dan batas fungsi cek status dinyatakan dengan jelas |
+| Repertoire, Language & AI | 4 | Artifact 3 panel, sumber evidence, alt-text, dan audit klaim absolut lengkap |
+| Response & Adaptation | 4 | Pertanyaan peserta langsung menghasilkan revisi teks Panel 3 dan catatan koreksi |
+| Agreement, Action & Relationship | 3 | Alur tindakan jelas; reputasi panitia dan batas fungsi alat bantu terjaga |
+
+**Total: 18/20 — Lanjut.**
+
+::: assessor-only
+### Assessment dosen
+
+**Skor:** — / 20\
+**Evidence yang mendukung:** —\
+**Prioritas perbaikan:** —\
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
