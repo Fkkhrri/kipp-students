@@ -1146,62 +1146,51 @@
     "href": "portfolio/week-14.html#evidence-wajib",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#konteks-performance",
-    "href": "portfolio/week-14.html#konteks-performance",
+    "objectID": "portfolio/week-14.html#communication-design",
+    "href": "portfolio/week-14.html#communication-design",
     "title": "AI-Mediated Communication Design",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Communication design",
+    "text": "Communication design\nPersons: Saya (Fakhri) sebagai perancang dokumentasi uji coba, Koordinator Helpdesk sebagai peninjau operasional berwenang, perwakilan Tim Back-End sebagai peninjau keamanan, serta peserta kegiatan sebagai pembaca.\nObjective: Menyusun panduan Tanya-Jawab (FAQ) resmi terkait kendala registrasi dan cek status mandiri secara ringkas dan akurat tanpa menyerahkan otoritas keputusan maupun privasi data anggota kepada AI.\n\n\n\n\n\n\n\n\nTugas\nAI role\nHuman responsibility\n\n\n\n\nMengelompokkan 15 pertanyaan masuk yang sudah dianonimkan\nPattern & clustering assistant\nMenghapus seluruh identitas (NIM/nama) sebelum input dan memeriksa ketepatan pengelompokan\n\n\nMenyusun draf awal jawaban FAQ\nLanguage drafting assistant\nMemastikan kesesuaian fakta teknis, nada komunikasi, dan batas kewenangan\n\n\nMenangani komplain peserta yang datanya belum sinkron\nTidak digunakan\nPetugas meja bantuan memverifikasi identitas dan mengambil keputusan langsung\n\n\nMenyetujui penerbitan dokumen FAQ\nTidak digunakan\nKoordinator Helpdesk dan Tim Back-End memberikan approval akhir",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#prompt-dan-output",
+    "href": "portfolio/week-14.html#prompt-dan-output",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Prompt dan output",
+    "text": "Prompt dan output\n\n“Kelompokkan 15 pertanyaan anonim peserta berikut ke dalam maksimal 4 kategori, lalu susun draf jawaban FAQ dalam bahasa Indonesia yang ringkas. Gunakan hanya fakta dari dokumen SOP terlampir. Jika jawaban tidak tercantum di SOP, tulis [PERLU KONFIRMASI KOORDINATOR]. Jangan menjanjikan waktu penyelesaian instan.”\n\nTemuan pada Output AI: Meskipun sudah dibatasi dengan prompt, output AI sempat menuliskan kalimat “Data Anda dijamin 100% aman di server kami” serta “Status token diperbarui secara real-time setiap detik”. Kedua klaim ini keliru karena pembaruan sinkronisasi berjalan berkala setiap 5 menit dan klaim jaminan keamanan absolut melampaui wewenang tim uji coba.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#analisis-komunikasi",
-    "href": "portfolio/week-14.html#analisis-komunikasi",
+    "objectID": "portfolio/week-14.html#human-revision",
+    "href": "portfolio/week-14.html#human-revision",
     "title": "AI-Mediated Communication Design",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Human revision",
+    "text": "Human revision\n\n\n\n\n\n\n\n\nOutput AI\nRevisi manusia\nAlasan\n\n\n\n\n“Status token diperbarui secara real-time setiap detik”\n“Status disinkronkan secara berkala setiap 5 menit”\nAkurasi teknis sesuai arsitektur sistem\n\n\n“Data Anda dijamin 100% aman di server kami”\n“Laman ini tidak menyimpan riwayat pencarian dan hanya menampilkan indikator status umum”\nKlaim faktual yang dapat diverifikasi dan sesuai batas otoritas\n\n\n“Hubungi sistem kami untuk aktivasi ulang”\n“Silakan menuju Meja Bantuan B dengan membawa kartu identitas mahasiswa”\nKejelasan jalur eskalasi manusia (human-in-the-loop)\n\n\nPenjelasan teknis sepanjang 95 kata\nInstruksi langkah praktis sepanjang 38 kata\nKeterbacaan cepat bagi peserta di lokasi acara\n\n\n\nSaat peninjauan akhir, Koordinator Helpdesk mengoreksi nomor meja layanan khusus dari Meja B menjadi Meja C. Saya memperbarui detail tersebut berdasarkan jadwal layout terbaru sebelum dokumen disetujui.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#penggunaan-ai",
-    "href": "portfolio/week-14.html#penggunaan-ai",
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
+    "href": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
     "title": "AI-Mediated Communication Design",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "title": "AI-Mediated Communication Design",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Privacy, authority, dan alasan berhenti",
+    "text": "Privacy, authority, dan alasan berhenti\n\nPerlindungan Privasi: Seluruh log pertanyaan peserta dibersihkan dari NIM, nama, maupun potongan nomor telepon sebelum diproses oleh AI.\nBatas Otoritas: AI tidak diberi kewenangan untuk memutuskan kelayakan hak pilih/registrasi maupun menjawab sengketa data anggota.\nAlasan Tidak Menggunakan Lebih Banyak AI: Saya memutuskan tidak membangun chatbot AI generatif otomatis untuk menjawab peserta secara langsung karena skala pertanyaan selama 3 jam acara masih dapat ditangani oleh FAQ statis + 2 petugas meja bantuan, serta kasus pengecualian (data pusat belum sinkron) memerlukan pemeriksaan empatik dan otoritas manusia secara langsung.\nEvidence: Tersimpan berkas log prompt, keluaran mentah AI, tabel change log revisi manusia, dan persetujuan publikasi dari Koordinator Helpdesk.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1201,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPembagian peran antara perancang, peninjau berwenang, dan batas alat bantu AI tegas\n\n\nObjective & State\n3\nTujuan penyusunan FAQ dan jalur eskalasi kasus pengecualian terdefinisi jelas\n\n\nRepertoire, Language & AI\n4\nPrompt, koreksi halusinasi output AI, perlindungan privasi, dan alasan batas AI terdokumentasi\n\n\nResponse & Adaptation\n4\nKoreksi nomor meja dari Koordinator langsung diintegrasikan sebelum rilis\n\n\nAgreement, Action & Relationship\n4\nOtoritas persetujuan tetap di tangan pengelola kegiatan dan hubungan kepercayaan terjaga\n\n\n\nTotal: 19/20 — Lanjut.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -6682,62 +6671,51 @@
     "href": "portfolio/week-13.html#evidence-wajib",
     "title": "Public Contribution Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 13 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#konteks-performance",
-    "href": "portfolio/week-13.html#konteks-performance",
+    "objectID": "portfolio/week-13.html#public-character-target-dan-objective",
+    "href": "portfolio/week-13.html#public-character-target-dan-objective",
     "title": "Public Contribution Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Public character, target, dan objective",
+    "text": "Public character, target, dan objective\nSaya hadir sebagai kontributor mahasiswa (student developer & facilitator), bukan juru bicara resmi Badan Pengurus Harian (BPH) organisasi maupun pengelola sistem TI kampus. Target publiknya adalah seluruh anggota organisasi yang akan mengikuti registrasi ulang kegiatan. Objective-nya adalah membimbing anggota memeriksa status aktivasi secara mandiri sebelum datang ke lokasi, sekaligus menegaskan bahwa halaman cek status tersebut merupakan instrumen uji coba terbatas, bukan pengganti resmi verifikasi meja bantuan.\nTAIDA map: - Target: Peserta registrasi ulang kegiatan organisasi. - Attention: Antrean panjang dan kebingungan status aktivasi token sebelum menuju meja registrasi. - Interest: Tampilan cek status mandiri berbasis 2 parameter (NIM + 4 digit nomor HP) tanpa perlu mengantre. - Desire: Kepastian kesiapan data sebelum tiba di lokasi acara. - Action: Membuka tautan cek status mandiri sebelum datang dan mengisi formulir umpan balik singkat jika menemukan kendala.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence",
-    "href": "portfolio/week-13.html#evidence",
+    "objectID": "portfolio/week-13.html#public-artifact",
+    "href": "portfolio/week-13.html#public-artifact",
     "title": "Public Contribution Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Public artifact",
+    "text": "Public artifact\nSalinan teks infografis/carousel tiga panel yang dipublikasikan melalui kanal informasi peserta (disertai persetujuan Koordinator Helpdesk):\n\nPanel 1: “Mau registrasi ulang, tapi belum yakin status aktivasi akun/tokenmu sudah siap?”\nPanel 2: “Gunakan Laman Cek Status Mandiri (Uji Coba Terbatas, 18–20 November). Masukkan NIM + 4 digit terakhir nomor HP terdaftar. Data disinkronkan secara berkala tiap 5 menit dari rekap panitia.”\nPanel 3: “Cek status sebelum tiba di lokasi. Untuk kendala data belum sinkron atau pengiriman ulang token, silakan langsung menuju Meja Bantuan B. Kirim masukan tanpa nama melalui tautan feedback.”\n\nSumber evidence: Dicantumkan pada takarir (caption) publikasi, merujuk pada rekapitulasi waktu layanan uji coba sesi sebelumnya (20 sampel reguler) dan dokumen SOP alur registrasi panitia. Tidak ada data pribadi, NIM asli, maupun tangkapan layar identitas anggota yang ditampilkan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#analisis-komunikasi",
-    "href": "portfolio/week-13.html#analisis-komunikasi",
+    "objectID": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "href": "portfolio/week-13.html#context-collapse-dan-reputation-check",
     "title": "Public Contribution Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Context-collapse dan reputation check",
+    "text": "Context-collapse dan reputation check\nKarena infografis diunggah di kanal publik yang dapat diteruskan ke luar lingkungan panitia (termasuk pihak kemahasiswaan atau peserta eksternal), saya menghapus kalimat draf awal “sistem registrasi lama sering membuat antrean menumpuk dan lambat” yang berisiko merusak reputasi tim panitia sebelumnya tanpa data komparatif yang adil. Saya juga menambahkan label keterangan eksplisit “Inisiatif Uji Coba Mahasiswa — Terverifikasi Koordinator Helpdesk” agar tidak disalahartikan sebagai pengumuman kebijakan permanen institusi.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#penggunaan-ai",
-    "href": "portfolio/week-13.html#penggunaan-ai",
+    "objectID": "portfolio/week-13.html#response-dan-correction",
+    "href": "portfolio/week-13.html#response-dan-correction",
     "title": "Public Contribution Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "Public Contribution Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
-    "title": "Public Contribution Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Response dan correction",
+    "text": "Response dan correction\nKomentar publik pertama di kanal informasi menanyakan: “Kalau status di laman cek mandiri sudah tertulis ‘Aktif’, apakah berarti saya bisa langsung masuk ruangan tanpa lewat meja verifikasi fisik?” Kalimat pada draf awal Panel 3 memang kurang tegas membedakan cek kesiapan data dengan verifikasi kehadiran fisik.\nSaya segera memperbarui teks Panel 3 dari “Cek status sebelum tiba di lokasi” menjadi “Cek kesiapan data sebelum tiba di lokasi; verifikasi kehadiran fisik tetap dilakukan di Meja Registrasi” dan mencatat riwayat pembaruan tersebut pada takarir.\nEvidence response: Tercatat 64 kunjungan pengecekan status mandiri, 15 isian formulir umpan balik anonim, dan 1 log koreksi publikasi (correction log). Angka kunjungan tersebut dilaporkan sebagai indikator keterpakaian alat bantu, bukan diklaim sebagai bukti mutlak selesainya seluruh masalah antrean.\nAI digunakan untuk menyusun draf teks alternatif aksesibilitas (alt-text) bagi pembaca layar dan memeriksa apakah ada kalimat yang mengandung janji absolut. Seluruh hasil pemeriksaan diverifikasi ulang secara manual sebelum diunggah.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6748,7 +6726,7 @@
     "href": "portfolio/week-13.html#self-assessment",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPosisi sebagai kontributor uji coba dibedakan tegas dari juru bicara resmi organisasi\n\n\nObjective & State\n3\nTAIDA map dan batas fungsi cek status dinyatakan dengan jelas\n\n\nRepertoire, Language & AI\n4\nArtifact 3 panel, sumber evidence, alt-text, dan audit klaim absolut lengkap\n\n\nResponse & Adaptation\n4\nPertanyaan peserta langsung menghasilkan revisi teks Panel 3 dan catatan koreksi\n\n\nAgreement, Action & Relationship\n3\nAlur tindakan jelas; reputasi panitia dan batas fungsi alat bantu terjaga\n\n\n\nTotal: 18/20 — Lanjut.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6781,62 +6759,62 @@
     "href": "portfolio/week-15.html#evidence-wajib",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#konteks-performance",
-    "href": "portfolio/week-15.html#konteks-performance",
+    "objectID": "portfolio/week-15.html#person-character-dan-performance-plan",
+    "href": "portfolio/week-15.html#person-character-dan-performance-plan",
     "title": "Capstone Performance Portfolio",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Person, character, dan performance plan",
+    "text": "Person, character, dan performance plan\nSaya memfasilitasi pertemuan evaluasi akhir bersama Ketua Umum Organisasi, Koordinator Helpdesk & Registrasi, perwakilan Tim Pengembang Back-End, dan Perwakilan Anggota untuk memutuskan kelanjutan sistem pencarian satu layar dan laman cek status mandiri setelah selesainya masa uji coba acara puncak.\n\nCharacter: Fasilitator evaluasi dan pengembang prototipe mahasiswa; bukan pemilik kebijakan maupun pengelola infrastruktur permanen.\nInitial states: Koordinator Helpdesk merasakan penurunan antrean tetapi khawatir beban pemeliharaan data; Tim Back-End menyetujui arsitektur read-only dengan batas keamanan ketat; Perwakilan Anggota menginginkan fitur kirim ulang token otomatis; Ketua Umum menunggu rekomendasi berbasis bukti.\nObjective: Menghasilkan keputusan berbasis bukti lapangan—dilanjutkan dengan pengalihan kepemilikan resmi, dimodifikasi, atau dihentikan—lengkap dengan penanggung jawab (owner), batas risiko, catatan keberatan (dissent), dan jadwal peninjauan ulang.\nPlan: Paparan ringkasan bukti 3 menit \\(\\rightarrow\\) verifikasi interpretasi bersama \\(\\rightarrow\\) diskusi opsi keberlanjutan \\(\\rightarrow\\) negosiasi kepemilikan (ownership transition) \\(\\rightarrow\\) penutupan dengan kesepakatan tertulis.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#evidence",
-    "href": "portfolio/week-15.html#evidence",
+    "objectID": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "href": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
     "title": "Capstone Performance Portfolio",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Evidence dan decisive adaptation",
+    "text": "Evidence dan decisive adaptation\nData uji coba acara puncak mencatat 64 akses laman cek status mandiri, penurunan median waktu layanan di meja verifikasi dari kisaran 3–4 menit menjadi 35 detik, terdapat 2 keterlambatan sinkronisasi akibat gangguan jaringan lokal selama 4 menit, dan 0 insiden kebocoran data pribadi. Sampel berasal dari satu rangkaian acara organisasi tanpa kelompok kontrol eksperimental penuh.\n\nSaya (Fakhri): “Data hasil uji coba mendukung penerapan permanen sistem ini beserta penambahan fitur kirim ulang token mandiri untuk seluruh kegiatan organisasi ke depan.”\nKoordinator Helpdesk: “Saya keberatan jika langsung ditambah fitur kirim ulang token mandiri tanpa penambahan staf. Dua kali gangguan sinkronisasi kemarin saja sudah membuat petugas kami kewalahan menangani komplain manual.”\nSaya (Fakhri): “Saya terlalu terburu-buru mengusulkan perluasan fitur otomatis. Apakah kendala utama tim Anda terletak pada tampilan pencariannya, atau pada siapa yang bertanggung jawab menangani antrean saat sinkronisasi jaringan terganggu?”\nKoordinator Helpdesk: “Pada kejelasan penanggung jawab (owner). Saat jaringan melambat, petugas meja depan yang menerima komplain peserta, tetapi kami tidak punya akses untuk mereset antrean sinkronisasi.”\nTim Back-End: “Kami bersedia memegang monitoring teknis dan pemeliharaan skrip read-only untuk kegiatan besar berikutnya, asalkan fitur tetap dibatasi pada cek status tanpa pengiriman token otomatis dari sisi pengguna.”\n\nSaya segera menghentikan usulan ekspansi fitur kirim ulang token mandiri. Respons dari Koordinator Helpdesk dan Tim Back-End menunjukkan adanya ketidaksesuaian antara ambisi fitur dan kesiapan kepemilikan risiko operasional (risk ownership).",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#analisis-komunikasi",
-    "href": "portfolio/week-15.html#analisis-komunikasi",
+    "objectID": "portfolio/week-15.html#outcome",
+    "href": "portfolio/week-15.html#outcome",
     "title": "Capstone Performance Portfolio",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Outcome",
+    "text": "Outcome\nAgreement: Sistem pencarian satu layar dan laman cek status mandiri (read-only) disetujui untuk diadopsi sebagai standar operasional kegiatan besar organisasi; Tim Pengembang Back-End resmi mengambil alih kepemilikan (owner) pemeliharaan teknis dan monitoring jaringan; petugas meja bantuan dilengkapi tombol pengalihan manual (fallback) tanpa beban memperbaiki skrip; saya menyelesaikan tugas sebagai pengembang prototipe setelah menyerahkan dokumentasi teknis dan melakukan masa transisi selama 1 minggu.\nSpecific disagreement: Perwakilan Anggota tetap mencatat keberatan spesifik (dissent) karena peserta yang salah memasukkan alamat email saat pendaftaran belum dapat memicu pengiriman ulang token secara mandiri. Fitur tersebut ditunda hingga tersedia mekanisme verifikasi berlapis dan pengujian keamanan oleh Tim Back-End, yang akan ditinjau kembali pada rapat evaluasi awal kepengurusan berikutnya.\nRelationship outcome: Koordinator Helpdesk menyatakan kekhawatirannya terkait beban petugas benar-benar diakomodasi dalam keputusan; Tim Back-End menerima batas kepemilikan teknis yang realistis; keberatan Perwakilan Anggota terdokumentasi resmi dalam notulensi tanpa dihapus demi konsensus semu.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#penggunaan-ai",
-    "href": "portfolio/week-15.html#penggunaan-ai",
+    "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "href": "portfolio/week-15.html#observer-feedback-dan-replay",
     "title": "Capstone Performance Portfolio",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "Observer feedback dan replay",
+    "text": "Observer feedback dan replay\nRekan pengamat (observer) mencatat bahwa adaptasi keputusan saya sudah tepat dan substantif, namun pada kalimat pembuka saya menggunakan frasa “data mendukung penerapan permanen” yang terlalu menyimpulkan kausalitas. Pada sesi latihan ulang (replay), kalimat pembuka tersebut diperbaiki menjadi: “Data awal uji coba menunjukkan waktu verifikasi di meja layanan cenderung membaik, sementara dua kejadian keterlambatan jaringan membuka isu kejelasan penanggung jawab teknis. Mari kita uji interpretasi ini bersama sebelum menentukan batas kelanjutannya.”",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "href": "portfolio/week-15.html#ai-critique-dan-reflection",
     "title": "Capstone Performance Portfolio",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "AI critique dan reflection",
+    "text": "AI critique dan reflection\nAI dimanfaatkan untuk menyusun tabulasi ringkasan metrik dan memeriksa kelengkapan catatan mitigasi risiko pada draf notulensi. Saat diuji, AI sempat menghasilkan rekomendasi “lanjutkan perluasan seluruh fitur otomatis berdasarkan tingginya angka 64 kunjungan”—rekomendasi tersebut saya tolak karena mengabaikan kendala kapasitas petugas dan batas keamanan data. Seluruh perhitungan angka diverifikasi manual dan transkrip rapat tidak diunggah ke layanan AI.\nRefleksi lintas semester: Pelajaran paling mendasar dari seluruh rangkaian portofolio KIPP ini adalah bahwa komunikasi interpersonal dan publik yang efektif tidak diukur dari seberapa persuasif kita memaksakan solusi awal, melainkan dari kesediaan membiarkan respons dan batasan nyata lawan bicara mengoreksi asumsi, tujuan, hingga desain solusi kita sendiri. Menyerahkan kepemilikan sistem kepada unit yang berwenang dan mundur dari peran operator merupakan bentuk tanggung jawab profesional agar solusi tetap berkelanjutan tanpa bergantung pada satu individu.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6847,7 +6825,7 @@
     "href": "portfolio/week-15.html#self-assessment",
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPeran, otoritas, dan transisi kepemilikan seluruh pemangku kepentingan terpetakan utuh\n\n\nObjective & State\n4\nPerbedaan state, ketidakpastian data, dan tujuan tiap pihak dikelola secara seimbang\n\n\nRepertoire, Language & AI\n4\nPenyajian bukti terukur, fasilitasi diskusi, replay koreksi bahasa, dan kritik batas AI lengkap\n\n\nResponse & Adaptation\n4\nKeberatan Koordinator langsung menghentikan ekspansi fitur dan memperjelas risk ownership\n\n\nAgreement, Action & Relationship\n4\nKesepakatan resmi, catatan dissent, masa transisi 1 minggu, dan jadwal evaluasi terdokumentasi\n\n\n\nTotal: 20/20 — Lanjut. Penilaian diri ini didukung oleh ketersediaan notulensi rapat, log metrik uji coba, dokumentasi revisi, serta catatan refleksi yang terverifikasi.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"

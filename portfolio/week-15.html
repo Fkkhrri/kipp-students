@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1135b9d15fd39af0c432f656076e9951.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,6 +79,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -272,11 +301,11 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
+  <li><a href="#person-character-dan-performance-plan" id="toc-person-character-dan-performance-plan" class="nav-link" data-scroll-target="#person-character-dan-performance-plan">Person, character, dan performance plan</a></li>
+  <li><a href="#evidence-dan-decisive-adaptation" id="toc-evidence-dan-decisive-adaptation" class="nav-link" data-scroll-target="#evidence-dan-decisive-adaptation">Evidence dan decisive adaptation</a></li>
+  <li><a href="#outcome" id="toc-outcome" class="nav-link" data-scroll-target="#outcome">Outcome</a></li>
+  <li><a href="#observer-feedback-dan-replay" id="toc-observer-feedback-dan-replay" class="nav-link" data-scroll-target="#observer-feedback-dan-replay">Observer feedback dan replay</a></li>
+  <li><a href="#ai-critique-dan-reflection" id="toc-ai-critique-dan-reflection" class="nav-link" data-scroll-target="#ai-critique-dan-reflection">AI critique dan reflection</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
@@ -326,125 +355,88 @@ ul.task-list li input[type="checkbox"] {
 <li>Rekaman/transcript, observer feedback, serta decisive adaptation.</li>
 <li>Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-15.html">Buka contoh fiktif Minggu 15</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
 </section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
-</section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
-</section>
-<section id="analisis-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Elemen</th>
-<th>Evidence dan analisis</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-<tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<section id="person-character-dan-performance-plan" class="level2">
+<h2 class="anchored" data-anchor-id="person-character-dan-performance-plan">Person, character, dan performance plan</h2>
+<p>Saya memfasilitasi pertemuan evaluasi akhir bersama Ketua Umum Organisasi, Koordinator Helpdesk &amp; Registrasi, perwakilan Tim Pengembang Back-End, dan Perwakilan Anggota untuk memutuskan kelanjutan sistem pencarian satu layar dan laman cek status mandiri setelah selesainya masa uji coba acara puncak.</p>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Character:</strong> Fasilitator evaluasi dan pengembang prototipe mahasiswa; bukan pemilik kebijakan maupun pengelola infrastruktur permanen.</li>
+<li><strong>Initial states:</strong> Koordinator Helpdesk merasakan penurunan antrean tetapi khawatir beban pemeliharaan data; Tim Back-End menyetujui arsitektur <em>read-only</em> dengan batas keamanan ketat; Perwakilan Anggota menginginkan fitur kirim ulang token otomatis; Ketua Umum menunggu rekomendasi berbasis bukti.</li>
+<li><strong>Objective:</strong> Menghasilkan keputusan berbasis bukti lapangan—dilanjutkan dengan pengalihan kepemilikan resmi, dimodifikasi, atau dihentikan—lengkap dengan penanggung jawab (<em>owner</em>), batas risiko, catatan keberatan (<em>dissent</em>), dan jadwal peninjauan ulang.</li>
+<li><strong>Plan:</strong> Paparan ringkasan bukti 3 menit <span class="math inline">\(\rightarrow\)</span> verifikasi interpretasi bersama <span class="math inline">\(\rightarrow\)</span> diskusi opsi keberlanjutan <span class="math inline">\(\rightarrow\)</span> negosiasi kepemilikan (<em>ownership transition</em>) <span class="math inline">\(\rightarrow\)</span> penutupan dengan kesepakatan tertulis.</li>
 </ul>
 </section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<section id="evidence-dan-decisive-adaptation" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-dan-decisive-adaptation">Evidence dan decisive adaptation</h2>
+<p>Data uji coba acara puncak mencatat 64 akses laman cek status mandiri, penurunan median waktu layanan di meja verifikasi dari kisaran <code>3–4 menit</code> menjadi <code>35 detik</code>, terdapat 2 keterlambatan sinkronisasi akibat gangguan jaringan lokal selama 4 menit, dan <strong>0 insiden kebocoran data pribadi</strong>. Sampel berasal dari satu rangkaian acara organisasi tanpa kelompok kontrol eksperimental penuh.</p>
+<blockquote class="blockquote">
+<p><strong>Saya (Fakhri):</strong> “Data hasil uji coba mendukung penerapan permanen sistem ini beserta penambahan fitur kirim ulang token mandiri untuk seluruh kegiatan organisasi ke depan.”<br>
+<strong>Koordinator Helpdesk:</strong> “Saya keberatan jika langsung ditambah fitur kirim ulang token mandiri tanpa penambahan staf. Dua kali gangguan sinkronisasi kemarin saja sudah membuat petugas kami kewalahan menangani komplain manual.”<br>
+<strong>Saya (Fakhri):</strong> “Saya terlalu terburu-buru mengusulkan perluasan fitur otomatis. Apakah kendala utama tim Anda terletak pada tampilan pencariannya, atau pada siapa yang bertanggung jawab menangani antrean saat sinkronisasi jaringan terganggu?”<br>
+<strong>Koordinator Helpdesk:</strong> “Pada kejelasan penanggung jawab (<em>owner</em>). Saat jaringan melambat, petugas meja depan yang menerima komplain peserta, tetapi kami tidak punya akses untuk mereset antrean sinkronisasi.”<br>
+<strong>Tim Back-End:</strong> “Kami bersedia memegang <em>monitoring</em> teknis dan pemeliharaan skrip <em>read-only</em> untuk kegiatan besar berikutnya, asalkan fitur tetap dibatasi pada cek status tanpa pengiriman token otomatis dari sisi pengguna.”</p>
+</blockquote>
+<p>Saya segera menghentikan usulan ekspansi fitur kirim ulang token mandiri. Respons dari Koordinator Helpdesk dan Tim Back-End menunjukkan adanya ketidaksesuaian antara ambisi fitur dan kesiapan kepemilikan risiko operasional (<em>risk ownership</em>).</p>
+</section>
+<section id="outcome" class="level2">
+<h2 class="anchored" data-anchor-id="outcome">Outcome</h2>
+<p><strong>Agreement:</strong> Sistem pencarian satu layar dan laman cek status mandiri (<em>read-only</em>) disetujui untuk diadopsi sebagai standar operasional kegiatan besar organisasi; Tim Pengembang Back-End resmi mengambil alih kepemilikan (<em>owner</em>) pemeliharaan teknis dan <em>monitoring</em> jaringan; petugas meja bantuan dilengkapi tombol pengalihan manual (<em>fallback</em>) tanpa beban memperbaiki skrip; saya menyelesaikan tugas sebagai pengembang prototipe setelah menyerahkan dokumentasi teknis dan melakukan masa transisi selama 1 minggu.</p>
+<p><strong>Specific disagreement:</strong> Perwakilan Anggota tetap mencatat keberatan spesifik (<em>dissent</em>) karena peserta yang salah memasukkan alamat email saat pendaftaran belum dapat memicu pengiriman ulang token secara mandiri. Fitur tersebut ditunda hingga tersedia mekanisme verifikasi berlapis dan pengujian keamanan oleh Tim Back-End, yang akan ditinjau kembali pada rapat evaluasi awal kepengurusan berikutnya.</p>
+<p><strong>Relationship outcome:</strong> Koordinator Helpdesk menyatakan kekhawatirannya terkait beban petugas benar-benar diakomodasi dalam keputusan; Tim Back-End menerima batas kepemilikan teknis yang realistis; keberatan Perwakilan Anggota terdokumentasi resmi dalam notulensi tanpa dihapus demi konsensus semu.</p>
+</section>
+<section id="observer-feedback-dan-replay" class="level2">
+<h2 class="anchored" data-anchor-id="observer-feedback-dan-replay">Observer feedback dan replay</h2>
+<p>Rekan pengamat (<em>observer</em>) mencatat bahwa adaptasi keputusan saya sudah tepat dan substantif, namun pada kalimat pembuka saya menggunakan frasa <em>“data mendukung penerapan permanen”</em> yang terlalu menyimpulkan kausalitas. Pada sesi latihan ulang (<em>replay</em>), kalimat pembuka tersebut diperbaiki menjadi: <em>“Data awal uji coba menunjukkan waktu verifikasi di meja layanan cenderung membaik, sementara dua kejadian keterlambatan jaringan membuka isu kejelasan penanggung jawab teknis. Mari kita uji interpretasi ini bersama sebelum menentukan batas kelanjutannya.”</em></p>
+</section>
+<section id="ai-critique-dan-reflection" class="level2">
+<h2 class="anchored" data-anchor-id="ai-critique-dan-reflection">AI critique dan reflection</h2>
+<p>AI dimanfaatkan untuk menyusun tabulasi ringkasan metrik dan memeriksa kelengkapan catatan mitigasi risiko pada draf notulensi. Saat diuji, AI sempat menghasilkan rekomendasi <em>“lanjutkan perluasan seluruh fitur otomatis berdasarkan tingginya angka 64 kunjungan”</em>—rekomendasi tersebut saya tolak karena mengabaikan kendala kapasitas petugas dan batas keamanan data. Seluruh perhitungan angka diverifikasi manual dan transkrip rapat tidak diunggah ke layanan AI.</p>
+<p><strong>Refleksi lintas semester:</strong> Pelajaran paling mendasar dari seluruh rangkaian portofolio KIPP ini adalah bahwa komunikasi interpersonal dan publik yang efektif tidak diukur dari seberapa persuasif kita memaksakan solusi awal, melainkan dari <strong>kesediaan membiarkan respons dan batasan nyata lawan bicara mengoreksi asumsi, tujuan, hingga desain solusi kita sendiri</strong>. Menyerahkan kepemilikan sistem kepada unit yang berwenang dan mundur dari peran operator merupakan bentuk tanggung jawab profesional agar solusi tetap berkelanjutan tanpa bergantung pada satu individu.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
+<th style="text-align: right;">Skor</th>
 <th>Evidence singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Peran, otoritas, dan transisi kepemilikan seluruh pemangku kepentingan terpetakan utuh</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Perbedaan <em>state</em>, ketidakpastian data, dan tujuan tiap pihak dikelola secara seimbang</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Penyajian bukti terukur, fasilitasi diskusi, <em>replay</em> koreksi bahasa, dan kritik batas AI lengkap</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Keberatan Koordinator langsung menghentikan ekspansi fitur dan memperjelas <em>risk ownership</em></td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Kesepakatan resmi, catatan <em>dissent</em>, masa transisi 1 minggu, dan jadwal evaluasi terdokumentasi</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total: 20/20 — Lanjut.</strong> Penilaian diri ini didukung oleh ketersediaan notulensi rapat, log metrik uji coba, dokumentasi revisi, serta catatan refleksi yang terverifikasi.</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
