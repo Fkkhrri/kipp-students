@@ -1,0 +1,156 @@
+---
+title: "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi"
+subtitle: "Makalah UAS KIPP-2 — Studi Kasus 04.04.01 (KIPP Triune Academic Commons)"
+author: "Fakhri Athallah Dwi Andeo — 18225029 (Tim 07)"
+lang: id
+status: "Siap dinilai"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+---
+
+[Kembali ke Indeks Portfolio UAS](index.qmd) · [Lihat Slide Showcase](slide-taida.qmd)
+
+## Abstrak {.unnumbered}
+
+Makalah ini merancang dan mengevaluasi strategi komunikasi berbasis kerangka **TAIDA** (*Target, Attention, Interest, Desire, Action*) untuk menjawab problem akademik yang banyak dijumpai di kalangan mahasiswa tingkat awal dan menengah pengguna Python dalam analisis data riset maupun kompetisi *data science*: kebiasaan langsung memproses dataset mentah tanpa validasi kualitas data (mengabaikan duplikasi baris, *missing values*, dan anomali format) serta ketergantungan pada kode pembersihan data buatan kecerdasan artifisial (AI) tanpa verifikasi manual. Problem tersebut memicu *silent error*—kondisi ketika kode berjalan mulus tanpa kesalahan sintaksis (*runtime error*), tetapi menghasilkan metrik statistik dan kesimpulan yang keliru.
+
+Melalui pendekatan rekayasa komunikasi akademik dalam ekosistem *KIPP Triune Academic Commons* (Tim 07, tema `04-coding-data`), pesan TAIDA dirancang untuk mendorong pembaruan *Perception, Attitude, Skill, dan Knowledge* (PASK/ASK) sekaligus dioperasionalkan ke dalam artefak **Studi Kasus `04.04.01` (`C-C01`)** dan `learning-paths/04-coding-data.qmd`. Artefak ini memadukan siklus **PUDAL** (Putaran 1 & Putaran 2), modul *Knowledge* (`K-C01`/`K-C02`), *Skill* (`S-C01`/`S-C02`), dan *Prompt* (`P-C01`/`P-C02` / `04-03-02-p-c02.qmd`) pada dataset sintetis teraudit (validasi 6 `assert`, deduplikasi dari `150` menjadi `142` baris unik, serta korelasi terverifikasi `r = 0.727` dengan batasan asosiasi non-kausal) melalui protokol *human-in-the-loop*. Hasil *peer review* dua reviewer lintas tim (Tim 08, 6 Desember 2026), uji validasi skrip (`check_artifacts.py` dan `check_portal.py` PASS), serta *merge* [Pull Request #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) ke branch `main` (7 Desember 2026) menunjukkan bahwa alur dan pesan yang dibangun bersifat reproduksibel, transparan, dan mudah diikuti, meskipun generalisasi ke dataset multi-sumber berskala besar masih memerlukan pengujian lanjutan.
+
+**Kata kunci:** TAIDA, Validasi Kualitas Data, *Silent Error*, *Human-in-the-Loop*, Siklus PUDAL, *Triune Academic Commons*, ASK/PASK.
+
+---
+
+## Pendahuluan dan Diagnosis Problem Akademik
+
+### Akar Masalah dan Fenomena *Silent Error*
+
+Dalam ekosistem komputasi modern berbasis Python (`pandas`, `numpy`, `scikit-learn`), jarak teknis antara mengimpor berkas `.csv` dan menghasilkan grafik atau skor model semakin pendek. Kehadiran asisten AI generatif mempercepat lagi penulisan kode pembersihan data (*data cleaning*) dalam hitungan detik. Namun, percepatan ini melahirkan bias kognitif baru di lingkungan akademik: **ilusi kebenaran berbasis ketiadaan *error* sintaksis**.
+
+Dari pemetaan kebutuhan (*discovery*) terhadap **3 mahasiswa** tingkat awal dan menengah yang mengerjakan analisis data riset maupun kompetisi *data science* berbasis Python, teridentifikasi dua pola hambatan utama yang saling memperkuat:
+
+1. **Lompatan prematur pada dataset mentah:** Mahasiswa cenderung langsung menjalankan agregasi statistik atau pelatihan model pada data mentah tanpa melakukan *sanity check* eksplisit terhadap duplikasi baris, *missing values*, maupun anomali format/tipe data.
+2. **Ketergantungan pasif (*over-trust*) pada kode AI:** Ketika meminta AI menulis skrip pembersihan data, mahasiswa kesulitan mendeteksi *hallucination* logika—misalnya skrip yang berjalan tanpa *traceback*, tetapi keliru memilih kolom kunci deduplikasi, diam-diam menjatuhkan baris valid, atau memaksakan imputasi yang mendistorsi distribusi statistik.
+
+Gabungan kedua pola tersebut menghasilkan ***silent error***: angka rata-rata, korelasi, atau performa model tampak rapi di permukaan, padahal rapuh secara ilmiah (*garbage-in, garbage-out*).
+
+### Diagnosis PASK/ASK dan Filter SWOT Subjektif Target
+
+Sebagaimana dibahas dalam kerangka komunikasi KIPP, imbauan normatif semata (*"jangan lupa bersihkan data"*) jarang mengubah kebiasaan mahasiswa jika tidak menyentuh filter kognitif **SWOT subjektif** dan struktur kapasitas **PASK/ASK** (*Perception, Attitude, Skill, Knowledge*) mereka. Tabel berikut memetakan diagnosis kondisi awal komunikan terhadap arah pembaruan yang ditargetkan:
+
+| Dimensi | Kondisi Awal Target (Sebelum Intervensi) | Implikasi pada Filter SWOT Subjektif | Arah Perubahan yang Diharapkan |
+|---|---|---|---|
+| **Perception** | Memandang *data cleaning* sebagai beban administratif yang memperlambat eksplorasi; memandang kode AI yang tidak *error* sebagai kode yang benar. | Menilai validasi manual sebagai *Threat* terhadap tenggat waktu riset/kompetisi. | Memandang audit data dan verifikasi kode AI sebagai *Opportunity* untuk mencegah pekerjaan ulang (*rework*) dan menjaga integritas hasil. |
+| **Attitude** | Terburu-buru ingin melihat hasil visual/model; terlalu percaya (*over-trust*) pada kelancaran bahasa dan sintaksis keluaran AI. | Cenderung defensif jika diminta memeriksa ulang kode yang "sudah jalan". | Menumbuhkan skeptisisme ilmiah yang sehat (*healthy skepticism*) dan disiplin *human-in-the-loop*. |
+| **Skill** | Terampil menyalin (*copy-paste*) dan menjalankan skrip dari AI, tetapi belum terbiasa menjalankan *sanity check* sistematis terhadap perubahan baris dan distribusi. | Merasa punya *Weakness* karena tidak memiliki *checklist* audit yang ringkas dan cepat dipakai. | Mampu menjalankan inspeksi 3 lapis (duplikasi, *missing values*, anomali format) dan mencocokkan angka sebelum–sesudah pembersihan secara mandiri. |
+| **Knowledge** | Mengenal istilah *data cleaning* secara umum, namun belum memahami mekanisme *silent error* dan jenis kesalahan semantik AI pada skrip Python. | Mengira *Strength* teknis cukup diukur dari kecepatan menjalankan model. | Memahami alur siklus **PUDAL** (Putaran 1 & 2), peran modul `S-C01`/`S-C02`, serta cara merancang prompt audit (`P-C02`). |
+
+---
+
+## Metode dan Kedudukan Kerangka
+
+Makalah ini menggunakan pendekatan **perancangan komunikasi akademik berbasis kasus (*case-based communication design*)** yang dioperasionalkan melalui tiga kerangka kerja terpadu:
+
+1. **TAIDA sebagai Arsitektur Transisi Keadaan (*State-Transition*):** TAIDA (*Target, Attention, Interest, Desire, Action*) diposisikan bukan sekadar urutan slide presentasi, melainkan platform strategi edukasi ASK yang memandu perubahan keadaan batin komunikan secara bertahap—tetap fleksibel terhadap keberatan baru di tengah percakapan.
+2. **Siklus PUDAL (Putaran 1 & 2) sebagai Tulang Punggung Teknis:** Dalam Studi Kasus `04.04.01`, siklus PUDAL mengorganisasi iterasi diagnosis masalah data, penyusunan & pengujian kode/prompt, evaluasi anomali, hingga konfirmasi hasil bersih (`150 → 142` baris).
+3. **Model Triune (II, CI, AI) sebagai Tata Kelola Kualitas:** Kecerdasan Individual (**II**) memegang tanggung jawab desain dan verifikasi kebenaran substantif; Kecerdasan Kolektif (**CI**) menyediakan disiplin sprint tim, integrasi lintas-tim, dan *peer review*; sedangkan Kecerdasan Artifisial (**AI**) dibatasi sebagai akselerator draf yang selalu diaudit manusia.
+
+---
+
+## Kerangka Strategi Pesan TAIDA
+
+### Peta Transisi Keadaan TAIDA dan Edukasi ASK
+
+| Tahap TAIDA | Status Awal → Target Komunikan | Fokus Edukasi ASK | Pesan Inti (*Core Message*) | Repertoar & Bukti Pendukung |
+|---|---|---|---|---|
+| **Target** | Mahasiswa pengguna Python umum → merasa pesannya relevan langsung dengan praktik riset/kompetisi mereka. | *Perception* (relevansi peran) | Artefak ini dirancang khusus bagi mahasiswa pengguna Python dan AI yang ingin hasil analisisnya cepat **sekaligus** dapat dipertanggungjawabkan. | Penyebutan langsung konteks riset & kompetisi; data discovery dari 3 calon pengguna. |
+| **Attention** | Merasa aman selama skrip tidak *error* → tersadar akan ancaman *silent error*. | *Perception* & *Knowledge* | *"Skrip AI Anda berjalan mulus tanpa error—tetapi 8 baris duplikat diam-diam menggeser hasil statistik Anda."* | Kontras konkret dataset sintetis **150 baris mentah** vs **142 baris bersih** pasca-deduplikasi. |
+| **Interest** | Skeptis validasi itu rumit → ingin tahu cara kerja alur terstruktur yang ringkas. | *Knowledge* & *Skill* | *"Studi Kasus `04.04.01` menyatukan siklus PUDAL, notebook `S-C01`/`S-C02`, dan prompt teruji `P-C02` menjadi satu alur reproduksibel."* | Peta integrasi Knowledge–Skill–Prompt pada `04-coding-data`. |
+| **Desire** | Masih ragu apakah sepadan dengan waktunya → yakin audit *human-in-the-loop* memberi keunggulan nyata. | *Attitude* & *Skill* | *"Potensi kesalahan AI terdokumentasi terbuka dan setiap angka terverifikasi manual—membuat analisis Anda siap diuji dosen maupun juri."* | Bukti audit AI, hasil uji konsisten lintas-tim (Tim 07 & Tim 08), dan *approval* PR `#16`. |
+| **Action** | Paham secara konsep → berkomitmen menerapkan pada dataset berikutnya. | *Skill* (aksi terukur) | *"Sebelum memodelkan dataset berikutnya, jalankan sanity check 3 lapis dan gunakan kerangka prompt `P-C02` dari Studi Kasus `04.04.01`."* | Tautan langsung ke `04.04.01`, `04-03-02-p-c02.qmd`, dan *checklist* eksekusi cepat. |
+
+### Naskah Pesan Operasional per Fase TAIDA
+
+Agar strategi dapat langsung diterapkan dalam showcase kelas maupun dokumentasi portal Triune, berikut rancangan pesan operasional per fase:
+
+1. **Fase Target (*Audience Framing*):**
+   > *"Untuk teman-teman mahasiswa yang sedang mengolah data riset kuliah atau mengejar tenggat kompetisi data science dengan Python dan bantuan AI—alur ini tidak dibuat untuk melarang penggunaan AI, melainkan untuk memastikan kecepatan kerja Anda tidak dirusak oleh data yang belum tervalidasi."*
+2. **Fase Attention (*Cognitive Disruption*):**
+   > *"Masalah paling berbahaya dalam analisis data bukan pesan `SyntaxError` berwarna merah—karena itu langsung terlihat. Masalah paling berbahaya adalah **silent error**: kode buatan AI berjalan mulus 100%, tetapi 8 baris duplikat, nilai kosong tersembunyi, atau anomali format membuat angka rata-rata dan kesimpulan riset Anda meleset tanpa peringatan."*
+3. **Fase Interest (*Structured Pathway*):**
+   > *"Melalui Studi Kasus `04.04.01`, kami memetakan siklus **PUDAL Putaran 1 & 2** yang menghubungkan prinsip validasi (Knowledge), eksekusi notebook Python (`S-C01`/`S-C02`), dan kerangka prompt teruji (`P-C02` / `04-03-02-p-c02.qmd`). Dalam dataset sintetis kami, proses ini menelusuri secara transparan bagaimana 150 baris data mentah diaudit hingga menyisakan 142 baris valid yang konsisten."*
+4. **Fase Desire (*Evidence & Credibility*):**
+   > *"Keunggulannya bukan hanya pada kode yang bersih, tetapi pada keterlacakan (*traceability*). Setiap asumsi dan potensi kesalahan skrip AI dicatat dan diverifikasi manusia secara eksplisit. Alur ini telah diuji lintas-tim bersama Tim 08 dan disetujui pada peer review PR `#16` dengan hasil pembersihan yang sepenuhnya reproduksibel."*
+5. **Fase Action (*Concrete Next Step*):**
+   > *"Pada notebook Python Anda berikutnya, terapkan tiga langkah sebelum menyentuh fungsi statistik atau pemodelan: (1) cek jumlah baris, duplikasi, missing values, dan tipe data; (2) pakai kerangka prompt `P-C02` agar AI memaparkan asumsi pembersihannya; dan (3) verifikasi manual selisih baris sebelum–sesudah pembersihan."*
+
+### Antisipasi Keberatan (*Objection Handling*)
+
+Dalam komunikasi berbasis TAIDA, keberatan audiens tidak dihadapi secara defensif, melainkan melalui respons **responsif-apresiatif**:
+
+| Keberatan Umum Mahasiswa | Sumber Filter SWOT | Respons Komunikasi Responsif-Apresiatif |
+|---|---|---|
+| *"Kalau harus cek manual semua, nanti pengerjaan kompetisi atau tugas jadi terlalu lama."* | *Threat* terhadap tenggat waktu | *"Benar, efisiensi waktu sangat krusial saat mengejar tenggat. Justru karena itu `04.04.01` memadukan AI untuk membuat draf kode dan `P-C02` untuk mempercepat audit, sehingga Anda hanya memverifikasi titik kritis (seperti selisih `150 → 142` baris) alih-alih mengulang analisis dari nol saat hasil akhir dicurigai keliru."* |
+| *"AI terbaru sudah sangat pintar menulis kode Python, jarang salah."* | *Over-trust* pada AI (*Attitude*) | *"AI memang sangat kuat di sintaksis dan pola umum. Namun AI tidak selalu memahami konteks domain dataset Anda—ia bisa menghapus atau mempertahankan duplikasi dengan kunci kolom yang keliru tanpa memunculkan error. Verifikasi manusia menjaga agar keputusan analitis tetap berada di tangan Anda."* |
+
+---
+
+## Sinergi Triune (II, CI, dan AI) dalam Implementasi Studi Kasus `04.04.01`
+
+### Alur Integrasi Artefak pada Ekosistem `04-coding-data`
+
+Studi Kasus `04.04.01` tidak berdiri sendiri sebagai dokumen terisolasi, melainkan bertindak sebagai simpul integratif dalam direktori `04-coding-data` pada repositori resmi `kipp-triune-academic-commons`:
+
+1. **Siklus PUDAL Putaran 1 (Simulasi Pembersihan Naif & Diagnosis):** Menjalankan inspeksi kualitas dataset sintetis mentah (**150 baris**), menunjukkan bagaimana pembersihan naif dapat meloloskan duplikasi baris, *missing values*, dan anomali format, lalu merancang skrip pembersihan awal dengan kerangka prompt `P-C02` (`04-03-02-p-c02.qmd`) dan *notebook* `S-C01`/`S-C02`.
+2. **Siklus PUDAL Putaran 2 (Validasi Ketat 6 `assert`, Audit AI, & Reproduksibilitas):** Menguji ulang keluaran pembersihan dengan **6 pernyataan `assert`** secara ketat—mengonfirmasi deduplikasi akurat dari **150 menjadi 142 baris unik**, memverifikasi ulang korelasi **`r = 0.727`** dengan batasan eksplisit sebagai asosiasi pada data sintetis (bukan kausalitas), mendokumentasikan potensi kesalahan kode AI, serta mengintegrasikan **Ruang Integrasi Kontribusi Tim 08** (`K-C02`, `S-C02`, `P-C02`) dan `learning-paths/04-coding-data.qmd`.
+
+### Matriks Pembagian Peran II, CI, dan AI
+
+| Pilar Triune | Peran Nyata dalam Studi Kasus `04.04.01` | Batas Kewenangan & Mekanisme Kontrol |
+|---|---|---|
+| **Individual Intelligence (II)** | Fakhri Athallah Dwi Andeo (`18225029`) sebagai Ketua Tim (L/C) & *All-Rounder*: merancang skenario `04.04.01`, mengaudit & menduplikasi dataset sintetis (`150 → 142` baris), serta memverifikasi ulang kode Python dan perhitungan statistik secara manual. | Memegang otoritas akhir atas kebenaran data, logika kode, dan kejujuran klaim. |
+| **Collective Intelligence (CI)** | Koordinasi sprint 5 hari bersama anggota Tim 07 (Ragawa `18225037`, Maximillian `18225023`, Nabil `18225087`, Azka `18225041`), integrasi lintas-tim bersama Tim 08 (`S-C01`/`S-C02` dan `P-C02`), pengelolaan alur Git (`PR #16`), serta tindak lanjut *peer review*. | Berfungsi sebagai mekanisme koreksi *blind spot* individu dan penjaga konsistensi lintas modul dalam repositori bersama. |
+| **Artificial Intelligence (AI)** | Membantu generasi awal dataset sintetis, penyusunan kerangka awal kode *data cleaning* Python, dan draf dokumentasi Quarto (`.qmd`). | **Dilarang** menjadi pengambil keputusan akhir; seluruh keluaran wajib melalui protokol *human-in-the-loop* dan potensi kesalahannya didokumentasikan secara transparan. |
+
+---
+
+## Evaluasi, Uji Pengguna, dan Keterbatasan
+
+### Validasi Lintas Tim ([PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16))
+
+Efektivitas operasional artefak dan kejelasan alur komunikasinya divalidasi melalui dua lapis pemeriksaan pada repositori resmi [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons):
+
+1. **Review Lintas Tim (*Peer Review*) oleh Dua Reviewer Tim 08:** Pada **6 Desember 2026**, [Pull Request #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) memperoleh status **Approve** dari dua reviewer Tim 08:
+   - **Tio Christian Doly Silitonga (`18225057`, Tim 08)** mengonfirmasi bahwa deduplikasi dataset (`150 → 142` baris unik, `r = 0.727`), pemetaan siklus PUDAL, rujukan `assert`, dan transparansi verifikasi AI telah akurat tanpa klaim kausal berlebihan, dengan saran tindak lanjut memastikan tautan relatif menuju `04-03-02-p-c02.qmd` tetap valid setelah *merge* ke `main`.
+   - **Ariya Nanda Harimawan (`18225089`, Tim 08)** mengonfirmasi kejelasan urutan TAIDA dan PUDAL serta etika penggunaan data sintetis, dengan saran menyelaraskan estimasi durasi *learning path* (`2,5–3 jam` jalur inti + `±1,5 jam` pendalaman Tim 08) agar total waktu eksplisit bagi pembelajar.
+2. **Validasi Otomatis, Integrasi Lintas-Tim, & Merge ke `main`:** Skrip pemeriksaan `check_artifacts.py` dan `check_portal.py` lulus (**PASS**), integrasi bersama kolaborator Tim 08 (**Eka Suci Ramadhani `18225063`** & **Muhammad Faisal Ramadhan `18225085`**) berjalan konsisten, dan PR `#16` resmi di-***merge* ke branch `main`** oleh dosen (`azral1962`) pada **7 Desember 2026** (commit `c43eeef`).
+
+### Keterbatasan
+
+Secara jujur, rancangan dan validasi saat ini memiliki tiga batas ruang lingkup:
+
+1. **Skala dan Sifat Dataset:** Uji reproduksibilitas saat ini dilakukan pada **dataset sintetis terkurasi (`150` baris → `142` baris)** demi kemudahan audit pembelajaran; dataset riset dunia nyata yang jauh lebih besar, tidak terstruktur, atau berasal dari banyak sumber membutuhkan strategi *profiling* dan pengujian performa tambahan.
+2. **Batas Pengukuran Perubahan Perilaku Jangka Panjang:** Uji lintas-tim membuktikan keterbacaan, konsistensi teknis, dan reproduksibilitas artefak, tetapi belum mengukur secara longitudinal apakah mahasiswa tetap konsisten menerapkan *sanity check* pada proyek riset atau kompetisi beberapa bulan setelahnya.
+3. **Ketergantungan pada Disiplin Pengguna:** Meskipun kerangka `P-C02` dan alur PUDAL menurunkan friksi pemeriksaan, pencegahan *silent error* tetap bergantung pada kesediaan pengguna menjalankan verifikasi *human-in-the-loop* dan tidak sekadar melewati bagian refleksi audit.
+
+---
+
+## Kesimpulan
+
+Kebiasaan mahasiswa memproses dataset mentah tanpa validasi kualitas data dan bergantung pada kode AI tanpa verifikasi manual adalah persoalan ganda—teknis sekaligus komunikatif. Melalui perancangan **Pesan TAIDA** yang terintegrasi dengan **Studi Kasus `04.04.01`**:
+
+1. **Diagnosis ASK & SWOT subjektif** menunjukkan bahwa hambatan utama bukan ketiadaan niat baik, melainkan *over-trust* terhadap kode bebas *error* dan ketiadaan alur audit yang ringkas.
+2. **Strategi Pesan TAIDA** mentransisikan mahasiswa dari ilusi keamanan sintaksis (*Attention* melalui kasus *silent error* `150 → 142` baris) menuju adopsi alur terstruktur siklus **PUDAL** (`S-C01`/`S-C02` dan `P-C02`), keyakinan berbasis bukti uji lintas-tim (*Desire*), hingga tindakan *sanity check* konkret (*Action*).
+3. **Sinergi Triune (II, CI, dan AI)** yang dibuktikan melalui sprint Tim 07, uji lintas-tim bersama Tim 08, dan *approval* PR `#16` memperlihatkan bahwa kolaborasi manusia dan AI yang transparan mampu menghasilkan sumber belajar akademik yang akurat, reproduksibel, dan dapat digunakan kembali.
+
+---
+
+## Daftar Rujukan {.unnumbered}
+
+1. Langi, A. Z. R. (2026). *Panduan Perkuliahan & Lembar Kerja KIPP-2: TAIDA, ASK, dan KIPP Triune Academic Commons*. Institut Teknologi Bandung (dokumen kursus dalam repositori `kipp-students`: `lk/lk-UAS/index.qmd`, `assessment/uas.qmd`, dan `lk/lk-UTS/konsep-dan-strategi-uts-kipp-v2.qmd`).
+2. Tim 07 & Tim 08 KIPP-2 (2026). *Studi Kasus 04.04.01 (`C-C01`), Learning Path Tema 04, Modul Skill S-C01/S-C02, dan Prompt P-C02 (`04-03-02-p-c02.qmd`) — [Pull Request #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)*. Repositori [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons) (`04-coding-data`, *merged* 7 Desember 2026).
+3. DeVito, J. A. (2019). *The Interpersonal Communication Book* (15th ed.). Pearson.
+4. Hargie, O. (2021). *Skilled Interpersonal Communication: Research, Theory and Practice* (7th ed.). Routledge.
+5. McKinney, W. (2022). *Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter* (3rd ed.). O'Reilly Media.

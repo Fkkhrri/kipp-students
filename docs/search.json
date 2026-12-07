@@ -2058,7 +2058,7 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Indeks ini menghubungkan bukti kontribusi tim dan individual pada repositori resmi KIPP Triune Academic Commons, lengkap dengan karya pendamping Paper dan Slide Pesan TAIDA.",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2069,7 +2069,7 @@
     "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "text": "Pemeriksaan submisi\n\nID penugasan (C-C01 / 04.04.01 & Learning Path Tema 04), PR #16, dan kontribusi anggota Tim 07 dapat ditelusuri.\nReview dua reviewer Tim 08 (Ariya Nanda Harimawan 18225089 & Tio Christian Doly Silitonga 18225057), validasi skrip (check_artifacts.py & check_portal.py PASS), uji lintas-tim, dan status PR (Merged ke main) tercatat akurat.\nBukti showcase (termasuk paper-taida.qmd & slide-taida.qmd) dan refleksi individual tersedia.\nAssessor dapat membuka seluruh tautan publik; data sensitif tidak dipublikasikan (100% dataset sintetis 150 → 142 baris, r = 0.727).\nMetadata status diubah menjadi Siap dinilai.\n\nPanduan UAS · Penilaian",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2080,14 +2080,14 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh"
   },
   {
     "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
     "href": "portfolio/UAS/01-penugasan-kontribusi.html",
     "title": "Penugasan dan Kontribusi",
     "section": "",
-    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh"
   },
   {
     "objectID": "lk/lk-UTS/konsep-dan-strategi-uts-kipp-v2.html",
@@ -6076,14 +6076,14 @@
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh"
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks · Contoh"
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
@@ -7197,7 +7197,7 @@
     "href": "portfolio/week-15.html#evidence-wajib",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7263,7 +7263,7 @@
     "href": "portfolio/week-15.html#self-assessment",
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPeran, otoritas, dan transisi kepemilikan seluruh pemangku kepentingan terpetakan utuh\n\n\nObjective & State\n4\nPerbedaan state, ketidakpastian data, dan tujuan tiap pihak dikelola secara seimbang\n\n\nRepertoire, Language & AI\n4\nPenyajian bukti terukur, fasilitasi diskusi, replay koreksi bahasa, dan kritik batas AI lengkap\n\n\nResponse & Adaptation\n4\nKeberatan Koordinator langsung menghentikan ekspansi fitur dan memperjelas risk ownership\n\n\nAgreement, Action & Relationship\n4\nKesepakatan resmi, catatan dissent, masa transisi 1 minggu, dan jadwal evaluasi terdokumentasi\n\n\n\nTotal: 20/20 — Lanjut. Penilaian diri ini didukung oleh ketersediaan notulensi rapat, log metrik uji coba, dokumentasi revisi, serta catatan refleksi yang terverifikasi.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7693,8 +7693,8 @@
     "objectID": "slides/minggu-08.html#tujuan-uts",
     "href": "slides/minggu-08.html#tujuan-uts",
     "title": "Minggu 8 — UTS KIPP",
-    "section": "Tujuan UTS",
-    "text": "Tujuan UTS\nUTS menguji diagnosis, validasi, pemilihan repertoar, eksekusi, evaluasi, adaptasi, dan refleksi. Respons target mengubah alur percakapan. Keberhasilan tidak mensyaratkan target selalu setuju."
+    "section": "",
+    "text": "UTS menguji diagnosis, validasi, pemilihan repertoar, eksekusi, evaluasi, adaptasi, dan refleksi. Respons target mengubah alur percakapan. Keberhasilan tidak mensyaratkan target selalu setuju."
   },
   {
     "objectID": "slides/minggu-08.html#persiapan",
@@ -8206,5 +8206,391 @@
     "title": "Minggu 14 — AI-Mediated Communication",
     "section": "Pegangan satu menit",
     "text": "Pegangan satu menit\n\nUse AI to increase human competence. Keep authority explicit. Keep relationship-critical communication human-owned."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#ringkasan-kontribusi-individual-fakhri-18225029",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#ringkasan-kontribusi-individual-fakhri-18225029",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Ringkasan Kontribusi Individual (Fakhri — 18225029)",
+    "text": "Ringkasan Kontribusi Individual (Fakhri — 18225029)\n\nPerancangan Skenario (04.04.01): Menyusun skenario kasus integratif menggunakan siklus PUDAL (Putaran 1 & Putaran 2) yang menghubungkan modul Knowledge, Skill (S-C01/S-C02), dan Prompt (P-C02).\nValidasi & Pembersihan Dataset Sintetis: Mengaudit dan membersihkan dataset sintetis secara reproduksibel, termasuk proses deduplikasi dari 150 baris menjadi 142 baris yang dapat diverifikasi ulang.\nVerifikasi Kode & Statistik Manual: Memeriksa ulang skrip Python pembersihan data dan perhitungan statistik hasil generasi awal AI agar bebas dari kesalahan logika tersembunyi.\nKoordinasi & Git Workflow: Mengoordinasikan sprint 5 hari Tim 07, menyinkronkan integrasi lintas-tim dengan Tim 08, serta mengajukan Pull Request #16 dan memperbaiki tautan relatif antar-artefak pasca-review."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-dan-verifikasi-ai",
+    "href": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-dan-verifikasi-ai",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Deklarasi Penggunaan dan Verifikasi AI",
+    "text": "Deklarasi Penggunaan dan Verifikasi AI\n\n\n\n\n\n\n\nAspek\nKeterangan\n\n\n\n\nAlat & Tujuan\nAsisten AI (LLM) digunakan untuk: (1) membantu generasi awal dataset sintetis, (2) menyusun kerangka awal kode data cleaning Python, dan (3) menyusun draf awal dokumentasi Quarto (.qmd).\n\n\nKeluaran yang Dipakai\nKerangka kode Python pembersihan dasar, draf awal struktur dataset sintetis, dan kerangka dokumentasi .qmd.\n\n\nKeluaran yang Ditolak / Dimodifikasi\nSkrip pembersihan naif yang tidak menyertakan validasi assert, narasi yang cenderung menyamakan korelasi dengan kausalitas, serta path tautan relatif yang belum sesuai struktur direktori repo resmi.\n\n\nPemeriksaan Manusia (Human-in-the-Loop)\nAudit manual baris per baris terhadap dataset sintetis (memastikan deduplikasi akurat dari 150 menjadi 142 baris unik), verifikasi 6 pernyataan assert dan nilai korelasi r = 0.727, menjalankan check_artifacts.py & check_portal.py hingga PASS, serta mendokumentasikan potensi kesalahan AI secara transparan di dalam 04-04-01-c-c01.qmd.\n\n\nKeterbatasan AI\nAI sering menghasilkan kode Python yang bebas syntax error namun menyimpan kesalahan logika diam-diam (silent error) atau menyimpulkan hubungan sebab-akibat secara berlebihan dari korelasi statistik; verifikasi manual dan sanity check eksplisit tetap wajib dipegang manusia."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#alur-penyajian-showcase",
+    "href": "portfolio/UAS/03-showcase.html#alur-penyajian-showcase",
+    "title": "Showcase dan Hasil",
+    "section": "Alur Penyajian Showcase",
+    "text": "Alur Penyajian Showcase\n\nKebutuhan Pengguna (Discovery): Dari pemetaan kebutuhan 3 mahasiswa pengguna Python (riset kuliah & kompetisi data science, disamarkan sebagai R1–R3), ditemukan kebiasaan langsung memproses dataset mentah tanpa sanity check (duplikasi baris, missing values, anomali format) serta ketergantungan pada kode buatan AI tanpa verifikasi manual.\nArtefak yang Dibangun: Studi Kasus 04.04.01 (04-04-01-c-c01.qmd) dan learning-paths/04-coding-data.qmd yang memadukan siklus PUDAL Putaran 1 & 2 dengan modul Knowledge (K-C01/K-C02), Skill (S-C01/S-C02), dan Prompt (P-C01/P-C02 / 04-03-02-p-c02.qmd).\nPeragaan Penggunaan: Demonstrasi perbandingan Putaran 1 (simulasi pembersihan naif yang meloloskan silent error) versus Putaran 2 (validasi ketat dengan 6 assert, deduplikasi 150 → 142 baris unik, dan korelasi terverifikasi r = 0.727 yang dibatasi sebagai asosiasi non-kausal pada data sintetis).\nHasil Uji & Revisi: Skrip check_artifacts.py dan check_portal.py PASS; direview dan disetujui (approved) pada 6 Desember 2026 oleh dua reviewer Tim 08—Tio Christian Doly Silitonga (18225057) dan Ariya Nanda Harimawan (18225089)—lalu resmi di-merge ke branch main oleh dosen (azral1962) pada 7 Desember 2026.\nDampak & Keterbatasan: Memberikan pola kerja reproduksibel untuk mencegah silent error dan over-trust terhadap kode AI. Keterbatasan: menggunakan 100% dataset sintetis terkurasi (150 → 142 baris), belum menguji transfer jangka panjang pada dataset mentah multi-sumber berskala besar."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#peta-pesan-taida-dalam-showcase",
+    "href": "portfolio/UAS/03-showcase.html#peta-pesan-taida-dalam-showcase",
+    "title": "Showcase dan Hasil",
+    "section": "Peta Pesan TAIDA dalam Showcase",
+    "text": "Peta Pesan TAIDA dalam Showcase\n\n\n\n\n\n\n\n\nTahap TAIDA\nFokus Pesan untuk Problem Akademik\nBukti yang Ditampilkan\n\n\n\n\nTarget\nMahasiswa tingkat awal–menengah (riset & kompetisi data science berbasis Python) yang sering terburu-buru ke tahap pemodelan.\nTemuan discovery dari 3 responden calon pengguna.\n\n\nAttention\nRisiko fatal silent error: satu set data duplikat atau kode pembersihan AI yang tidak diaudit dapat mengubah hasil statistik tanpa memunculkan error Python.\nContoh kasus dataset 150 baris yang menyusut ke 142 baris setelah audit duplikasi.\n\n\nInterest\nAlur terstruktur berbasis siklus PUDAL yang menggabungkan modul S-C01/S-C02 dan prompt teruji P-C02 agar validasi data cepat, sistematis, dan transparan.\nDiagram integrasi Knowledge–Skill–Prompt pada Studi Kasus 04.04.01.\n\n\nDesire\nBukti bahwa verifikasi manusia (human-in-the-loop) tidak memperlambat kerja, melainkan menghasilkan statistik yang akurat, dapat dipertanggungjawabkan, dan bebas hallucination AI.\nCatatan audit AI dan hasil uji konsisten lintas-tim (Tim 07 & Tim 08).\n\n\nAction\nGunakan template alur kerja 04.04.01 dan lakukan sanity check wajib sebelum menjalankan analisis atau pemodelan pada dataset berikutnya.\nTautan langsung ke artefak 04.04.01, paper-taida.qmd, dan slide-taida.qmd."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#peran-triune-ii-ci-dan-ai",
+    "href": "portfolio/UAS/03-showcase.html#peran-triune-ii-ci-dan-ai",
+    "title": "Showcase dan Hasil",
+    "section": "Peran Triune: II, CI, dan AI",
+    "text": "Peran Triune: II, CI, dan AI\n\nIndividual Intelligence (II): Perancangan skenario 04.04.01 & Learning Path Tema 04, validasi manual 6 assert (150 → 142 baris, r = 0.727), dan penjagaan batas klaim asosiasi (bukan kausalitas).\nCollective Intelligence (CI): Koordinasi sprint 5 hari Tim 07 (Fakhri, Ragawa, Maximillian, Nabil, Azka), integrasi lintas-tim dengan Tim 08 (Eka Suci Ramadhani 18225063, Muhammad Faisal Ramadhan 18225085), serta peer review dua reviewer Tim 08 pada PR #16.\nArtificial Intelligence (AI): Pembuatan draf awal dataset sintetis, kerangka kode data cleaning, dan draf dokumentasi .qmd yang seluruhnya diaudit secara human-in-the-loop."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#catatan-pertanyaan-saran-dan-tindak-lanjut",
+    "href": "portfolio/UAS/03-showcase.html#catatan-pertanyaan-saran-dan-tindak-lanjut",
+    "title": "Showcase dan Hasil",
+    "section": "Catatan Pertanyaan, Saran, dan Tindak Lanjut",
+    "text": "Catatan Pertanyaan, Saran, dan Tindak Lanjut\n\nMasukan Reviewer (Tim 08 — Tio Christian Doly Silitonga, 18225057): Memastikan tautan relatif ke 04-03-02-p-c02.qmd tetap valid setelah merge ke main.\nTindak Lanjut: Tautan telah diperbaiki dan diverifikasi pada PR #16 hingga mendapat status approved. (Tambahkan pertanyaan & saran tambahan dari sesi presentasi showcase kelas apabila sesi sudah berlangsung)."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#fakhri-athallah-dwi-andeo-18225029",
+    "href": "portfolio/UAS/04-refleksi-individual.html#fakhri-athallah-dwi-andeo-18225029",
+    "title": "Refleksi Individual",
+    "section": "Fakhri Athallah Dwi Andeo — 18225029",
+    "text": "Fakhri Athallah Dwi Andeo — 18225029\n\nKontribusi: Saya berperan sebagai Ketua Tim (L/C) dan all-rounder di Tim 07 (tim-07). Kontribusi langsung saya meliputi perancangan dan penulisan utama Studi Kasus 04.04.01 (04-04-01-c-c01.qmd) berbasis siklus PUDAL Putaran 1 & 2, penyusunan learning-paths/04-coding-data.qmd, validasi manual dataset sintetis (150 → 142 baris unik dengan 6 assert dan korelasi terverifikasi r = 0.727), koordinasi sprint 5 hari bersama anggota Tim 07 (Ragawa 18225037, Maximillian 18225023, Nabil 18225087, Azka 18225041), integrasi kontribusi lintas-tim dengan Tim 08 (Eka Suci Ramadhani 18225063 & Muhammad Faisal Ramadhan 18225085), serta pengajuan dan penyelesaian Pull Request #16 hingga merged ke main pada 7 Desember 2026 (c43eeef).\nKomunikasi dan kolaborasi: Dua masukan peer review lintas tim dari Tim 08 pada 6 Desember 2026 langsung mengubah keputusan teknis dan komunikasi saya. Pertama, catatan Tio Christian Doly Silitonga (18225057) menyadarkan saya bahwa dalam repositori kolaboratif bersama, keakuratan kode saja tidak cukup—tautan relatif menuju 04-03-02-p-c02.qmd harus diverifikasi agar tidak rusak setelah merge ke main. Kedua, catatan Ariya Nanda Harimawan (18225089) menunjukkan bahwa kejelasan ekspektasi durasi belajar (2,5–3 jam inti + ±1,5 jam pendalaman Tim 08) sangat penting agar pembelajar merasa alurnya realistis sebelum memulai. Kedua masukan tersebut saya jadikan dasar penyempurnaan navigasi dan penyajian showcase.\nIntegritas AI: Saya menggunakan AI sebagai akselerator draf untuk pembuatan awal dataset sintetis, kerangka kode data cleaning Python, dan draf dokumentasi .qmd. Saya menolak penggunaan mentah keluaran AI yang mengabaikan pemeriksaan assert atau membuat klaim kausal dari data korelasional. Setiap hasil diverifikasi ulang melalui protokol human-in-the-loop (menjalankan kode, memeriksa angka deduplikasi 150 → 142 dan r = 0.727, menjalankan check_artifacts.py dan check_portal.py hingga PASS), sekaligus mendokumentasikan keterbatasan AI—yakni kecenderungannya menghasilkan kode bebas syntax error yang menyembunyikan silent error semantik.\nPembelajaran: Pengalaman ini mengubah kebiasaan saya dalam bekerja dengan data dan tim: kecepatan AI hanya bermakna jika dikawal oleh ketelitian individual (II) dan uji kritik terbuka lintas tim (CI), sementara artefak teknis yang baik tetap membutuhkan strategi pesan TAIDA agar mahasiswa mau mengadopsinya. Satu langkah perbaikan terukur berikutnya adalah menguji alur 6 assert dan siklus PUDAL dari 04.04.01 pada minimal satu dataset riset/kompetisi nyata di luar skenario sintetis untuk mengukur ketahanannya terhadap anomali data lapangan.\n\n\n\nJejak Kontribusi Anggota Tim 07 Lainnya\nSeluruh anggota Tim 07 berkontribusi melalui PR masing-masing pada repositori resmi azral1962/kipp-triune-academic-commons dan mencatat refleksi individual pada portfolio KIPP masing-masing:\n\nRagawa Bhramastya Aquila S (18225037): Modul Knowledge 04.01.01 (K-C01).\nMaximillian Jose Andreas A (18225023): Tutorial Skill 04.02.01 (S-C01).\nMuhammad Nabil Aizar Ramadhan (18225087): Modul Prompt AI 04.03.01 (P-C01).\nAzka Fathiyya Haryadi (18225041): Co-author & aset visual Studi Kasus 04.04.01 (C-C01)."
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#daftar-bukti-karya-tambahan",
+    "href": "portfolio/UAS/index.html#daftar-bukti-karya-tambahan",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Daftar Bukti & Karya Tambahan",
+    "text": "Daftar Bukti & Karya Tambahan\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual\nPaper: Pesan TAIDA untuk Problem Akademik Analisis Data\nSlide Showcase: Pesan TAIDA & Studi Kasus 04.04.01",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html",
+    "href": "portfolio/UAS/paper-taida.html",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "",
+    "text": "Kembali ke Indeks Portfolio UAS · Lihat Slide Showcase"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#abstrak",
+    "href": "portfolio/UAS/paper-taida.html#abstrak",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "Abstrak",
+    "text": "Abstrak\nMakalah ini merancang dan mengevaluasi strategi komunikasi berbasis kerangka TAIDA (Target, Attention, Interest, Desire, Action) untuk menjawab problem akademik yang banyak dijumpai di kalangan mahasiswa tingkat awal dan menengah pengguna Python dalam analisis data riset maupun kompetisi data science: kebiasaan langsung memproses dataset mentah tanpa validasi kualitas data (mengabaikan duplikasi baris, missing values, dan anomali format) serta ketergantungan pada kode pembersihan data buatan kecerdasan artifisial (AI) tanpa verifikasi manual. Problem tersebut memicu silent error—kondisi ketika kode berjalan mulus tanpa kesalahan sintaksis (runtime error), tetapi menghasilkan metrik statistik dan kesimpulan yang keliru.\nMelalui pendekatan rekayasa komunikasi akademik dalam ekosistem KIPP Triune Academic Commons (Tim 07, tema 04-coding-data), pesan TAIDA dirancang untuk mendorong pembaruan Perception, Attitude, Skill, dan Knowledge (PASK/ASK) sekaligus dioperasionalkan ke dalam artefak Studi Kasus 04.04.01 (C-C01) dan learning-paths/04-coding-data.qmd. Artefak ini memadukan siklus PUDAL (Putaran 1 & Putaran 2), modul Knowledge (K-C01/K-C02), Skill (S-C01/S-C02), dan Prompt (P-C01/P-C02 / 04-03-02-p-c02.qmd) pada dataset sintetis teraudit (validasi 6 assert, deduplikasi dari 150 menjadi 142 baris unik, serta korelasi terverifikasi r = 0.727 dengan batasan asosiasi non-kausal) melalui protokol human-in-the-loop. Hasil peer review dua reviewer lintas tim (Tim 08, 6 Desember 2026), uji validasi skrip (check_artifacts.py dan check_portal.py PASS), serta merge Pull Request #16 ke branch main (7 Desember 2026) menunjukkan bahwa alur dan pesan yang dibangun bersifat reproduksibel, transparan, dan mudah diikuti, meskipun generalisasi ke dataset multi-sumber berskala besar masih memerlukan pengujian lanjutan.\nKata kunci: TAIDA, Validasi Kualitas Data, Silent Error, Human-in-the-Loop, Siklus PUDAL, Triune Academic Commons, ASK/PASK."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#pendahuluan-dan-diagnosis-problem-akademik",
+    "href": "portfolio/UAS/paper-taida.html#pendahuluan-dan-diagnosis-problem-akademik",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "1 Pendahuluan dan Diagnosis Problem Akademik",
+    "text": "1 Pendahuluan dan Diagnosis Problem Akademik\n\n1.1 Akar Masalah dan Fenomena Silent Error\nDalam ekosistem komputasi modern berbasis Python (pandas, numpy, scikit-learn), jarak teknis antara mengimpor berkas .csv dan menghasilkan grafik atau skor model semakin pendek. Kehadiran asisten AI generatif mempercepat lagi penulisan kode pembersihan data (data cleaning) dalam hitungan detik. Namun, percepatan ini melahirkan bias kognitif baru di lingkungan akademik: ilusi kebenaran berbasis ketiadaan error sintaksis.\nDari pemetaan kebutuhan (discovery) terhadap 3 mahasiswa tingkat awal dan menengah yang mengerjakan analisis data riset maupun kompetisi data science berbasis Python, teridentifikasi dua pola hambatan utama yang saling memperkuat:\n\nLompatan prematur pada dataset mentah: Mahasiswa cenderung langsung menjalankan agregasi statistik atau pelatihan model pada data mentah tanpa melakukan sanity check eksplisit terhadap duplikasi baris, missing values, maupun anomali format/tipe data.\nKetergantungan pasif (over-trust) pada kode AI: Ketika meminta AI menulis skrip pembersihan data, mahasiswa kesulitan mendeteksi hallucination logika—misalnya skrip yang berjalan tanpa traceback, tetapi keliru memilih kolom kunci deduplikasi, diam-diam menjatuhkan baris valid, atau memaksakan imputasi yang mendistorsi distribusi statistik.\n\nGabungan kedua pola tersebut menghasilkan silent error: angka rata-rata, korelasi, atau performa model tampak rapi di permukaan, padahal rapuh secara ilmiah (garbage-in, garbage-out).\n\n\n1.2 Diagnosis PASK/ASK dan Filter SWOT Subjektif Target\nSebagaimana dibahas dalam kerangka komunikasi KIPP, imbauan normatif semata (“jangan lupa bersihkan data”) jarang mengubah kebiasaan mahasiswa jika tidak menyentuh filter kognitif SWOT subjektif dan struktur kapasitas PASK/ASK (Perception, Attitude, Skill, Knowledge) mereka. Tabel berikut memetakan diagnosis kondisi awal komunikan terhadap arah pembaruan yang ditargetkan:\n\n\n\n\n\n\n\n\n\nDimensi\nKondisi Awal Target (Sebelum Intervensi)\nImplikasi pada Filter SWOT Subjektif\nArah Perubahan yang Diharapkan\n\n\n\n\nPerception\nMemandang data cleaning sebagai beban administratif yang memperlambat eksplorasi; memandang kode AI yang tidak error sebagai kode yang benar.\nMenilai validasi manual sebagai Threat terhadap tenggat waktu riset/kompetisi.\nMemandang audit data dan verifikasi kode AI sebagai Opportunity untuk mencegah pekerjaan ulang (rework) dan menjaga integritas hasil.\n\n\nAttitude\nTerburu-buru ingin melihat hasil visual/model; terlalu percaya (over-trust) pada kelancaran bahasa dan sintaksis keluaran AI.\nCenderung defensif jika diminta memeriksa ulang kode yang “sudah jalan”.\nMenumbuhkan skeptisisme ilmiah yang sehat (healthy skepticism) dan disiplin human-in-the-loop.\n\n\nSkill\nTerampil menyalin (copy-paste) dan menjalankan skrip dari AI, tetapi belum terbiasa menjalankan sanity check sistematis terhadap perubahan baris dan distribusi.\nMerasa punya Weakness karena tidak memiliki checklist audit yang ringkas dan cepat dipakai.\nMampu menjalankan inspeksi 3 lapis (duplikasi, missing values, anomali format) dan mencocokkan angka sebelum–sesudah pembersihan secara mandiri.\n\n\nKnowledge\nMengenal istilah data cleaning secara umum, namun belum memahami mekanisme silent error dan jenis kesalahan semantik AI pada skrip Python.\nMengira Strength teknis cukup diukur dari kecepatan menjalankan model.\nMemahami alur siklus PUDAL (Putaran 1 & 2), peran modul S-C01/S-C02, serta cara merancang prompt audit (P-C02)."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#kerangka-strategi-pesan-taida",
+    "href": "portfolio/UAS/paper-taida.html#kerangka-strategi-pesan-taida",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "3 Kerangka Strategi Pesan TAIDA",
+    "text": "3 Kerangka Strategi Pesan TAIDA\n\n3.1 Peta Transisi Keadaan TAIDA dan Edukasi ASK\n\n\n\n\n\n\n\n\n\n\nTahap TAIDA\nStatus Awal → Target Komunikan\nFokus Edukasi ASK\nPesan Inti (Core Message)\nRepertoar & Bukti Pendukung\n\n\n\n\nTarget\nMahasiswa pengguna Python umum → merasa pesannya relevan langsung dengan praktik riset/kompetisi mereka.\nPerception (relevansi peran)\nArtefak ini dirancang khusus bagi mahasiswa pengguna Python dan AI yang ingin hasil analisisnya cepat sekaligus dapat dipertanggungjawabkan.\nPenyebutan langsung konteks riset & kompetisi; data discovery dari 3 calon pengguna.\n\n\nAttention\nMerasa aman selama skrip tidak error → tersadar akan ancaman silent error.\nPerception & Knowledge\n“Skrip AI Anda berjalan mulus tanpa error—tetapi 8 baris duplikat diam-diam menggeser hasil statistik Anda.”\nKontras konkret dataset sintetis 150 baris mentah vs 142 baris bersih pasca-deduplikasi.\n\n\nInterest\nSkeptis validasi itu rumit → ingin tahu cara kerja alur terstruktur yang ringkas.\nKnowledge & Skill\n“Studi Kasus 04.04.01 menyatukan siklus PUDAL, notebook S-C01/S-C02, dan prompt teruji P-C02 menjadi satu alur reproduksibel.”\nPeta integrasi Knowledge–Skill–Prompt pada 04-coding-data.\n\n\nDesire\nMasih ragu apakah sepadan dengan waktunya → yakin audit human-in-the-loop memberi keunggulan nyata.\nAttitude & Skill\n“Potensi kesalahan AI terdokumentasi terbuka dan setiap angka terverifikasi manual—membuat analisis Anda siap diuji dosen maupun juri.”\nBukti audit AI, hasil uji konsisten lintas-tim (Tim 07 & Tim 08), dan approval PR #16.\n\n\nAction\nPaham secara konsep → berkomitmen menerapkan pada dataset berikutnya.\nSkill (aksi terukur)\n“Sebelum memodelkan dataset berikutnya, jalankan sanity check 3 lapis dan gunakan kerangka prompt P-C02 dari Studi Kasus 04.04.01.”\nTautan langsung ke 04.04.01, 04-03-02-p-c02.qmd, dan checklist eksekusi cepat.\n\n\n\n\n\n3.2 Naskah Pesan Operasional per Fase TAIDA\nAgar strategi dapat langsung diterapkan dalam showcase kelas maupun dokumentasi portal Triune, berikut rancangan pesan operasional per fase:\n\nFase Target (Audience Framing): &gt; “Untuk teman-teman mahasiswa yang sedang mengolah data riset kuliah atau mengejar tenggat kompetisi data science dengan Python dan bantuan AI—alur ini tidak dibuat untuk melarang penggunaan AI, melainkan untuk memastikan kecepatan kerja Anda tidak dirusak oleh data yang belum tervalidasi.”\nFase Attention (Cognitive Disruption): &gt; “Masalah paling berbahaya dalam analisis data bukan pesan SyntaxError berwarna merah—karena itu langsung terlihat. Masalah paling berbahaya adalah silent error: kode buatan AI berjalan mulus 100%, tetapi 8 baris duplikat, nilai kosong tersembunyi, atau anomali format membuat angka rata-rata dan kesimpulan riset Anda meleset tanpa peringatan.”\nFase Interest (Structured Pathway): &gt; “Melalui Studi Kasus 04.04.01, kami memetakan siklus PUDAL Putaran 1 & 2 yang menghubungkan prinsip validasi (Knowledge), eksekusi notebook Python (S-C01/S-C02), dan kerangka prompt teruji (P-C02 / 04-03-02-p-c02.qmd). Dalam dataset sintetis kami, proses ini menelusuri secara transparan bagaimana 150 baris data mentah diaudit hingga menyisakan 142 baris valid yang konsisten.”\nFase Desire (Evidence & Credibility): &gt; “Keunggulannya bukan hanya pada kode yang bersih, tetapi pada keterlacakan (traceability). Setiap asumsi dan potensi kesalahan skrip AI dicatat dan diverifikasi manusia secara eksplisit. Alur ini telah diuji lintas-tim bersama Tim 08 dan disetujui pada peer review PR #16 dengan hasil pembersihan yang sepenuhnya reproduksibel.”\nFase Action (Concrete Next Step): &gt; “Pada notebook Python Anda berikutnya, terapkan tiga langkah sebelum menyentuh fungsi statistik atau pemodelan: (1) cek jumlah baris, duplikasi, missing values, dan tipe data; (2) pakai kerangka prompt P-C02 agar AI memaparkan asumsi pembersihannya; dan (3) verifikasi manual selisih baris sebelum–sesudah pembersihan.”\n\n\n\n3.3 Antisipasi Keberatan (Objection Handling)\nDalam komunikasi berbasis TAIDA, keberatan audiens tidak dihadapi secara defensif, melainkan melalui respons responsif-apresiatif:\n\n\n\n\n\n\n\n\nKeberatan Umum Mahasiswa\nSumber Filter SWOT\nRespons Komunikasi Responsif-Apresiatif\n\n\n\n\n“Kalau harus cek manual semua, nanti pengerjaan kompetisi atau tugas jadi terlalu lama.”\nThreat terhadap tenggat waktu\n“Benar, efisiensi waktu sangat krusial saat mengejar tenggat. Justru karena itu 04.04.01 memadukan AI untuk membuat draf kode dan P-C02 untuk mempercepat audit, sehingga Anda hanya memverifikasi titik kritis (seperti selisih 150 → 142 baris) alih-alih mengulang analisis dari nol saat hasil akhir dicurigai keliru.”\n\n\n“AI terbaru sudah sangat pintar menulis kode Python, jarang salah.”\nOver-trust pada AI (Attitude)\n“AI memang sangat kuat di sintaksis dan pola umum. Namun AI tidak selalu memahami konteks domain dataset Anda—ia bisa menghapus atau mempertahankan duplikasi dengan kunci kolom yang keliru tanpa memunculkan error. Verifikasi manusia menjaga agar keputusan analitis tetap berada di tangan Anda.”"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#sinergi-triune-ii-ci-dan-ai-dalam-solusi-04.04.01",
+    "href": "portfolio/UAS/paper-taida.html#sinergi-triune-ii-ci-dan-ai-dalam-solusi-04.04.01",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "3 Sinergi Triune (II, CI, dan AI) dalam Solusi 04.04.01",
+    "text": "3 Sinergi Triune (II, CI, dan AI) dalam Solusi 04.04.01\nKeberhasilan pesan TAIDA ditopang oleh arsitektur nyata di balik artefak 04.04.01 yang membagi peran secara seimbang antara Individual Intelligence (II), Collective Intelligence (CI), dan Artificial Intelligence (AI):\n\n\n\n\n\n\n\n\nPilar Triune\nPeran Nyata dalam Pengembangan Studi Kasus 04.04.01\nDampak terhadap Kualitas Pesan & Artefak\n\n\n\n\nIndividual Intelligence (II)\nKetua Tim 07 (18225029) merancang skenario 04.04.01, melakukan validasi dan deduplikasi manual dataset sintetis (150 → 142 baris), serta memverifikasi ulang kode Python dan perhitungan statistik.\nMenjamin akuntabilitas substantif; pesan yang disampaikan di showcase berdiri di atas verifikasi tangan pertama.\n\n\nCollective Intelligence (CI)\nKoordinasi sprint 5 hari Tim 07 (Fakhri, Ragawa, Maximillian, Nabil, Azka), integrasi lintas-tim dengan Tim 08 (S-C01/S-C02 dan P-C02), serta alur Git (PR #16) dan tindak lanjut peer review.\nMenghilangkan blind spot individu—seperti temuan reviewer Tim 08 terkait validitas tautan relatif ke 04-03-02-p-c02.qmd pasca-merge.\n\n\nArtificial Intelligence (AI)\nMembantu generasi awal dataset sintetis, kerangka kode data cleaning Python, dan draf dokumentasi Quarto (.qmd), dengan audit human-in-the-loop untuk mencatat potensi kesalahan AI.\nMempercepat produksi draf tanpa mengorbankan kebenaran teknis maupun kejujuran ilmiah."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#evaluasi-uji-pengguna-dan-keterbatasan",
+    "href": "portfolio/UAS/paper-taida.html#evaluasi-uji-pengguna-dan-keterbatasan",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "5 Evaluasi, Uji Pengguna, dan Keterbatasan",
+    "text": "5 Evaluasi, Uji Pengguna, dan Keterbatasan\n\n5.1 Validasi Lintas Tim (PR #16)\nEfektivitas operasional artefak dan kejelasan alur komunikasinya divalidasi melalui dua lapis pemeriksaan pada repositori resmi azral1962/kipp-triune-academic-commons:\n\nReview Lintas Tim (Peer Review) oleh Dua Reviewer Tim 08: Pada 6 Desember 2026, Pull Request #16 memperoleh status Approve dari dua reviewer Tim 08:\n\nTio Christian Doly Silitonga (18225057, Tim 08) mengonfirmasi bahwa deduplikasi dataset (150 → 142 baris unik, r = 0.727), pemetaan siklus PUDAL, rujukan assert, dan transparansi verifikasi AI telah akurat tanpa klaim kausal berlebihan, dengan saran tindak lanjut memastikan tautan relatif menuju 04-03-02-p-c02.qmd tetap valid setelah merge ke main.\nAriya Nanda Harimawan (18225089, Tim 08) mengonfirmasi kejelasan urutan TAIDA dan PUDAL serta etika penggunaan data sintetis, dengan saran menyelaraskan estimasi durasi learning path (2,5–3 jam jalur inti + ±1,5 jam pendalaman Tim 08) agar total waktu eksplisit bagi pembelajar.\n\nValidasi Otomatis, Integrasi Lintas-Tim, & Merge ke main: Skrip pemeriksaan check_artifacts.py dan check_portal.py lulus (PASS), integrasi bersama kolaborator Tim 08 (Eka Suci Ramadhani 18225063 & Muhammad Faisal Ramadhan 18225085) berjalan konsisten, dan PR #16 resmi di-merge ke branch main oleh dosen (azral1962) pada 7 Desember 2026 (commit c43eeef).\n\n\n\n5.2 Keterbatasan\nSecara jujur, rancangan dan validasi saat ini memiliki tiga batas ruang lingkup:\n\nSkala dan Sifat Dataset: Uji reproduksibilitas saat ini dilakukan pada dataset sintetis terkurasi (150 baris → 142 baris) demi kemudahan audit pembelajaran; dataset riset dunia nyata yang jauh lebih besar, tidak terstruktur, atau berasal dari banyak sumber membutuhkan strategi profiling dan pengujian performa tambahan.\nBatas Pengukuran Perubahan Perilaku Jangka Panjang: Uji lintas-tim membuktikan keterbacaan, konsistensi teknis, dan reproduksibilitas artefak, tetapi belum mengukur secara longitudinal apakah mahasiswa tetap konsisten menerapkan sanity check pada proyek riset atau kompetisi beberapa bulan setelahnya.\nKetergantungan pada Disiplin Pengguna: Meskipun kerangka P-C02 dan alur PUDAL menurunkan friksi pemeriksaan, pencegahan silent error tetap bergantung pada kesediaan pengguna menjalankan verifikasi human-in-the-loop dan tidak sekadar melewati bagian refleksi audit."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#kesimpulan",
+    "href": "portfolio/UAS/paper-taida.html#kesimpulan",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "6 Kesimpulan",
+    "text": "6 Kesimpulan\nKebiasaan mahasiswa memproses dataset mentah tanpa validasi kualitas data dan bergantung pada kode AI tanpa verifikasi manual adalah persoalan ganda—teknis sekaligus komunikatif. Melalui perancangan Pesan TAIDA yang terintegrasi dengan Studi Kasus 04.04.01:\n\nDiagnosis ASK & SWOT subjektif menunjukkan bahwa hambatan utama bukan ketiadaan niat baik, melainkan over-trust terhadap kode bebas error dan ketiadaan alur audit yang ringkas.\nStrategi Pesan TAIDA mentransisikan mahasiswa dari ilusi keamanan sintaksis (Attention melalui kasus silent error 150 → 142 baris) menuju adopsi alur terstruktur siklus PUDAL (S-C01/S-C02 dan P-C02), keyakinan berbasis bukti uji lintas-tim (Desire), hingga tindakan sanity check konkret (Action).\nSinergi Triune (II, CI, dan AI) yang dibuktikan melalui sprint Tim 07, uji lintas-tim bersama Tim 08, dan approval PR #16 memperlihatkan bahwa kolaborasi manusia dan AI yang transparan mampu menghasilkan sumber belajar akademik yang akurat, reproduksibel, dan dapat digunakan kembali."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#problem-akademik",
+    "href": "portfolio/UAS/slide-taida.html#problem-akademik",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "Problem Akademik",
+    "text": "Problem Akademik\nKebiasaan berisiko mahasiswa pengguna Python (riset & kompetisi):\n\nLangsung memproses atau memodelkan dataset mentah tanpa validasi kualitas data (mengabaikan duplikasi baris, missing values, dan anomali format).\nBergantung pada kode buatan AI tanpa verifikasi manual, sehingga berisiko menghasilkan silent error dan statistik keliru.\n\n\nKode berjalan tanpa syntax error ≠ data bersih dan statistik benar."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#kebutuhan-pengguna-discovery",
+    "href": "portfolio/UAS/slide-taida.html#kebutuhan-pengguna-discovery",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "Kebutuhan Pengguna (Discovery)",
+    "text": "Kebutuhan Pengguna (Discovery)\nPemetaan terhadap 3 mahasiswa pengguna Python untuk riset & kompetisi data science:\n\nTerburu-buru ke pemodelan: Melewati sanity check awal karena ingin cepat melihat hasil.\nSulit mendeteksi hallucination AI: Kode pembersihan data dari AI tampak rapi, tetapi asumsi logikanya sering tidak sesuai konteks dataset.\nButuh alur ringkas & reproduksibel: Menginginkan panduan terstruktur sebelum analisis dimulai."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#solusi-studi-kasus-04.04.01",
+    "href": "portfolio/UAS/slide-taida.html#solusi-studi-kasus-04.04.01",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "3. Solusi: Studi Kasus 04.04.01",
+    "text": "3. Solusi: Studi Kasus 04.04.01\nAlur analisis dataset akademik terverifikasi berbasis Siklus PUDAL (Putaran 1 & 2):\n\n\n\n\n\n\n\n\n\n\n\n\nMengintegrasikan Knowledge (K-C01/K-C02), Skill (S-C01/S-C02), dan Prompt (P-C01/P-C02 / 04-03-02-p-c02.qmd).\nTransparan mendokumentasikan deduplikasi (150 → 142 baris unik), 6 assert, serta potensi kesalahan kode AI.\n\n\nJelaskan bagaimana Studi Kasus 04.04.01 menyatukan modul Knowledge, Skill, dan Prompt dari ekosistem Triune menjadi dua putaran siklus PUDAL yang dapat direproduksi siapa saja."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#pesan-taida-target-attention",
+    "href": "portfolio/UAS/slide-taida.html#pesan-taida-target-attention",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "4. Pesan TAIDA — Target & Attention",
+    "text": "4. Pesan TAIDA — Target & Attention\n\n\nTarget\n\nMahasiswa tingkat awal & menengah pengguna Python.\nKonteks: riset akademik dan kompetisi data science.\nAktif memakai AI, ingin bekerja cepat sekaligus akurat.\n\n\nAttention\n\n\n\n\n\n\n\nFakta Penggugah Perhatian\n\n\nKode AI tanpa traceback error bukan jaminan kebenaran.\n\n\n\n\n\nPada dataset sintetis 04.04.01, 8 baris duplikat (150 → 142 baris) dan anomali format lolos tanpa memicu syntax error Python.\n\n\n\nPada fase Target kita menyasar analis mahasiswa tanpa nada menggurui. Pada fase Attention kita memutus ilusi bahwa tidak ada error berarti hasil statistik sudah valid."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#pesan-taida-interest-desire",
+    "href": "portfolio/UAS/slide-taida.html#pesan-taida-interest-desire",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "5. Pesan TAIDA — Interest & Desire",
+    "text": "5. Pesan TAIDA — Interest & Desire\n\n\nInterest (Mengapa Relevan?)\n\nRingkas & sistematis: Siklus PUDAL memadukan notebook S-C01/S-C02 dan prompt P-C02.\nTidak melarang AI—justru memaksa AI menjelaskan asumsi pembersihannya sebelum kode dijalankan.\n\n\nDesire (Bukti Nilai Tambah)\n\nTransparan: Potensi kesalahan AI dicatat dan diaudit secara human-in-the-loop.\nTeruji lintas-tim: Konsisten saat dijalankan ulang oleh penguji Tim 08 (150 → 142 baris).\nKredibel: Hasil analisis siap dipertanggungjawabkan ke dosen & juri.\n\n\n\nInterest dibangun lewat struktur PUDAL yang praktis; Desire dikuatkan dengan bukti nyata bahwa pendekatan human-in-the-loop menjaga kredibilitas tanpa memperlambat kerja."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#pesan-taida-action",
+    "href": "portfolio/UAS/slide-taida.html#pesan-taida-action",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "6. Pesan TAIDA — Action",
+    "text": "6. Pesan TAIDA — Action\n\n\n\n\n\n\n\nAjakan Tindakan Konkret pada Dataset Berikutnya\n\n\nTerapkan 3 langkah wajib sebelum menjalankan statistik atau melatih model:\n\n\n\n\n\nSanity Check 3 Lapis: Periksa jumlah baris, duplikasi, missing values, dan anomali format.\nGunakan Kerangka Prompt P-C02: Minta AI memaparkan asumsi kolom & dampak penghapusan data (04-03-02-p-c02.qmd).\nVerifikasi Manual Sebelum–Sesudah: Cocokkan selisih baris (mis. 150 → 142) dan verifikasi ulang metrik statistik.\n\n\nTutup bagian TAIDA dengan ajakan aksi yang sangat spesifik dan berfriksi rendah agar audiens bisa langsung mempraktikkannya di notebook Python mereka hari ini juga."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#sinergi-triune-ii-ci-dan-ai",
+    "href": "portfolio/UAS/slide-taida.html#sinergi-triune-ii-ci-dan-ai",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "Sinergi Triune: II, CI, dan AI",
+    "text": "Sinergi Triune: II, CI, dan AI\n\n\n\n\n\n\n\nPilar\nKontribusi Nyata pada Studi Kasus 04.04.01\n\n\n\n\nII (Individual)\nKetua Tim (18225029): merancang skenario 04.04.01, validasi & deduplikasi manual (150 → 142 baris), serta verifikasi ulang kode Python & statistik.\n\n\nCI (Collective)\nSprint 5 hari Tim 07 (Fakhri, Ragawa, Maximillian, Nabil, Azka), integrasi lintas-tim dengan Tim 08 (S-C01/S-C02, P-C02), dan alur PR #16.\n\n\nAI (Artificial)\nDraf awal dataset sintetis, kerangka kode cleaning, dan draf .qmd — seluruhnya diaudit secara human-in-the-loop."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#review-lintas-tim-uji-pengguna",
+    "href": "portfolio/UAS/slide-taida.html#review-lintas-tim-uji-pengguna",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "Review Lintas Tim & Uji Pengguna",
+    "text": "Review Lintas Tim & Uji Pengguna\n\nReview Lintas Tim: Approved oleh Tio Christian Doly Silitonga (18225057, Tim 08) pada 6 Desember 2026.\n\nMengonfirmasi deduplikasi 150 → 142 baris, siklus PUDAL, dan transparansi verifikasi AI reproduksibel.\nRevisi: Memastikan tautan relatif ke 04-03-02-p-c02.qmd tetap valid setelah merge ke main.\n\nUji Pengguna: Uji integrasi lintas-tim (Tim 07 & Tim 08) pada notebook S-C01/S-C02 menghasilkan output konsisten dan mudah diikuti."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#dampak-keterbatasan-tindak-lanjut",
+    "href": "portfolio/UAS/slide-taida.html#dampak-keterbatasan-tindak-lanjut",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "Dampak, Keterbatasan, & Tindak Lanjut",
+    "text": "Dampak, Keterbatasan, & Tindak Lanjut\n\nDampak: Menyediakan pola kerja reproduksibel untuk mencegah silent error dan ketergantungan buta pada kode AI.\nKeterbatasan: Baru diuji pada dataset sintetis terkurasi (150 baris); belum diuji pada dataset mentah multi-sumber berskala besar.\nLangkah Lanjut: Menguji alur 04.04.01 pada dataset riset/kompetisi nyata di luar skenario sintetis."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#terima-kasih",
+    "href": "portfolio/UAS/slide-taida.html#terima-kasih",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "Terima Kasih",
+    "text": "Terima Kasih\nPortfolio & Dokumen Terkait:\n\nIndeks Portfolio UAS\nPaper Pesan TAIDA\nRepo Resmi: kipp-triune-academic-commons (04-coding-data · PR #16)"
+  },
+  {
+    "objectID": "slides/minggu-08.html",
+    "href": "slides/minggu-08.html",
+    "title": "Minggu 8 — UTS KIPP",
+    "section": "",
+    "text": "UTS menguji diagnosis, validasi, pemilihan repertoar, eksekusi, evaluasi, adaptasi, dan refleksi. Respons target mengubah alur percakapan. Keberhasilan tidak mensyaratkan target selalu setuju."
+  },
+  {
+    "objectID": "portfolio/week-15.html#person-character-dan-performance-plan",
+    "href": "portfolio/week-15.html#person-character-dan-performance-plan",
+    "title": "Capstone Performance Portfolio",
+    "section": "Person, character, dan performance plan",
+    "text": "Person, character, dan performance plan\nSaya memfasilitasi pertemuan evaluasi akhir bersama Ketua Umum Organisasi, Koordinator Helpdesk & Registrasi, perwakilan Tim Pengembang Back-End, dan Perwakilan Anggota untuk memutuskan kelanjutan sistem pencarian satu layar dan laman cek status mandiri setelah selesainya masa uji coba acara puncak.\n\nCharacter: Fasilitator evaluasi dan pengembang prototipe mahasiswa; bukan pemilik kebijakan maupun pengelola infrastruktur permanen.\nInitial states: Koordinator Helpdesk merasakan penurunan antrean tetapi khawatir beban pemeliharaan data; Tim Back-End menyetujui arsitektur read-only dengan batas keamanan ketat; Perwakilan Anggota menginginkan fitur kirim ulang token otomatis; Ketua Umum menunggu rekomendasi berbasis bukti.\nObjective: Menghasilkan keputusan berbasis bukti lapangan—dilanjutkan dengan pengalihan kepemilikan resmi, dimodifikasi, atau dihentikan—lengkap dengan penanggung jawab (owner), batas risiko, catatan keberatan (dissent), dan jadwal peninjauan ulang.\nPlan: Paparan ringkasan bukti 3 menit \\(\\rightarrow\\) verifikasi interpretasi bersama \\(\\rightarrow\\) diskusi opsi keberlanjutan \\(\\rightarrow\\) negosiasi kepemilikan (ownership transition) \\(\\rightarrow\\) penutupan dengan kesepakatan tertulis.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "href": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
+    "title": "Capstone Performance Portfolio",
+    "section": "Evidence dan decisive adaptation",
+    "text": "Evidence dan decisive adaptation\nData uji coba acara puncak mencatat 64 akses laman cek status mandiri, penurunan median waktu layanan di meja verifikasi dari kisaran 3–4 menit menjadi 35 detik, terdapat 2 keterlambatan sinkronisasi akibat gangguan jaringan lokal selama 4 menit, dan 0 insiden kebocoran data pribadi. Sampel berasal dari satu rangkaian acara organisasi tanpa kelompok kontrol eksperimental penuh.\n\nSaya (Fakhri): “Data hasil uji coba mendukung penerapan permanen sistem ini beserta penambahan fitur kirim ulang token mandiri untuk seluruh kegiatan organisasi ke depan.”\nKoordinator Helpdesk: “Saya keberatan jika langsung ditambah fitur kirim ulang token mandiri tanpa penambahan staf. Dua kali gangguan sinkronisasi kemarin saja sudah membuat petugas kami kewalahan menangani komplain manual.”\nSaya (Fakhri): “Saya terlalu terburu-buru mengusulkan perluasan fitur otomatis. Apakah kendala utama tim Anda terletak pada tampilan pencariannya, atau pada siapa yang bertanggung jawab menangani antrean saat sinkronisasi jaringan terganggu?”\nKoordinator Helpdesk: “Pada kejelasan penanggung jawab (owner). Saat jaringan melambat, petugas meja depan yang menerima komplain peserta, tetapi kami tidak punya akses untuk mereset antrean sinkronisasi.”\nTim Back-End: “Kami bersedia memegang monitoring teknis dan pemeliharaan skrip read-only untuk kegiatan besar berikutnya, asalkan fitur tetap dibatasi pada cek status tanpa pengiriman token otomatis dari sisi pengguna.”\n\nSaya segera menghentikan usulan ekspansi fitur kirim ulang token mandiri. Respons dari Koordinator Helpdesk dan Tim Back-End menunjukkan adanya ketidaksesuaian antara ambisi fitur dan kesiapan kepemilikan risiko operasional (risk ownership).",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#outcome",
+    "href": "portfolio/week-15.html#outcome",
+    "title": "Capstone Performance Portfolio",
+    "section": "Outcome",
+    "text": "Outcome\nAgreement: Sistem pencarian satu layar dan laman cek status mandiri (read-only) disetujui untuk diadopsi sebagai standar operasional kegiatan besar organisasi; Tim Pengembang Back-End resmi mengambil alih kepemilikan (owner) pemeliharaan teknis dan monitoring jaringan; petugas meja bantuan dilengkapi tombol pengalihan manual (fallback) tanpa beban memperbaiki skrip; saya menyelesaikan tugas sebagai pengembang prototipe setelah menyerahkan dokumentasi teknis dan melakukan masa transisi selama 1 minggu.\nSpecific disagreement: Perwakilan Anggota tetap mencatat keberatan spesifik (dissent) karena peserta yang salah memasukkan alamat email saat pendaftaran belum dapat memicu pengiriman ulang token secara mandiri. Fitur tersebut ditunda hingga tersedia mekanisme verifikasi berlapis dan pengujian keamanan oleh Tim Back-End, yang akan ditinjau kembali pada rapat evaluasi awal kepengurusan berikutnya.\nRelationship outcome: Koordinator Helpdesk menyatakan kekhawatirannya terkait beban petugas benar-benar diakomodasi dalam keputusan; Tim Back-End menerima batas kepemilikan teknis yang realistis; keberatan Perwakilan Anggota terdokumentasi resmi dalam notulensi tanpa dihapus demi konsensus semu.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "href": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "title": "Capstone Performance Portfolio",
+    "section": "Observer feedback dan replay",
+    "text": "Observer feedback dan replay\nRekan pengamat (observer) mencatat bahwa adaptasi keputusan saya sudah tepat dan substantif, namun pada kalimat pembuka saya menggunakan frasa “data mendukung penerapan permanen” yang terlalu menyimpulkan kausalitas. Pada sesi latihan ulang (replay), kalimat pembuka tersebut diperbaiki menjadi: “Data awal uji coba menunjukkan waktu verifikasi di meja layanan cenderung membaik, sementara dua kejadian keterlambatan jaringan membuka isu kejelasan penanggung jawab teknis. Mari kita uji interpretasi ini bersama sebelum menentukan batas kelanjutannya.”",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "href": "portfolio/week-15.html#ai-critique-dan-reflection",
+    "title": "Capstone Performance Portfolio",
+    "section": "AI critique dan reflection",
+    "text": "AI critique dan reflection\nAI dimanfaatkan untuk menyusun tabulasi ringkasan metrik dan memeriksa kelengkapan catatan mitigasi risiko pada draf notulensi. Saat diuji, AI sempat menghasilkan rekomendasi “lanjutkan perluasan seluruh fitur otomatis berdasarkan tingginya angka 64 kunjungan”—rekomendasi tersebut saya tolak karena mengabaikan kendala kapasitas petugas dan batas keamanan data. Seluruh perhitungan angka diverifikasi manual dan transkrip rapat tidak diunggah ke layanan AI.\nRefleksi lintas semester: Pelajaran paling mendasar dari seluruh rangkaian portofolio KIPP ini adalah bahwa komunikasi interpersonal dan publik yang efektif tidak diukur dari seberapa persuasif kita memaksakan solusi awal, melainkan dari kesediaan membiarkan respons dan batasan nyata lawan bicara mengoreksi asumsi, tujuan, hingga desain solusi kita sendiri. Menyerahkan kepemilikan sistem kepada unit yang berwenang dan mundur dari peran operator merupakan bentuk tanggung jawab profesional agar solusi tetap berkelanjutan tanpa bergantung pada satu individu.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#ringkasan-penugasan-discovery-dan-kontribusi-tim",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#ringkasan-penugasan-discovery-dan-kontribusi-tim",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Ringkasan Penugasan, Discovery, dan Kontribusi Tim",
+    "text": "Ringkasan Penugasan, Discovery, dan Kontribusi Tim\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\nStudi Kasus 04.04.01 (C-C01) (04-04-01-c-c01.qmd) & Learning Path Tema 04 (learning-paths/04-coding-data.qmd) — Alur analisis dataset akademik terverifikasi berbasis siklus PUDAL Putaran 1 & 2 (6 assert, 150 → 142 baris unik, r = 0.727), mengintegrasikan Knowledge (K-C01/K-C02), Skill (S-C01/S-C02), dan Prompt (P-C01/P-C02).\nPemetaan kebutuhan terhadap 3 mahasiswa tingkat awal–menengah pengguna Python untuk riset kuliah & kompetisi data science (Responden R1–R3, identitas disamarkan demi privasi):1. R1 langsung menghitung korelasi dan menjalankan pemodelan dari berkas .csv mentah tanpa mengecek baris duplikat atau missing values.2. R2 mengandalkan kode data cleaning buatan AI dan tidak menyadari adanya kesalahan logika diam-diam (silent error) karena skrip tidak memunculkan syntax error.3. R3 membutuhkan panduan terpadu yang menghubungkan contoh dataset, notebook Python, prompt audit AI, dan daftar validasi manual sebelum analisis.\nFakhri Athallah Dwi Andeo (18225029): Ketua Tim (L/C) & All-Rounder — penulis utama Studi Kasus 04.04.01 (C-C01) & learning-paths/04-coding-data.qmd, validasi & deduplikasi dataset sintetis (150 → 142 baris, 6 assert, r = 0.727), koordinasi sprint 5 hari, integrasi lintas-tim dengan Tim 08, dan pengelolaan PR #16.Azka Fathiyya Haryadi (18225041): Co-author & penyusun aset visual Studi Kasus 04.04.01.Ragawa Bhramastya Aquila S (18225037): Penyusun modul Knowledge 04.01.01 (K-C01).Maximillian Jose Andreas A (18225023): Penyusun tutorial Skill 04.02.01 (S-C01).Muhammad Nabil Aizar Ramadhan (18225087): Penyusun modul Prompt AI 04.03.01 (P-C01).Kolaborator Tim 08: Eka Suci Ramadhani (18225063) & Muhammad Faisal Ramadhan (18225085) — integrasi artefak K-C02 (04.01.02), S-C02 (04.02.02), dan P-C02 (04.03.02).\nPull Request #16 (branch Fkkhrri:tim-07/04-04-01-case-study → azral1962:main, commit merge c43eeef). Terhubung dengan PR artefak anggota Tim 07 (04.01.01, 04.02.01, 04.03.01, visual 04.04.01) dan Tim 08 (04.01.02, 04.02.02, 04.03.02).\nMerged ke branch main oleh dosen (azral1962) pada 7 Desember 2026 setelah approved oleh dua reviewer Tim 08 dan lulus check_artifacts.py serta check_portal.py."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#rincian-kontribusi-individual-fakhri-18225029",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#rincian-kontribusi-individual-fakhri-18225029",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Rincian Kontribusi Individual (Fakhri — 18225029)",
+    "text": "Rincian Kontribusi Individual (Fakhri — 18225029)\n\nPerancangan Skenario & Arsitektur PUDAL (04-04-01-c-c01.qmd): Menyusun skenario kasus integratif dua putaran—Putaran 1 (simulasi kesalahan pembersihan naif) dan Putaran 2 (validasi ketat dengan 6 assert, n = 142 mahasiswa unik, dan asosiasi r = 0.727 dengan batasan non-kausal)—serta menyusun bagian Ruang Integrasi Kontribusi Tim 08 (K-C02, S-C02, P-C02).\nPenyusunan Learning Path Tema 04 (learning-paths/04-coding-data.qmd): Menghubungkan jalur belajar artefak Tim 07 dan Tim 08 lengkap dengan rubrik asesmen agar pembelajar dapat menavigasi dari pembersihan data, analisis, prompt AI, hingga studi kasus secara utuh.\nValidasi Dataset & Verifikasi Statistik Manual: Mengaudit dan membersihkan dataset sintetis secara reproduksibel (150 baris mentah → 142 baris bersih), memverifikasi ulang kode Python dan perhitungan korelasi secara manual, serta memastikan check_artifacts.py dan check_portal.py lulus tanpa galat.\nKoordinasi Sprint & Git Workflow: Memimpin sprint 5 hari Tim 07, menyinkronkan kontribusi lintas-tim dengan Tim 08 tanpa konflik file, serta mengelola PR #16 dan penyesuaian tautan relatif lintas artefak pasca-peer review."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#ringkasan-review-lintas-tim-uji-pengguna-dan-revisi",
+    "href": "portfolio/UAS/02-review-dan-uji.html#ringkasan-review-lintas-tim-uji-pengguna-dan-revisi",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Ringkasan Review Lintas Tim, Uji Pengguna, dan Revisi",
+    "text": "Ringkasan Review Lintas Tim, Uji Pengguna, dan Revisi\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim #1 (Tim 08)\nReviewer: Tio Christian Doly Silitonga (18225057, Tim 08), 6 Desember 2026 — Keputusan: Approve.Konfirmasi mutu: Deduplikasi dataset (150 → 142 baris unik, r = 0.727), pemetaan siklus PUDAL Putaran 1 & 2, rujukan 6 assert, serta transparansi verifikasi AI dinyatakan akurat dan reproduksibel tanpa klaim kausal berlebihan.Saran tindak lanjut: Memastikan tautan relatif menuju artefak 04-03-02-p-c02.qmd pada bagian penggunaan prompt tetap valid setelah PR P-C02 digabungkan ke main.\nMelakukan pemeriksaan dan penyesuaian path relatif menuju 04-03-02-p-c02.qmd di dalam 04-04-01-c-c01.qmd serta memverifikasi ulang konsistensi referensi lintas artefak Tim 07 & Tim 08 hingga PR #16 di-merge ke main.\nReviewer: Tio Christian Doly Silitonga (18225057, Tim 08) — Komentar Review PR #16.Revisi: Fakhri Athallah Dwi Andeo (18225029, Tim 07).\n\n\nReview lintas tim #2 (Tim 08)\nReviewer: Ariya Nanda Harimawan (18225089, Tim 08), 6 Desember 2026 — Keputusan: Approve.Konfirmasi mutu: Urutan TAIDA dan PUDAL, tabel perbandingan Putaran 1 dan 2, pembatasan interpretasi asosiasi (non-kausal), serta etika penggunaan data sintetis dinilai jelas dan relevan.Saran tindak lanjut: Menyelaraskan estimasi durasi pada learning path (2,5–3 jam) dengan keterangan tambahan jalur Tim 08 (±1,5 jam) agar total durasi eksplisit bagi pembelajar. (Catatan jujur reviewer: belum menjalankan ulang skrip secara lokal).\nMemperjelas pemetaan estimasi waktu total jalur belajar Tema 04 agar pembelajar mengetahui pemisahan durasi inti Tim 07 dan pendalaman jalur Tim 08.\nReviewer: Ariya Nanda Harimawan (18225089, Tim 08) — Review PR #16.\n\n\nUji pengguna & integrasi lintas tim\nSkenario uji: Uji integrasi lintas-tim antara Tim 07 & Tim 08 (bersama kolaborator Eka Suci Ramadhani 18225063 & Muhammad Faisal Ramadhan 18225085, serta evaluasi keterbacaan oleh 2 peninjau Tim 08 di atas) menjalankan alur pelatihan menggunakan dataset sintetis, notebook S-C01/S-C02, prompt P-C02, dan 6 validasi assert.Hasil: Alur mudah diikuti, output pembersihan data konsisten (150 → 142 baris, r = 0.727), dan skrip validasi check_artifacts.py + check_portal.py PASS.Batas uji: Menggunakan 100% dataset sintetis terkurasi (150 baris) dan baru diuji oleh sesama mahasiswa STI/STEI; belum diuji pada dataset mentah multi-sumber berskala besar.\nMengunci kejelasan tautan lintas modul (S-C01/S-C02 → P-C02 → C-C01) dan memastikan setiap klaim statistik dibatasi secara eksplisit sebagai korelasi/asosiasi pada data sintetis.\nTim 07 (18225029, 18225041) & Tim 08 (18225063, 18225085, 18225057, 18225089) pada PR #16."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#sumber-yang-diperiksa-privasi-data",
+    "href": "portfolio/UAS/02-review-dan-uji.html#sumber-yang-diperiksa-privasi-data",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Sumber yang Diperiksa & Privasi Data",
+    "text": "Sumber yang Diperiksa & Privasi Data\n\nArtefak Internal Triune yang Terintegrasi: 04.01.01 (K-C01), 04.02.01 (S-C01), 04.03.01 (P-C01), 04.04.01 (C-C01), serta kontribusi Tim 08 (04.01.02 K-C02, 04.02.02 S-C02, 04.03.02 P-C02 / 04-03-02-p-c02.qmd) dan learning-paths/04-coding-data.qmd.\nKeamanan & Privasi: 100% menggunakan dataset sintetis tanpa PII (Personally Identifiable Information), tanpa API key/kredensial, dan tanpa materi berhak cipta tanpa izin. Identitas 3 responden discovery disamarkan (R1–R3)."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#pemetaan-pesan-taida-dalam-penyajian",
+    "href": "portfolio/UAS/03-showcase.html#pemetaan-pesan-taida-dalam-penyajian",
+    "title": "Showcase dan Hasil",
+    "section": "Pemetaan Pesan TAIDA dalam Penyajian",
+    "text": "Pemetaan Pesan TAIDA dalam Penyajian\n\n\n\nTahap TAIDA\nSasaran Perubahan Keadaan\nPesan Inti dalam Showcase\nBukti Pendukung\n\n\n\n\nTarget\nMahasiswa tingkat awal–menengah pengguna Python (riset & kompetisi) yang aktif memakai AI.\nAlur ini dibuat untuk analis mahasiswa yang ingin bekerja cepat sekaligus menjaga integritas statistiknya.\nProfil 3 responden discovery (R1–R3).\n\n\nAttention\nMenghentikan ilusi “tidak ada error Python = hasil benar”.\n“Skrip AI berjalan mulus tanpa error, tetapi 8 baris duplikat diam-diam menggeser hasil statistik Anda.”\nPerbandingan Putaran 1 vs Putaran 2 (150 → 142 baris, r = 0.727).\n\n\nInterest\nMenunjukkan adanya alur validasi ringkas yang terstruktur.\nStudi Kasus 04.04.01 memadukan siklus PUDAL, 6 assert, notebook S-C01/S-C02, dan prompt auditor P-C02.\nDiagram integrasi Knowledge–Skill–Prompt di slide-taida.qmd.\n\n\nDesire\nMembangun keyakinan bahwa audit human-in-the-loop meningkatkan kredibilitas tanpa menghambat kerja.\nPotensi kesalahan AI terdokumentasi terbuka; alur telah diuji lintas-tim, approved dua reviewer Tim 08, dan merged ke main.\nBukti PR #16 & hasil check_artifacts.py PASS.\n\n\nAction\nMendorong adopsi langsung pada proyek data berikutnya.\nJalankan sanity check 3 lapis, pasang validasi assert, dan gunakan kerangka P-C02 sebelum menyimpulkan statistik.\nAkses langsung ke PR #16, paper-taida.qmd, dan slide-taida.qmd."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut",
+    "href": "portfolio/UAS/03-showcase.html#pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut",
+    "title": "Showcase dan Hasil",
+    "section": "Pertanyaan, Saran Tim Lain, Jawaban, dan Tindak Lanjut",
+    "text": "Pertanyaan, Saran Tim Lain, Jawaban, dan Tindak Lanjut\n\n\n\n\n\n\n\n\nSumber\nPertanyaan / Saran\nJawaban & Tindak Lanjut\n\n\n\n\nReviewer Tim 08 (Tio Christian Doly Silitonga, 18225057 — 6 Des 2026)\nPastikan tautan relatif menuju artefak 04-03-02-p-c02.qmd tetap valid setelah proses merge ke branch main.\nPath relatif di dokumen 04.04.01 telah diperiksa dan disesuaikan pada PR #16 agar navigasi antar-artefak tetap utuh pasca-merge; PR disetujui (approved).\n\n\nSesi Showcase Kelas\n[PERLU DATA NYATA: catat pertanyaan substantif dan saran dari tim lain saat sesi presentasi showcase kelas berlangsung]\n[PERLU DATA NYATA: catat jawaban tim dan rencana tindak lanjut pasca-showcase]"
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#identitas-tim-proyek",
+    "href": "portfolio/UAS/index.html#identitas-tim-proyek",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Identitas Tim & Proyek",
+    "text": "Identitas Tim & Proyek\n\n\n\nElemen\nKeterangan\n\n\n\n\nTim\nTim 07 (tim-07) — kolaborasi integrasi dengan Tim 08\n\n\nAnggota & NIM (Tim 07)\nFakhri Athallah Dwi Andeo (18225029 — Ketua Tim / L/C / All-Rounder); Ragawa Bhramastya Aquila S (18225037, 04.01.01 / K-C01); Maximillian Jose Andreas A (18225023, 04.02.01 / S-C01); Muhammad Nabil Aizar Ramadhan (18225087, 04.03.01 / P-C01); Azka Fathiyya Haryadi (18225041, co-author & visual 04.04.01 / C-C01)\n\n\nKolaborator & Reviewer (Tim 08)\nIntegrasi: Eka Suci Ramadhani (18225063), Muhammad Faisal Ramadhan (18225085) · Reviewer PR #16: Ariya Nanda Harimawan (18225089), Tio Christian Doly Silitonga (18225057)\n\n\nTema & Artefak Utama\n04-coding-data (Coding & Data Analysis) — Studi Kasus 04.04.01 (C-C01) & learning-paths/04-coding-data.qmd\n\n\nRepo Resmi & PR\nazral1962/kipp-triune-academic-commons · Pull Request #16 (Merged ke main oleh azral1962 pada 7 Desember 2026, commit c43eeef)\n\n\nPeriode\nSprint 5 hari — diajukan 5 Des 2026, approved 6 Des 2026, merged 7 Des 2026\n\n\nStatus\nSiap dinilai",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#navigasi-bukti-karya-tambahan",
+    "href": "portfolio/UAS/index.html#navigasi-bukti-karya-tambahan",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Navigasi Bukti & Karya Tambahan",
+    "text": "Navigasi Bukti & Karya Tambahan\n\n01 — Penugasan dan Kontribusi\n02 — Review, Uji Pengguna, dan Revisi\n03 — Showcase dan Hasil\n04 — Refleksi Individual\nPaper: Pesan TAIDA untuk Problem Akademik Analisis Data\nSlide Showcase (Reveal.js): Pesan TAIDA & Studi Kasus 04.04.01",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#pemetaan-bukti-terhadap-rubrik-penilaian-uas",
+    "href": "portfolio/UAS/index.html#pemetaan-bukti-terhadap-rubrik-penilaian-uas",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Pemetaan Bukti terhadap Rubrik Penilaian UAS",
+    "text": "Pemetaan Bukti terhadap Rubrik Penilaian UAS\n\n\n\nKriteria (assessment/uas.qmd)\nBobot\nLokasi Bukti Utama\n\n\n\n\nKontribusi individual\n25%\n01-penugasan-kontribusi.qmd, 04-refleksi-individual.qmd\n\n\nKomunikasi dan TAIDA\n25%\n03-showcase.qmd, paper-taida.qmd, slide-taida.qmd\n\n\nKolaborasi dan peer review\n20%\n01-penugasan-kontribusi.qmd, 02-review-dan-uji.qmd\n\n\nKualitas dan kegunaan artefak\n20%\n02-review-dan-uji.qmd, paper-taida.qmd\n\n\nRefleksi dan integritas AI\n10%\n02-review-dan-uji.qmd, 04-refleksi-individual.qmd",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#metode-dan-kedudukan-kerangka",
+    "href": "portfolio/UAS/paper-taida.html#metode-dan-kedudukan-kerangka",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "2 Metode dan Kedudukan Kerangka",
+    "text": "2 Metode dan Kedudukan Kerangka\nMakalah ini menggunakan pendekatan perancangan komunikasi akademik berbasis kasus (case-based communication design) yang dioperasionalkan melalui tiga kerangka kerja terpadu:\n\nTAIDA sebagai Arsitektur Transisi Keadaan (State-Transition): TAIDA (Target, Attention, Interest, Desire, Action) diposisikan bukan sekadar urutan slide presentasi, melainkan platform strategi edukasi ASK yang memandu perubahan keadaan batin komunikan secara bertahap—tetap fleksibel terhadap keberatan baru di tengah percakapan.\nSiklus PUDAL (Putaran 1 & 2) sebagai Tulang Punggung Teknis: Dalam Studi Kasus 04.04.01, siklus PUDAL mengorganisasi iterasi diagnosis masalah data, penyusunan & pengujian kode/prompt, evaluasi anomali, hingga konfirmasi hasil bersih (150 → 142 baris).\nModel Triune (II, CI, AI) sebagai Tata Kelola Kualitas: Kecerdasan Individual (II) memegang tanggung jawab desain dan verifikasi kebenaran substantif; Kecerdasan Kolektif (CI) menyediakan disiplin sprint tim, integrasi lintas-tim, dan peer review; sedangkan Kecerdasan Artifisial (AI) dibatasi sebagai akselerator draf yang selalu diaudit manusia."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#sinergi-triune-ii-ci-dan-ai-dalam-implementasi-studi-kasus-04.04.01",
+    "href": "portfolio/UAS/paper-taida.html#sinergi-triune-ii-ci-dan-ai-dalam-implementasi-studi-kasus-04.04.01",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "4 Sinergi Triune (II, CI, dan AI) dalam Implementasi Studi Kasus 04.04.01",
+    "text": "4 Sinergi Triune (II, CI, dan AI) dalam Implementasi Studi Kasus 04.04.01\n\n4.1 Alur Integrasi Artefak pada Ekosistem 04-coding-data\nStudi Kasus 04.04.01 tidak berdiri sendiri sebagai dokumen terisolasi, melainkan bertindak sebagai simpul integratif dalam direktori 04-coding-data pada repositori resmi kipp-triune-academic-commons:\n\nSiklus PUDAL Putaran 1 (Simulasi Pembersihan Naif & Diagnosis): Menjalankan inspeksi kualitas dataset sintetis mentah (150 baris), menunjukkan bagaimana pembersihan naif dapat meloloskan duplikasi baris, missing values, dan anomali format, lalu merancang skrip pembersihan awal dengan kerangka prompt P-C02 (04-03-02-p-c02.qmd) dan notebook S-C01/S-C02.\nSiklus PUDAL Putaran 2 (Validasi Ketat 6 assert, Audit AI, & Reproduksibilitas): Menguji ulang keluaran pembersihan dengan 6 pernyataan assert secara ketat—mengonfirmasi deduplikasi akurat dari 150 menjadi 142 baris unik, memverifikasi ulang korelasi r = 0.727 dengan batasan eksplisit sebagai asosiasi pada data sintetis (bukan kausalitas), mendokumentasikan potensi kesalahan kode AI, serta mengintegrasikan Ruang Integrasi Kontribusi Tim 08 (K-C02, S-C02, P-C02) dan learning-paths/04-coding-data.qmd.\n\n\n\n4.2 Matriks Pembagian Peran II, CI, dan AI\n\n\n\n\n\n\n\n\nPilar Triune\nPeran Nyata dalam Studi Kasus 04.04.01\nBatas Kewenangan & Mekanisme Kontrol\n\n\n\n\nIndividual Intelligence (II)\nFakhri Athallah Dwi Andeo (18225029) sebagai Ketua Tim (L/C) & All-Rounder: merancang skenario 04.04.01, mengaudit & menduplikasi dataset sintetis (150 → 142 baris), serta memverifikasi ulang kode Python dan perhitungan statistik secara manual.\nMemegang otoritas akhir atas kebenaran data, logika kode, dan kejujuran klaim.\n\n\nCollective Intelligence (CI)\nKoordinasi sprint 5 hari bersama anggota Tim 07 (Ragawa 18225037, Maximillian 18225023, Nabil 18225087, Azka 18225041), integrasi lintas-tim bersama Tim 08 (S-C01/S-C02 dan P-C02), pengelolaan alur Git (PR #16), serta tindak lanjut peer review.\nBerfungsi sebagai mekanisme koreksi blind spot individu dan penjaga konsistensi lintas modul dalam repositori bersama.\n\n\nArtificial Intelligence (AI)\nMembantu generasi awal dataset sintetis, penyusunan kerangka awal kode data cleaning Python, dan draf dokumentasi Quarto (.qmd).\nDilarang menjadi pengambil keputusan akhir; seluruh keluaran wajib melalui protokol human-in-the-loop dan potensi kesalahannya didokumentasikan secara transparan."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#daftar-rujukan",
+    "href": "portfolio/UAS/paper-taida.html#daftar-rujukan",
+    "title": "Pesan TAIDA untuk Mengatasi Kebiasaan Analisis Dataset Mentah Tanpa Validasi dan Ketergantungan Kode AI Tanpa Verifikasi",
+    "section": "Daftar Rujukan",
+    "text": "Daftar Rujukan\n\nLangi, A. Z. R. (2026). Panduan Perkuliahan & Lembar Kerja KIPP-2: TAIDA, ASK, dan KIPP Triune Academic Commons. Institut Teknologi Bandung (dokumen kursus dalam repositori kipp-students: lk/lk-UAS/index.qmd, assessment/uas.qmd, dan lk/lk-UTS/konsep-dan-strategi-uts-kipp-v2.qmd).\nTim 07 & Tim 08 KIPP-2 (2026). Studi Kasus 04.04.01 (C-C01), Learning Path Tema 04, Modul Skill S-C01/S-C02, dan Prompt P-C02 (04-03-02-p-c02.qmd) — Pull Request #16. Repositori azral1962/kipp-triune-academic-commons (04-coding-data, merged 7 Desember 2026).\nDeVito, J. A. (2019). The Interpersonal Communication Book (15th ed.). Pearson.\nHargie, O. (2021). Skilled Interpersonal Communication: Research, Theory and Practice (7th ed.). Routledge.\nMcKinney, W. (2022). Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter (3rd ed.). O’Reilly Media."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#hook-identitas-tim",
+    "href": "portfolio/UAS/slide-taida.html#hook-identitas-tim",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "1. Hook & Identitas Tim",
+    "text": "1. Hook & Identitas Tim\n\n\n\n\n\n\n\nHook Problem Akademik\n\n\n“Skrip Python buatan AI berjalan mulus tanpa error—tetapi 8 baris duplikat diam-diam menggeser hasil statistik Anda.”\n\n\n\n\n\n\nIdentitas Proyek\n\nTim 07 (tim-07) — Tema 04-coding-data\nArtefak: Studi Kasus 04.04.01 (C-C01) & Learning Path Tema 04\nRepo: azral1962/kipp-triune-academic-commons · PR #16 (Merged)\n\n\nAnggota Tim 07\n\nFakhri Athallah D. A. (18225029, Ketua / L/C)\nRagawa Bhramastya A. S. (18225037)\nMaximillian Jose A. A. (18225023)\nMuhammad Nabil A. R. (18225087)\nAzka Fathiyya Haryadi (18225041)\n\n\n\nBuka presentasi dengan pertanyaan retoris: siapa di sini yang pernah langsung menjalankan statistik atau model begitu kode dari AI tidak mengeluarkan error? Itulah masalah silent error yang kami angkat di Studi Kasus 04.04.01."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#kebutuhan-pengguna-bukti-discovery",
+    "href": "portfolio/UAS/slide-taida.html#kebutuhan-pengguna-bukti-discovery",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "2. Kebutuhan Pengguna & Bukti Discovery",
+    "text": "2. Kebutuhan Pengguna & Bukti Discovery\nPemetaan kebutuhan terhadap 3 mahasiswa pengguna Python (riset & kompetisi data science):\n\n\nPola Hambatan Utama\n\nLompatan ke pemodelan: Langsung menganalisis dataset mentah tanpa sanity check (duplikasi, missing values, anomali format).\nKetergantungan pasif pada AI: Sulit mendeteksi hallucination logika pada skrip data cleaning buatan AI.\n\n\nAkar Masalah (SWOT & ASK)\n\nAttitude: Over-trust pada kode yang bebas syntax error.\nSkill: Belum punya checklist audit cepat sebelum analisis.\nRisiko: Silent error (garbage-in, garbage-out).\n\n\n\nHasil discovery dari 3 responden menunjukkan masalah utamanya bukan kurang paham Python dasar, melainkan terburu-buru melewati validasi kualitas data dan terlalu percaya pada kode AI yang berjalan tanpa error."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#peran-triune-ii-ci-dan-ai",
+    "href": "portfolio/UAS/slide-taida.html#peran-triune-ii-ci-dan-ai",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "7. Peran Triune: II, CI, dan AI",
+    "text": "7. Peran Triune: II, CI, dan AI\n\n\n\n\n\n\n\n\nPilar Triune\nPeran Nyata pada Studi Kasus 04.04.01\nBatas & Kontrol Mutu\n\n\n\n\nII (Individual)\nKetua Tim (18225029): desain skenario 04.04.01, audit & deduplikasi manual (150 → 142 baris), verifikasi kode Python & statistik.\nOtoritas akhir atas kebenaran angka & logika.\n\n\nCI (Collective)\nSprint 5 hari Tim 07 (5 anggota), integrasi lintas-tim dengan Tim 08 (S-C01/S-C02, P-C02), manajemen PR #16 & peer review.\nMenghilangkan blind spot individu & menjaga konsistensi repo.\n\n\nAI (Artificial)\nDraf awal dataset sintetis, kerangka kode data cleaning, dan draf dokumentasi .qmd.\nWajib diaudit human-in-the-loop; potensi kesalahan didokumentasikan.\n\n\n\n\nTekankan bahwa AI hanya menjadi akselerator draf; kebenaran akhir selalu dijaga oleh II (verifikasi manual) dan CI (review silang lintas tim)."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#review-lintas-tim-uji-pengguna-revisi",
+    "href": "portfolio/UAS/slide-taida.html#review-lintas-tim-uji-pengguna-revisi",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "8. Review Lintas Tim, Uji Pengguna, & Revisi",
+    "text": "8. Review Lintas Tim, Uji Pengguna, & Revisi\n\n\nReview Lintas Tim (PR #16)\n\n2 Reviewer Tim 08 — Approved (6 Des 2026):\n\nTio C. D. Silitonga (18225057): Konfirmasi 150 → 142, r = 0.727, PUDAL; revisi tautan 04-03-02-p-c02.qmd.\nAriya N. Harimawan (18225089): Konfirmasi TAIDA/PUDAL; saran selaraskan durasi (2,5–3 jam + ±1,5 jam).\n\nStatus: Merged ke main oleh azral1962 (7 Des 2026).\n\n\nValidasi & Uji Lintas-Tim\n\ncheck_artifacts.py & check_portal.py: PASS.\nIntegrasi Tim 07 & Tim 08 (Eka 18225063, Faisal 18225085) pada S-C01/S-C02 & P-C02 menghasilkan output pembersihan konsisten.\n\n\n\nSoroti bagaimana masukan konkret dari reviewer Tim 08 langsung ditindaklanjuti untuk memperbaiki tautan relatif lintas artefak sebelum merge ke main."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#dampak-keterbatasan-langkah-lanjut",
+    "href": "portfolio/UAS/slide-taida.html#dampak-keterbatasan-langkah-lanjut",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "9. Dampak, Keterbatasan, & Langkah Lanjut",
+    "text": "9. Dampak, Keterbatasan, & Langkah Lanjut\n\nDampak: Menyediakan pola kerja reproduksibel yang mencegah silent error dan mengubah relasi mahasiswa dengan AI dari copy-paste pasif menjadi human-in-the-loop.\nKeterbatasan:\n\nBaru diuji pada dataset sintetis terkurasi (150 → 142 baris), belum pada dataset multi-sumber berskala besar.\nPerubahan kebiasaan jangka panjang mahasiswa belum diukur secara longitudinal.\n\nLangkah Lanjut: Uji ketahanan alur 04.04.01 pada dataset riset/kompetisi nyata di luar skenario sintetis.\n\n\nSampaikan keterbatasan secara jujur sesuai rubrik penilaian UAS—bahwa keberhasilan pada dataset sintetis tidak otomatis mengklaim generalisasi penuh tanpa uji pada data dunia nyata."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-taida.html#terima-kasih-diskusi-umpan-balik",
+    "href": "portfolio/UAS/slide-taida.html#terima-kasih-diskusi-umpan-balik",
+    "title": "Pesan TAIDA untuk Analisis Data Terverifikasi",
+    "section": "Terima Kasih — Diskusi & Umpan Balik",
+    "text": "Terima Kasih — Diskusi & Umpan Balik\nAkses Dokumen Portfolio & Karya:\n\nIndeks Portfolio UAS\nPaper Lengkap: Pesan TAIDA\nRepo Resmi: azral1962/kipp-triune-academic-commons · PR #16 (Merged)\n\nKami terbuka untuk 1 pertanyaan substantif dan 1 saran perbaikan dari tim lain."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#catatan-pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut",
+    "href": "portfolio/UAS/03-showcase.html#catatan-pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut",
+    "title": "Showcase dan Hasil",
+    "section": "Catatan Pertanyaan, Saran Tim Lain, Jawaban, dan Tindak Lanjut",
+    "text": "Catatan Pertanyaan, Saran Tim Lain, Jawaban, dan Tindak Lanjut\n\n\n\nSumber\nPertanyaan / Saran Substantif\nJawaban & Tindak Lanjut\n\n\n\n\nTio Christian Doly Silitonga (18225057, Tim 08) — Komentar PR #16\nPastikan tautan relatif menuju artefak 04-03-02-p-c02.qmd pada bagian penggunaan prompt di studi kasus tetap valid setelah PR P-C02 digabungkan ke main.\nPath relatif di 04-04-01-c-c01.qmd telah diperiksa dan diselaraskan agar navigasi lintas artefak tetap valid setelah proses merge ke branch main.\n\n\nAriya Nanda Harimawan (18225089, Tim 08) — Review PR #16\nSelaraskan estimasi durasi pada learning path (2,5–3 jam) dengan keterangan bahwa jalur Tim 08 memerlukan tambahan sekitar 1,5 jam, serta nyatakan total estimasi waktu secara eksplisit.\nEstimasi durasi belajar dipetakan secara transparan (durasi jalur inti Tim 07 2,5–3 jam ditambah opsi pendalaman Tim 08 ±1,5 jam, total ±4–4,5 jam) agar pembelajar dapat merencanakan waktu latihan secara realistis.\n\n\nAntisipasi Diskusi Showcase Kelas\n“Apakah alur 6 assert dan deduplikasi ini cukup untuk dataset riset dunia nyata yang jauh lebih besar dan tidak terstruktur?”\nKami menjelaskan secara jujur bahwa 04.04.01 adalah fondasi latihan reproduksibel pada 150 baris data sintetis; untuk data dunia nyata berskala besar, prinsip PUDAL & human-in-the-loop tetap berlaku, namun perlu diperluas dengan schema validation otomatis dan sampling profiling."
   }
 ]

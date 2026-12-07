@@ -4,12 +4,28 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
+- **ID Artefak:** Studi Kasus `04.04.01` (`C-C01`) & `learning-paths/04-coding-data.qmd`
+- **Pull Request & Validasi:** [Pull Request #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) — **Approved** (6 Des 2026) & **Merged** ke `main` oleh `azral1962` (7 Des 2026, commit `c43eeef`) · `check_artifacts.py` & `check_portal.py`: **PASS**
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+## Ringkasan Review Lintas Tim, Uji Pengguna, dan Revisi
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| **Review lintas tim #1 (Tim 08)** | **Reviewer:** Tio Christian Doly Silitonga (`18225057`, Tim 08), **6 Desember 2026** — Keputusan: **Approve**.<br>**Konfirmasi mutu:** Deduplikasi dataset (`150 → 142` baris unik, `r = 0.727`), pemetaan siklus PUDAL Putaran 1 & 2, rujukan 6 `assert`, serta transparansi verifikasi AI dinyatakan akurat dan reproduksibel tanpa klaim kausal berlebihan.<br>**Saran tindak lanjut:** Memastikan tautan relatif menuju artefak `04-03-02-p-c02.qmd` pada bagian penggunaan prompt tetap valid setelah PR `P-C02` digabungkan ke `main`. | Melakukan pemeriksaan dan penyesuaian path relatif menuju `04-03-02-p-c02.qmd` di dalam `04-04-01-c-c01.qmd` serta memverifikasi ulang konsistensi referensi lintas artefak Tim 07 & Tim 08 hingga PR `#16` di-*merge* ke `main`. | Reviewer: Tio Christian Doly Silitonga (`18225057`, Tim 08) — [Komentar Review PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16#issuecomment-7453272205).<br>Revisi: Fakhri Athallah Dwi Andeo (`18225029`, Tim 07). |
+| **Review lintas tim #2 (Tim 08)** | **Reviewer:** Ariya Nanda Harimawan (`18225089`, Tim 08), **6 Desember 2026** — Keputusan: **Approve**.<br>**Konfirmasi mutu:** Urutan TAIDA dan PUDAL, tabel perbandingan Putaran 1 dan 2, pembatasan interpretasi asosiasi (non-kausal), serta etika penggunaan data sintetis dinilai jelas dan relevan.<br>**Saran tindak lanjut:** Menyelaraskan estimasi durasi pada *learning path* (`2,5–3 jam`) dengan keterangan tambahan jalur Tim 08 (`±1,5 jam`) agar total durasi eksplisit bagi pembelajar. *(Catatan jujur reviewer: belum menjalankan ulang skrip secara lokal).* | Memperjelas pemetaan estimasi waktu total jalur belajar Tema 04 agar pembelajar mengetahui pemisahan durasi inti Tim 07 dan pendalaman jalur Tim 08. | Reviewer: Ariya Nanda Harimawan (`18225089`, Tim 08) — [Review PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16#pullrequestreview-6208761838). |
+| **Uji pengguna & integrasi lintas tim** | **Skenario uji:** Uji integrasi lintas-tim antara **Tim 07 & Tim 08** (bersama kolaborator Eka Suci Ramadhani `18225063` & Muhammad Faisal Ramadhan `18225085`, serta evaluasi keterbacaan oleh 2 peninjau Tim 08 di atas) menjalankan alur pelatihan menggunakan dataset sintetis, *notebook* `S-C01`/`S-C02`, prompt `P-C02`, dan 6 validasi `assert`.<br>**Hasil:** Alur mudah diikuti, output pembersihan data konsisten (`150 → 142` baris, `r = 0.727`), dan skrip validasi `check_artifacts.py` + `check_portal.py` **PASS**.<br>**Batas uji:** Menggunakan 100% dataset sintetis terkurasi (`150` baris) dan baru diuji oleh sesama mahasiswa STI/STEI; belum diuji pada dataset mentah multi-sumber berskala besar. | Mengunci kejelasan tautan lintas modul (`S-C01`/`S-C02` → `P-C02` → `C-C01`) dan memastikan setiap klaim statistik dibatasi secara eksplisit sebagai korelasi/asosiasi pada data sintetis. | Tim 07 (`18225029`, `18225041`) & Tim 08 (`18225063`, `18225085`, `18225057`, `18225089`) pada [PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16). |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+## Sumber yang Diperiksa & Privasi Data
+
+- **Artefak Internal Triune yang Terintegrasi:** `04.01.01` (`K-C01`), `04.02.01` (`S-C01`), `04.03.01` (`P-C01`), `04.04.01` (`C-C01`), serta kontribusi Tim 08 (`04.01.02` `K-C02`, `04.02.02` `S-C02`, `04.03.02` `P-C02` / `04-03-02-p-c02.qmd`) dan `learning-paths/04-coding-data.qmd`.
+- **Keamanan & Privasi:** 100% menggunakan **dataset sintetis** tanpa PII (*Personally Identifiable Information*), tanpa API key/kredensial, dan tanpa materi berhak cipta tanpa izin. Identitas 3 responden discovery disamarkan (`R1–R3`).
+
+## Deklarasi Penggunaan dan Verifikasi AI
+
+| Aspek | Keterangan |
+|---|---|
+| **Alat & Tujuan** | Asisten AI (LLM) digunakan untuk: (1) membantu generasi awal dataset sintetis, (2) menyusun kerangka awal kode *data cleaning* Python, dan (3) menyusun draf awal dokumentasi Quarto (`.qmd`). |
+| **Keluaran yang Dipakai** | Kerangka kode Python pembersihan dasar, draf awal struktur dataset sintetis, dan kerangka dokumentasi `.qmd`. |
+| **Keluaran yang Ditolak / Dimodifikasi** | Skrip pembersihan naif yang tidak menyertakan validasi `assert`, narasi yang cenderung menyamakan korelasi dengan kausalitas, serta path tautan relatif yang belum sesuai struktur direktori repo resmi. |
+| **Pemeriksaan Manusia (*Human-in-the-Loop*)** | Audit manual baris per baris terhadap dataset sintetis (memastikan deduplikasi akurat dari `150` menjadi `142` baris unik), verifikasi 6 pernyataan `assert` dan nilai korelasi `r = 0.727`, menjalankan `check_artifacts.py` & `check_portal.py` hingga **PASS**, serta mendokumentasikan potensi kesalahan AI secara transparan di dalam `04-04-01-c-c01.qmd`. |
+| **Keterbatasan AI** | AI sering menghasilkan kode Python yang bebas *syntax error* namun menyimpan kesalahan logika diam-diam (*silent error*) atau menyimpulkan hubungan sebab-akibat secara berlebihan dari korelasi statistik; verifikasi manual dan *sanity check* eksplisit tetap wajib dipegang manusia. |

@@ -1,0 +1,219 @@
+---
+title: "Pesan TAIDA untuk Analisis Data Terverifikasi"
+subtitle: "Showcase UAS KIPP-2 — Studi Kasus 04.04.01 (Tim 07 · 04-coding-data)"
+author: "Fakhri Athallah Dwi Andeo (18225029) · Tim 07"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    incremental: false
+    smaller: false
+    center: false
+---
+
+## 1. Hook & Identitas Tim {.smaller}
+
+::: {.callout-important title="Hook Problem Akademik"}
+**"Skrip Python buatan AI berjalan mulus tanpa error—tetapi 8 baris duplikat diam-diam menggeser hasil statistik Anda."**
+:::
+
+:::: {.columns}
+::: {.column width="52%"}
+**Identitas Proyek**
+
+- **Tim 07 (`tim-07`)** — Tema `04-coding-data`
+- **Artefak:** Studi Kasus `04.04.01` (`C-C01`) & Learning Path Tema 04
+- **Repo:** [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons) · [PR #16 (`Merged`)](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)
+:::
+
+::: {.column width="48%"}
+**Anggota Tim 07**
+
+- **Fakhri Athallah D. A.** (`18225029`, Ketua / L/C)
+- Ragawa Bhramastya A. S. (`18225037`)
+- Maximillian Jose A. A. (`18225023`)
+- Muhammad Nabil A. R. (`18225087`)
+- Azka Fathiyya Haryadi (`18225041`)
+:::
+::::
+
+::: {.notes}
+Buka presentasi dengan pertanyaan retoris: siapa di sini yang pernah langsung menjalankan statistik atau model begitu kode dari AI tidak mengeluarkan error? Itulah masalah silent error yang kami angkat di Studi Kasus 04.04.01.
+:::
+
+---
+
+## 2. Kebutuhan Pengguna & Bukti Discovery {.smaller}
+
+Pemetaan kebutuhan terhadap **3 mahasiswa** pengguna Python (riset & kompetisi *data science*):
+
+:::: {.columns}
+::: {.column width="50%"}
+### Pola Hambatan Utama
+1. **Lompatan ke pemodelan:** Langsung menganalisis dataset mentah tanpa *sanity check* (duplikasi, *missing values*, anomali format).
+2. **Ketergantungan pasif pada AI:** Sulit mendeteksi *hallucination* logika pada skrip *data cleaning* buatan AI.
+:::
+
+::: {.column width="50%"}
+### Akar Masalah (SWOT & ASK)
+- **Attitude:** *Over-trust* pada kode yang bebas *syntax error*.
+- **Skill:** Belum punya *checklist* audit cepat sebelum analisis.
+- **Risiko:** *Silent error* (*garbage-in, garbage-out*).
+:::
+::::
+
+::: {.notes}
+Hasil discovery dari 3 responden menunjukkan masalah utamanya bukan kurang paham Python dasar, melainkan terburu-buru melewati validasi kualitas data dan terlalu percaya pada kode AI yang berjalan tanpa error.
+:::
+
+---
+
+## 3. Solusi: Studi Kasus `04.04.01` {.smaller}
+
+Alur analisis dataset akademik terverifikasi berbasis **Siklus PUDAL (Putaran 1 & 2)**:
+
+```{mermaid}
+flowchart LR
+  A["Dataset Mentah<br/>(150 baris)"] --> B["PUDAL Putaran 1<br/>Knowledge + S-C01/S-C02 + P-C02"]
+  B --> C["Audit Human-in-the-Loop<br/>Cek Duplikasi & Kode AI"]
+  C --> D["PUDAL Putaran 2<br/>6 assert · 142 baris"]
+  D --> E["Korelasi Terverifikasi<br/>(r = 0.727, non-kausal)"]
+```
+
+- Mengintegrasikan **Knowledge (`K-C01`/`K-C02`)**, **Skill (`S-C01`/`S-C02`)**, dan **Prompt (`P-C01`/`P-C02` / `04-03-02-p-c02.qmd`)**.
+- Transparan mendokumentasikan deduplikasi (**150 → 142 baris unik**), **6 `assert`**, serta potensi kesalahan kode AI.
+
+::: {.notes}
+Jelaskan bagaimana Studi Kasus 04.04.01 menyatukan modul Knowledge, Skill, dan Prompt dari ekosistem Triune menjadi dua putaran siklus PUDAL yang dapat direproduksi siapa saja.
+:::
+
+---
+
+## 4. Pesan TAIDA — Target & Attention {.smaller}
+
+:::: {.columns}
+::: {.column width="48%"}
+### Target
+- Mahasiswa tingkat awal & menengah pengguna Python.
+- Konteks: **riset akademik** dan **kompetisi *data science***.
+- Aktif memakai AI, ingin bekerja **cepat sekaligus akurat**.
+:::
+
+::: {.column width="52%"}
+### Attention
+::: {.callout-warning title="Fakta Penggugah Perhatian"}
+Kode AI tanpa *traceback error* **bukan jaminan kebenaran**.
+:::
+
+- Pada dataset sintetis `04.04.01`, **8 baris duplikat** (`150 → 142` baris) dan anomali format lolos tanpa memicu *syntax error* Python.
+:::
+::::
+
+::: {.notes}
+Pada fase Target kita menyasar analis mahasiswa tanpa nada menggurui. Pada fase Attention kita memutus ilusi bahwa tidak ada error berarti hasil statistik sudah valid.
+:::
+
+---
+
+## 5. Pesan TAIDA — Interest & Desire {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+### Interest (*Mengapa Relevan?*)
+- **Ringkas & sistematis:** Siklus **PUDAL** memadukan *notebook* `S-C01`/`S-C02` dan prompt `P-C02`.
+- Tidak melarang AI—justru memaksa AI menjelaskan asumsi pembersihannya sebelum kode dijalankan.
+:::
+
+::: {.column width="50%"}
+### Desire (*Bukti Nilai Tambah*)
+- **Transparan:** Potensi kesalahan AI dicatat dan diaudit secara *human-in-the-loop*.
+- **Teruji lintas-tim:** Konsisten saat dijalankan ulang oleh penguji Tim 08 (`150 → 142` baris).
+- **Kredibel:** Hasil analisis siap dipertanggungjawabkan ke dosen & juri.
+:::
+::::
+
+::: {.notes}
+Interest dibangun lewat struktur PUDAL yang praktis; Desire dikuatkan dengan bukti nyata bahwa pendekatan human-in-the-loop menjaga kredibilitas tanpa memperlambat kerja.
+:::
+
+---
+
+## 6. Pesan TAIDA — Action {.smaller}
+
+::: {.callout-tip title="Ajakan Tindakan Konkret pada Dataset Berikutnya"}
+Terapkan **3 langkah wajib** sebelum menjalankan statistik atau melatih model:
+:::
+
+1. **Sanity Check 3 Lapis:** Periksa jumlah baris, duplikasi, *missing values*, dan anomali format.
+2. **Gunakan Kerangka Prompt `P-C02`:** Minta AI memaparkan asumsi kolom & dampak penghapusan data (`04-03-02-p-c02.qmd`).
+3. **Verifikasi Manual Sebelum–Sesudah:** Cocokkan selisih baris (mis. `150 → 142`) dan verifikasi ulang metrik statistik.
+
+::: {.notes}
+Tutup bagian TAIDA dengan ajakan aksi yang sangat spesifik dan berfriksi rendah agar audiens bisa langsung mempraktikkannya di notebook Python mereka hari ini juga.
+:::
+
+---
+
+## 7. Peran Triune: II, CI, dan AI {.smaller}
+
+| Pilar Triune | Peran Nyata pada Studi Kasus `04.04.01` | Batas & Kontrol Mutu |
+|---|---|---|
+| **II (Individual)** | Ketua Tim (`18225029`): desain skenario `04.04.01`, audit & deduplikasi manual (`150 → 142` baris), verifikasi kode Python & statistik. | Otoritas akhir atas kebenaran angka & logika. |
+| **CI (Collective)** | Sprint 5 hari Tim 07 (5 anggota), integrasi lintas-tim dengan Tim 08 (`S-C01`/`S-C02`, `P-C02`), manajemen PR `#16` & *peer review*. | Menghilangkan *blind spot* individu & menjaga konsistensi repo. |
+| **AI (Artificial)** | Draf awal dataset sintetis, kerangka kode *data cleaning*, dan draf dokumentasi `.qmd`. | **Wajib diaudit *human-in-the-loop***; potensi kesalahan didokumentasikan. |
+
+::: {.notes}
+Tekankan bahwa AI hanya menjadi akselerator draf; kebenaran akhir selalu dijaga oleh II (verifikasi manual) dan CI (review silang lintas tim).
+:::
+
+---
+
+## 8. Review Lintas Tim, Uji Pengguna, & Revisi {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+### Review Lintas Tim ([PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16))
+- **2 Reviewer Tim 08 — Approved (6 Des 2026):**
+  - **Tio C. D. Silitonga (`18225057`):** Konfirmasi `150 → 142`, `r = 0.727`, PUDAL; revisi tautan `04-03-02-p-c02.qmd`.
+  - **Ariya N. Harimawan (`18225089`):** Konfirmasi TAIDA/PUDAL; saran selaraskan durasi (`2,5–3 jam` + `±1,5 jam`).
+- **Status:** **Merged** ke `main` oleh `azral1962` (7 Des 2026).
+:::
+
+::: {.column width="48%"}
+### Validasi & Uji Lintas-Tim
+- `check_artifacts.py` & `check_portal.py`: **PASS**.
+- Integrasi **Tim 07 & Tim 08** (`Eka 18225063`, `Faisal 18225085`) pada `S-C01`/`S-C02` & `P-C02` menghasilkan output pembersihan **konsisten**.
+:::
+::::
+
+::: {.notes}
+Soroti bagaimana masukan konkret dari reviewer Tim 08 langsung ditindaklanjuti untuk memperbaiki tautan relatif lintas artefak sebelum merge ke main.
+:::
+
+---
+
+## 9. Dampak, Keterbatasan, & Langkah Lanjut {.smaller}
+
+- **Dampak:** Menyediakan pola kerja reproduksibel yang mencegah *silent error* dan mengubah relasi mahasiswa dengan AI dari *copy-paste* pasif menjadi *human-in-the-loop*.
+- **Keterbatasan:**
+  - Baru diuji pada **dataset sintetis terkurasi (`150 → 142` baris)**, belum pada dataset multi-sumber berskala besar.
+  - Perubahan kebiasaan jangka panjang mahasiswa belum diukur secara longitudinal.
+- **Langkah Lanjut:** Uji ketahanan alur `04.04.01` pada dataset riset/kompetisi nyata di luar skenario sintetis.
+
+::: {.notes}
+Sampaikan keterbatasan secara jujur sesuai rubrik penilaian UAS—bahwa keberhasilan pada dataset sintetis tidak otomatis mengklaim generalisasi penuh tanpa uji pada data dunia nyata.
+:::
+
+---
+
+## Terima Kasih — Diskusi & Umpan Balik {.center}
+
+**Akses Dokumen Portfolio & Karya:**
+
+- [Indeks Portfolio UAS](index.qmd)
+- [Paper Lengkap: Pesan TAIDA](paper-taida.qmd)
+- Repo Resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons) · [PR #16 (`Merged`)](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)
+
+*Kami terbuka untuk 1 pertanyaan substantif dan 1 saran perbaikan dari tim lain.*

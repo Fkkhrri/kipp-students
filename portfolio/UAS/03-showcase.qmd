@@ -4,7 +4,37 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+- **Artefak Utama:** Studi Kasus `04.04.01` (`C-C01`) & Learning Path Tema 04 — [Pull Request #16 (`Merged`)](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) di [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons)
+- **Karya Pendamping Showcase:** [Paper Pesan TAIDA](paper-taida.qmd) · [Slide Presentasi Showcase (Reveal.js)](slide-taida.qmd)
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+## Alur Penyajian Showcase
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+1. **Kebutuhan Pengguna (Discovery):** Dari pemetaan kebutuhan 3 mahasiswa pengguna Python (riset kuliah & kompetisi *data science*, disamarkan sebagai `R1–R3`), ditemukan kebiasaan langsung memproses dataset mentah tanpa *sanity check* (duplikasi baris, *missing values*, anomali format) serta ketergantungan pada kode buatan AI tanpa verifikasi manual.
+2. **Artefak yang Dibangun:** Studi Kasus `04.04.01` (`04-04-01-c-c01.qmd`) dan `learning-paths/04-coding-data.qmd` yang memadukan siklus **PUDAL Putaran 1 & 2** dengan modul Knowledge (`K-C01`/`K-C02`), Skill (`S-C01`/`S-C02`), dan Prompt (`P-C01`/`P-C02` / `04-03-02-p-c02.qmd`).
+3. **Peragaan Penggunaan:** Demonstrasi perbandingan **Putaran 1** (simulasi pembersihan naif yang meloloskan *silent error*) versus **Putaran 2** (validasi ketat dengan **6 `assert`**, deduplikasi **150 → 142 baris unik**, dan korelasi terverifikasi **`r = 0.727`** yang dibatasi sebagai asosiasi non-kausal pada data sintetis).
+4. **Hasil Uji & Revisi:** Skrip `check_artifacts.py` dan `check_portal.py` **PASS**; direview dan disetujui (*approved*) pada 6 Desember 2026 oleh dua reviewer Tim 08—**Tio Christian Doly Silitonga (`18225057`)** dan **Ariya Nanda Harimawan (`18225089`)**—lalu resmi di-*merge* ke branch `main` oleh dosen (`azral1962`) pada 7 Desember 2026.
+5. **Dampak & Keterbatasan:** Memberikan pola kerja reproduksibel untuk mencegah *silent error* dan *over-trust* terhadap kode AI. Keterbatasan: menggunakan 100% dataset sintetis terkurasi (`150 → 142` baris), belum menguji transfer jangka panjang pada dataset mentah multi-sumber berskala besar.
+
+## Pemetaan Pesan TAIDA dalam Penyajian
+
+| Tahap TAIDA | Sasaran Perubahan Keadaan | Pesan Inti dalam Showcase | Bukti Pendukung |
+|---|---|---|---|
+| **Target** | Mahasiswa tingkat awal–menengah pengguna Python (riset & kompetisi) yang aktif memakai AI. | Alur ini dibuat untuk analis mahasiswa yang ingin bekerja cepat **sekaligus** menjaga integritas statistiknya. | Profil 3 responden discovery (`R1–R3`). |
+| **Attention** | Menghentikan ilusi *"tidak ada error Python = hasil benar"*. | *"Skrip AI berjalan mulus tanpa error, tetapi 8 baris duplikat diam-diam menggeser hasil statistik Anda."* | Perbandingan Putaran 1 vs Putaran 2 (`150 → 142` baris, `r = 0.727`). |
+| **Interest** | Menunjukkan adanya alur validasi ringkas yang terstruktur. | Studi Kasus `04.04.01` memadukan siklus **PUDAL**, 6 `assert`, *notebook* `S-C01`/`S-C02`, dan prompt auditor `P-C02`. | Diagram integrasi Knowledge–Skill–Prompt di [slide-taida.qmd](slide-taida.qmd). |
+| **Desire** | Membangun keyakinan bahwa audit *human-in-the-loop* meningkatkan kredibilitas tanpa menghambat kerja. | Potensi kesalahan AI terdokumentasi terbuka; alur telah diuji lintas-tim, *approved* dua reviewer Tim 08, dan *merged* ke `main`. | Bukti [PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) & hasil `check_artifacts.py` PASS. |
+| **Action** | Mendorong adopsi langsung pada proyek data berikutnya. | Jalankan *sanity check* 3 lapis, pasang validasi `assert`, dan gunakan kerangka `P-C02` sebelum menyimpulkan statistik. | Akses langsung ke [PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16), [paper-taida.qmd](paper-taida.qmd), dan [slide-taida.qmd](slide-taida.qmd). |
+
+## Peran Triune: II, CI, dan AI
+
+- **Individual Intelligence (II):** Perancangan skenario `04.04.01` & Learning Path Tema 04, validasi manual 6 `assert` (`150 → 142` baris, `r = 0.727`), dan penjagaan batas klaim asosiasi (bukan kausalitas).
+- **Collective Intelligence (CI):** Koordinasi sprint 5 hari Tim 07 (Fakhri, Ragawa, Maximillian, Nabil, Azka), integrasi lintas-tim dengan Tim 08 (Eka Suci Ramadhani `18225063`, Muhammad Faisal Ramadhan `18225085`), serta *peer review* dua reviewer Tim 08 pada [PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16).
+- **Artificial Intelligence (AI):** Pembuatan draf awal dataset sintetis, kerangka kode *data cleaning*, dan draf dokumentasi `.qmd` yang seluruhnya diaudit secara *human-in-the-loop*.
+
+## Catatan Pertanyaan, Saran Tim Lain, Jawaban, dan Tindak Lanjut
+
+| Sumber | Pertanyaan / Saran Substantif | Jawaban & Tindak Lanjut |
+|---|---|---|
+| **Tio Christian Doly Silitonga (`18225057`, Tim 08)** — [Komentar PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16#issuecomment-7453272205) | Pastikan tautan relatif menuju artefak `04-03-02-p-c02.qmd` pada bagian penggunaan prompt di studi kasus tetap valid setelah PR `P-C02` digabungkan ke `main`. | Path relatif di `04-04-01-c-c01.qmd` telah diperiksa dan diselaraskan agar navigasi lintas artefak tetap valid setelah proses *merge* ke branch `main`. |
+| **Ariya Nanda Harimawan (`18225089`, Tim 08)** — [Review PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16#pullrequestreview-6208761838) | Selaraskan estimasi durasi pada *learning path* (`2,5–3 jam`) dengan keterangan bahwa jalur Tim 08 memerlukan tambahan sekitar `1,5 jam`, serta nyatakan total estimasi waktu secara eksplisit. | Estimasi durasi belajar dipetakan secara transparan (durasi jalur inti Tim 07 `2,5–3 jam` ditambah opsi pendalaman Tim 08 `±1,5 jam`, total `±4–4,5 jam`) agar pembelajar dapat merencanakan waktu latihan secara realistis. |
+| **Antisipasi Diskusi Showcase Kelas** | *"Apakah alur 6 `assert` dan deduplikasi ini cukup untuk dataset riset dunia nyata yang jauh lebih besar dan tidak terstruktur?"* | Kami menjelaskan secara jujur bahwa `04.04.01` adalah fondasi latihan reproduksibel pada 150 baris data sintetis; untuk data dunia nyata berskala besar, prinsip PUDAL & *human-in-the-loop* tetap berlaku, namun perlu diperluas dengan *schema validation* otomatis dan *sampling profiling*. |

@@ -1,24 +1,47 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+Indeks ini menghubungkan bukti kontribusi tim dan individual pada repositori resmi **KIPP Triune Academic Commons**, lengkap dengan karya pendamping **Paper** dan **Slide Pesan TAIDA**.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+## Identitas Tim & Proyek
 
+| Elemen | Keterangan |
+|---|---|
+| **Tim** | Tim 07 (`tim-07`) — kolaborasi integrasi dengan Tim 08 |
+| **Anggota & NIM (Tim 07)** | **Fakhri Athallah Dwi Andeo (`18225029` — Ketua Tim / L/C / All-Rounder)**; Ragawa Bhramastya Aquila S (`18225037`, `04.01.01` / `K-C01`); Maximillian Jose Andreas A (`18225023`, `04.02.01` / `S-C01`); Muhammad Nabil Aizar Ramadhan (`18225087`, `04.03.01` / `P-C01`); Azka Fathiyya Haryadi (`18225041`, co-author & visual `04.04.01` / `C-C01`) |
+| **Kolaborator & Reviewer (Tim 08)** | Integrasi: Eka Suci Ramadhani (`18225063`), Muhammad Faisal Ramadhan (`18225085`) · Reviewer PR `#16`: Ariya Nanda Harimawan (`18225089`), Tio Christian Doly Silitonga (`18225057`) |
+| **Tema & Artefak Utama** | `04-coding-data` (*Coding & Data Analysis*) — Studi Kasus `04.04.01` (`C-C01`) & `learning-paths/04-coding-data.qmd` |
+| **Repo Resmi & PR** | [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons) · [Pull Request #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) (`Merged` ke `main` oleh `azral1962` pada 7 Desember 2026, commit `c43eeef`) |
+| **Periode** | Sprint 5 hari — diajukan 5 Des 2026, *approved* 6 Des 2026, *merged* 7 Des 2026 |
+| **Status** | **Siap dinilai** |
 
-- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
-- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
-- [Showcase dan Hasil](03-showcase.qmd)
-- [Refleksi Individual](04-refleksi-individual.qmd)
+## Navigasi Bukti & Karya Tambahan
+
+- [01 — Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
+- [02 — Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
+- [03 — Showcase dan Hasil](03-showcase.qmd)
+- [04 — Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper: Pesan TAIDA untuk Problem Akademik Analisis Data](paper-taida.qmd)
+- [Slide Showcase (Reveal.js): Pesan TAIDA & Studi Kasus 04.04.01](slide-taida.qmd)
+
+## Pemetaan Bukti terhadap Rubrik Penilaian UAS
+
+| Kriteria (`assessment/uas.qmd`) | Bobot | Lokasi Bukti Utama |
+|---|---:|---|
+| Kontribusi individual | 25% | [01-penugasan-kontribusi.qmd](01-penugasan-kontribusi.qmd), [04-refleksi-individual.qmd](04-refleksi-individual.qmd) |
+| Komunikasi dan TAIDA | 25% | [03-showcase.qmd](03-showcase.qmd), [paper-taida.qmd](paper-taida.qmd), [slide-taida.qmd](slide-taida.qmd) |
+| Kolaborasi dan peer review | 20% | [01-penugasan-kontribusi.qmd](01-penugasan-kontribusi.qmd), [02-review-dan-uji.qmd](02-review-dan-uji.qmd) |
+| Kualitas dan kegunaan artefak | 20% | [02-review-dan-uji.qmd](02-review-dan-uji.qmd), [paper-taida.qmd](paper-taida.qmd) |
+| Refleksi dan integritas AI | 10% | [02-review-dan-uji.qmd](02-review-dan-uji.qmd), [04-refleksi-individual.qmd](04-refleksi-individual.qmd) |
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan (`C-C01` / `04.04.01` & Learning Path Tema 04), [PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16), dan kontribusi anggota Tim 07 dapat ditelusuri.
+- [x] Review dua reviewer Tim 08 (Ariya Nanda Harimawan `18225089` & Tio Christian Doly Silitonga `18225057`), validasi skrip (`check_artifacts.py` & `check_portal.py` PASS), uji lintas-tim, dan status PR (**Merged** ke `main`) tercatat akurat.
+- [x] Bukti showcase (termasuk [paper-taida.qmd](paper-taida.qmd) & [slide-taida.qmd](slide-taida.qmd)) dan refleksi individual tersedia.
+- [x] Assessor dapat membuka seluruh tautan publik; data sensitif tidak dipublikasikan (100% dataset sintetis `150 → 142` baris, `r = 0.727`).
+- [x] Metadata status diubah menjadi **Siap dinilai**.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

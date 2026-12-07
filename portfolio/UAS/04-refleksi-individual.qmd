@@ -4,12 +4,20 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Fakhri Athallah Dwi Andeo — `18225029`
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
+- **Kontribusi:** Saya berperan sebagai Ketua Tim (L/C) dan *all-rounder* di Tim 07 (`tim-07`). Kontribusi langsung saya meliputi perancangan dan penulisan utama Studi Kasus `04.04.01` (`04-04-01-c-c01.qmd`) berbasis siklus PUDAL Putaran 1 & 2, penyusunan `learning-paths/04-coding-data.qmd`, validasi manual dataset sintetis (**150 → 142 baris unik** dengan **6 `assert`** dan korelasi terverifikasi **`r = 0.727`**), koordinasi sprint 5 hari bersama anggota Tim 07 (Ragawa `18225037`, Maximillian `18225023`, Nabil `18225087`, Azka `18225041`), integrasi kontribusi lintas-tim dengan Tim 08 (Eka Suci Ramadhani `18225063` & Muhammad Faisal Ramadhan `18225085`), serta pengajuan dan penyelesaian [Pull Request #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) hingga *merged* ke `main` pada 7 Desember 2026 (`c43eeef`).
+- **Komunikasi dan kolaborasi:** Dua masukan *peer review* lintas tim dari Tim 08 pada 6 Desember 2026 langsung mengubah keputusan teknis dan komunikasi saya. Pertama, catatan **Tio Christian Doly Silitonga (`18225057`)** menyadarkan saya bahwa dalam repositori kolaboratif bersama, keakuratan kode saja tidak cukup—tautan relatif menuju `04-03-02-p-c02.qmd` harus diverifikasi agar tidak rusak setelah *merge* ke `main`. Kedua, catatan **Ariya Nanda Harimawan (`18225089`)** menunjukkan bahwa kejelasan ekspektasi durasi belajar (`2,5–3 jam` inti + `±1,5 jam` pendalaman Tim 08) sangat penting agar pembelajar merasa alurnya realistis sebelum memulai. Kedua masukan tersebut saya jadikan dasar penyempurnaan navigasi dan penyajian showcase.
+- **Integritas AI:** Saya menggunakan AI sebagai akselerator draf untuk pembuatan awal dataset sintetis, kerangka kode *data cleaning* Python, dan draf dokumentasi `.qmd`. Saya menolak penggunaan mentah keluaran AI yang mengabaikan pemeriksaan `assert` atau membuat klaim kausal dari data korelasional. Setiap hasil diverifikasi ulang melalui protokol *human-in-the-loop* (menjalankan kode, memeriksa angka deduplikasi `150 → 142` dan `r = 0.727`, menjalankan `check_artifacts.py` dan `check_portal.py` hingga **PASS**), sekaligus mendokumentasikan keterbatasan AI—yakni kecenderungannya menghasilkan kode bebas *syntax error* yang menyembunyikan *silent error* semantik.
+- **Pembelajaran:** Pengalaman ini mengubah kebiasaan saya dalam bekerja dengan data dan tim: kecepatan AI hanya bermakna jika dikawal oleh ketelitian individual (**II**) dan uji kritik terbuka lintas tim (**CI**), sementara artefak teknis yang baik tetap membutuhkan strategi pesan **TAIDA** agar mahasiswa mau mengadopsinya. Satu langkah perbaikan terukur berikutnya adalah menguji alur 6 `assert` dan siklus PUDAL dari `04.04.01` pada minimal satu dataset riset/kompetisi nyata di luar skenario sintetis untuk mengukur ketahanannya terhadap anomali data lapangan.
 
-## [Nama — NIM]
+---
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+### Jejak Kontribusi Anggota Tim 07 Lainnya
+
+Seluruh anggota Tim 07 berkontribusi melalui PR masing-masing pada repositori resmi [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons) dan mencatat refleksi individual pada portfolio KIPP masing-masing:
+
+- **Ragawa Bhramastya Aquila S (`18225037`):** Modul Knowledge `04.01.01` (`K-C01`).
+- **Maximillian Jose Andreas A (`18225023`):** Tutorial Skill `04.02.01` (`S-C01`).
+- **Muhammad Nabil Aizar Ramadhan (`18225087`):** Modul Prompt AI `04.03.01` (`P-C01`).
+- **Azka Fathiyya Haryadi (`18225041`):** Co-author & aset visual Studi Kasus `04.04.01` (`C-C01`).
