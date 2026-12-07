@@ -274,7 +274,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#nama-nim" id="toc-nama-nim" class="nav-link active" data-scroll-target="#nama-nim">[Nama — NIM]</a></li>
+  <li><a href="#fakhri-athallah-dwi-andeo-18225029" id="toc-fakhri-athallah-dwi-andeo-18225029" class="nav-link active" data-scroll-target="#fakhri-athallah-dwi-andeo-18225029">Fakhri Athallah Dwi Andeo — <code>18225029</code></a>
+  <ul class="collapse">
+  <li><a href="#jejak-kontribusi-anggota-tim-07-lainnya" id="toc-jejak-kontribusi-anggota-tim-07-lainnya" class="nav-link" data-scroll-target="#jejak-kontribusi-anggota-tim-07-lainnya">Jejak Kontribusi Anggota Tim 07 Lainnya</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -301,17 +304,27 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/04-refleksi-individual.html">Contoh</a></p>
-<p>Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.</p>
-<section id="nama-nim" class="level2">
-<h2 class="anchored" data-anchor-id="nama-nim">[Nama — NIM]</h2>
+<section id="fakhri-athallah-dwi-andeo-18225029" class="level2">
+<h2 class="anchored" data-anchor-id="fakhri-athallah-dwi-andeo-18225029">Fakhri Athallah Dwi Andeo — <code>18225029</code></h2>
 <ul>
-<li><strong>Kontribusi:</strong> [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].</li>
-<li><strong>Komunikasi dan kolaborasi:</strong> [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].</li>
-<li><strong>Integritas AI:</strong> [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].</li>
-<li><strong>Pembelajaran:</strong> [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].</li>
+<li><strong>Kontribusi:</strong> Saya berperan sebagai Ketua Tim (L/C) dan <em>all-rounder</em> di Tim 07 (<code>tim-07</code>). Kontribusi langsung saya meliputi perancangan dan penulisan utama Studi Kasus <code>04.04.01</code> (<code>04-04-01-c-c01.qmd</code>) berbasis siklus PUDAL Putaran 1 &amp; 2, penyusunan <code>learning-paths/04-coding-data.qmd</code>, validasi manual dataset sintetis (<strong>150 → 142 baris unik</strong> dengan <strong>6 <code>assert</code></strong> dan korelasi terverifikasi <strong><code>r = 0.727</code></strong>), koordinasi sprint 5 hari bersama anggota Tim 07 (Ragawa <code>18225037</code>, Maximillian <code>18225023</code>, Nabil <code>18225087</code>, Azka <code>18225041</code>), integrasi kontribusi lintas-tim dengan Tim 08 (Eka Suci Ramadhani <code>18225063</code> &amp; Muhammad Faisal Ramadhan <code>18225085</code>), serta pengajuan dan penyelesaian <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">Pull Request #16</a> hingga <em>merged</em> ke <code>main</code> pada 7 Desember 2026 (<code>c43eeef</code>).</li>
+<li><strong>Komunikasi dan kolaborasi:</strong> Dua masukan <em>peer review</em> lintas tim dari Tim 08 pada 6 Desember 2026 langsung mengubah keputusan teknis dan komunikasi saya. Pertama, catatan <strong>Tio Christian Doly Silitonga (<code>18225057</code>)</strong> menyadarkan saya bahwa dalam repositori kolaboratif bersama, keakuratan kode saja tidak cukup—tautan relatif menuju <code>04-03-02-p-c02.qmd</code> harus diverifikasi agar tidak rusak setelah <em>merge</em> ke <code>main</code>. Kedua, catatan <strong>Ariya Nanda Harimawan (<code>18225089</code>)</strong> menunjukkan bahwa kejelasan ekspektasi durasi belajar (<code>2,5–3 jam</code> inti + <code>±1,5 jam</code> pendalaman Tim 08) sangat penting agar pembelajar merasa alurnya realistis sebelum memulai. Kedua masukan tersebut saya jadikan dasar penyempurnaan navigasi dan penyajian showcase.</li>
+<li><strong>Integritas AI:</strong> Saya menggunakan AI sebagai akselerator draf untuk pembuatan awal dataset sintetis, kerangka kode <em>data cleaning</em> Python, dan draf dokumentasi <code>.qmd</code>. Saya menolak penggunaan mentah keluaran AI yang mengabaikan pemeriksaan <code>assert</code> atau membuat klaim kausal dari data korelasional. Setiap hasil diverifikasi ulang melalui protokol <em>human-in-the-loop</em> (menjalankan kode, memeriksa angka deduplikasi <code>150 → 142</code> dan <code>r = 0.727</code>, menjalankan <code>check_artifacts.py</code> dan <code>check_portal.py</code> hingga <strong>PASS</strong>), sekaligus mendokumentasikan keterbatasan AI—yakni kecenderungannya menghasilkan kode bebas <em>syntax error</em> yang menyembunyikan <em>silent error</em> semantik.</li>
+<li><strong>Pembelajaran:</strong> Pengalaman ini mengubah kebiasaan saya dalam bekerja dengan data dan tim: kecepatan AI hanya bermakna jika dikawal oleh ketelitian individual (<strong>II</strong>) dan uji kritik terbuka lintas tim (<strong>CI</strong>), sementara artefak teknis yang baik tetap membutuhkan strategi pesan <strong>TAIDA</strong> agar mahasiswa mau mengadopsinya. Satu langkah perbaikan terukur berikutnya adalah menguji alur 6 <code>assert</code> dan siklus PUDAL dari <code>04.04.01</code> pada minimal satu dataset riset/kompetisi nyata di luar skenario sintetis untuk mengukur ketahanannya terhadap anomali data lapangan.</li>
+</ul>
+<hr>
+<section id="jejak-kontribusi-anggota-tim-07-lainnya" class="level3">
+<h3 class="anchored" data-anchor-id="jejak-kontribusi-anggota-tim-07-lainnya">Jejak Kontribusi Anggota Tim 07 Lainnya</h3>
+<p>Seluruh anggota Tim 07 berkontribusi melalui PR masing-masing pada repositori resmi <a href="https://github.com/azral1962/kipp-triune-academic-commons">azral1962/kipp-triune-academic-commons</a> dan mencatat refleksi individual pada portfolio KIPP masing-masing:</p>
+<ul>
+<li><strong>Ragawa Bhramastya Aquila S (<code>18225037</code>):</strong> Modul Knowledge <code>04.01.01</code> (<code>K-C01</code>).</li>
+<li><strong>Maximillian Jose Andreas A (<code>18225023</code>):</strong> Tutorial Skill <code>04.02.01</code> (<code>S-C01</code>).</li>
+<li><strong>Muhammad Nabil Aizar Ramadhan (<code>18225087</code>):</strong> Modul Prompt AI <code>04.03.01</code> (<code>P-C01</code>).</li>
+<li><strong>Azka Fathiyya Haryadi (<code>18225041</code>):</strong> Co-author &amp; aset visual Studi Kasus <code>04.04.01</code> (<code>C-C01</code>).</li>
 </ul>
 
 
+</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->

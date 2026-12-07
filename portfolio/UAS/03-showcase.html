@@ -269,8 +269,17 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#alur-penyajian-showcase" id="toc-alur-penyajian-showcase" class="nav-link active" data-scroll-target="#alur-penyajian-showcase">Alur Penyajian Showcase</a></li>
+  <li><a href="#pemetaan-pesan-taida-dalam-penyajian" id="toc-pemetaan-pesan-taida-dalam-penyajian" class="nav-link" data-scroll-target="#pemetaan-pesan-taida-dalam-penyajian">Pemetaan Pesan TAIDA dalam Penyajian</a></li>
+  <li><a href="#peran-triune-ii-ci-dan-ai" id="toc-peran-triune-ii-ci-dan-ai" class="nav-link" data-scroll-target="#peran-triune-ii-ci-dan-ai">Peran Triune: II, CI, dan AI</a></li>
+  <li><a href="#catatan-pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut" id="toc-catatan-pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut" class="nav-link" data-scroll-target="#catatan-pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut">Catatan Pertanyaan, Saran Tim Lain, Jawaban, dan Tindak Lanjut</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,10 +304,104 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> [Isi].</p>
-<p>Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.</p>
+<ul>
+<li><strong>Artefak Utama:</strong> Studi Kasus <code>04.04.01</code> (<code>C-C01</code>) &amp; Learning Path Tema 04 — <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">Pull Request #16 (<code>Merged</code>)</a> di <a href="https://github.com/azral1962/kipp-triune-academic-commons">azral1962/kipp-triune-academic-commons</a></li>
+<li><strong>Karya Pendamping Showcase:</strong> <a href="../../portfolio/UAS/paper-taida.html">Paper Pesan TAIDA</a> · <a href="../../portfolio/UAS/slide-taida.html">Slide Presentasi Showcase (Reveal.js)</a></li>
+</ul>
+<section id="alur-penyajian-showcase" class="level2">
+<h2 class="anchored" data-anchor-id="alur-penyajian-showcase">Alur Penyajian Showcase</h2>
+<ol type="1">
+<li><strong>Kebutuhan Pengguna (Discovery):</strong> Dari pemetaan kebutuhan 3 mahasiswa pengguna Python (riset kuliah &amp; kompetisi <em>data science</em>, disamarkan sebagai <code>R1–R3</code>), ditemukan kebiasaan langsung memproses dataset mentah tanpa <em>sanity check</em> (duplikasi baris, <em>missing values</em>, anomali format) serta ketergantungan pada kode buatan AI tanpa verifikasi manual.</li>
+<li><strong>Artefak yang Dibangun:</strong> Studi Kasus <code>04.04.01</code> (<code>04-04-01-c-c01.qmd</code>) dan <code>learning-paths/04-coding-data.qmd</code> yang memadukan siklus <strong>PUDAL Putaran 1 &amp; 2</strong> dengan modul Knowledge (<code>K-C01</code>/<code>K-C02</code>), Skill (<code>S-C01</code>/<code>S-C02</code>), dan Prompt (<code>P-C01</code>/<code>P-C02</code> / <code>04-03-02-p-c02.qmd</code>).</li>
+<li><strong>Peragaan Penggunaan:</strong> Demonstrasi perbandingan <strong>Putaran 1</strong> (simulasi pembersihan naif yang meloloskan <em>silent error</em>) versus <strong>Putaran 2</strong> (validasi ketat dengan <strong>6 <code>assert</code></strong>, deduplikasi <strong>150 → 142 baris unik</strong>, dan korelasi terverifikasi <strong><code>r = 0.727</code></strong> yang dibatasi sebagai asosiasi non-kausal pada data sintetis).</li>
+<li><strong>Hasil Uji &amp; Revisi:</strong> Skrip <code>check_artifacts.py</code> dan <code>check_portal.py</code> <strong>PASS</strong>; direview dan disetujui (<em>approved</em>) pada 6 Desember 2026 oleh dua reviewer Tim 08—<strong>Tio Christian Doly Silitonga (<code>18225057</code>)</strong> dan <strong>Ariya Nanda Harimawan (<code>18225089</code>)</strong>—lalu resmi di-<em>merge</em> ke branch <code>main</code> oleh dosen (<code>azral1962</code>) pada 7 Desember 2026.</li>
+<li><strong>Dampak &amp; Keterbatasan:</strong> Memberikan pola kerja reproduksibel untuk mencegah <em>silent error</em> dan <em>over-trust</em> terhadap kode AI. Keterbatasan: menggunakan 100% dataset sintetis terkurasi (<code>150 → 142</code> baris), belum menguji transfer jangka panjang pada dataset mentah multi-sumber berskala besar.</li>
+</ol>
+</section>
+<section id="pemetaan-pesan-taida-dalam-penyajian" class="level2">
+<h2 class="anchored" data-anchor-id="pemetaan-pesan-taida-dalam-penyajian">Pemetaan Pesan TAIDA dalam Penyajian</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Tahap TAIDA</th>
+<th>Sasaran Perubahan Keadaan</th>
+<th>Pesan Inti dalam Showcase</th>
+<th>Bukti Pendukung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Target</strong></td>
+<td>Mahasiswa tingkat awal–menengah pengguna Python (riset &amp; kompetisi) yang aktif memakai AI.</td>
+<td>Alur ini dibuat untuk analis mahasiswa yang ingin bekerja cepat <strong>sekaligus</strong> menjaga integritas statistiknya.</td>
+<td>Profil 3 responden discovery (<code>R1–R3</code>).</td>
+</tr>
+<tr class="even">
+<td><strong>Attention</strong></td>
+<td>Menghentikan ilusi <em>“tidak ada error Python = hasil benar”</em>.</td>
+<td><em>“Skrip AI berjalan mulus tanpa error, tetapi 8 baris duplikat diam-diam menggeser hasil statistik Anda.”</em></td>
+<td>Perbandingan Putaran 1 vs Putaran 2 (<code>150 → 142</code> baris, <code>r = 0.727</code>).</td>
+</tr>
+<tr class="odd">
+<td><strong>Interest</strong></td>
+<td>Menunjukkan adanya alur validasi ringkas yang terstruktur.</td>
+<td>Studi Kasus <code>04.04.01</code> memadukan siklus <strong>PUDAL</strong>, 6 <code>assert</code>, <em>notebook</em> <code>S-C01</code>/<code>S-C02</code>, dan prompt auditor <code>P-C02</code>.</td>
+<td>Diagram integrasi Knowledge–Skill–Prompt di <a href="../../portfolio/UAS/slide-taida.html">slide-taida.qmd</a>.</td>
+</tr>
+<tr class="even">
+<td><strong>Desire</strong></td>
+<td>Membangun keyakinan bahwa audit <em>human-in-the-loop</em> meningkatkan kredibilitas tanpa menghambat kerja.</td>
+<td>Potensi kesalahan AI terdokumentasi terbuka; alur telah diuji lintas-tim, <em>approved</em> dua reviewer Tim 08, dan <em>merged</em> ke <code>main</code>.</td>
+<td>Bukti <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a> &amp; hasil <code>check_artifacts.py</code> PASS.</td>
+</tr>
+<tr class="odd">
+<td><strong>Action</strong></td>
+<td>Mendorong adopsi langsung pada proyek data berikutnya.</td>
+<td>Jalankan <em>sanity check</em> 3 lapis, pasang validasi <code>assert</code>, dan gunakan kerangka <code>P-C02</code> sebelum menyimpulkan statistik.</td>
+<td>Akses langsung ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>, <a href="../../portfolio/UAS/paper-taida.html">paper-taida.qmd</a>, dan <a href="../../portfolio/UAS/slide-taida.html">slide-taida.qmd</a>.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="peran-triune-ii-ci-dan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="peran-triune-ii-ci-dan-ai">Peran Triune: II, CI, dan AI</h2>
+<ul>
+<li><strong>Individual Intelligence (II):</strong> Perancangan skenario <code>04.04.01</code> &amp; Learning Path Tema 04, validasi manual 6 <code>assert</code> (<code>150 → 142</code> baris, <code>r = 0.727</code>), dan penjagaan batas klaim asosiasi (bukan kausalitas).</li>
+<li><strong>Collective Intelligence (CI):</strong> Koordinasi sprint 5 hari Tim 07 (Fakhri, Ragawa, Maximillian, Nabil, Azka), integrasi lintas-tim dengan Tim 08 (Eka Suci Ramadhani <code>18225063</code>, Muhammad Faisal Ramadhan <code>18225085</code>), serta <em>peer review</em> dua reviewer Tim 08 pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>.</li>
+<li><strong>Artificial Intelligence (AI):</strong> Pembuatan draf awal dataset sintetis, kerangka kode <em>data cleaning</em>, dan draf dokumentasi <code>.qmd</code> yang seluruhnya diaudit secara <em>human-in-the-loop</em>.</li>
+</ul>
+</section>
+<section id="catatan-pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="catatan-pertanyaan-saran-tim-lain-jawaban-dan-tindak-lanjut">Catatan Pertanyaan, Saran Tim Lain, Jawaban, dan Tindak Lanjut</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Sumber</th>
+<th>Pertanyaan / Saran Substantif</th>
+<th>Jawaban &amp; Tindak Lanjut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Tio Christian Doly Silitonga (<code>18225057</code>, Tim 08)</strong> — <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16#issuecomment-7453272205">Komentar PR #16</a></td>
+<td>Pastikan tautan relatif menuju artefak <code>04-03-02-p-c02.qmd</code> pada bagian penggunaan prompt di studi kasus tetap valid setelah PR <code>P-C02</code> digabungkan ke <code>main</code>.</td>
+<td>Path relatif di <code>04-04-01-c-c01.qmd</code> telah diperiksa dan diselaraskan agar navigasi lintas artefak tetap valid setelah proses <em>merge</em> ke branch <code>main</code>.</td>
+</tr>
+<tr class="even">
+<td><strong>Ariya Nanda Harimawan (<code>18225089</code>, Tim 08)</strong> — <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16#pullrequestreview-6208761838">Review PR #16</a></td>
+<td>Selaraskan estimasi durasi pada <em>learning path</em> (<code>2,5–3 jam</code>) dengan keterangan bahwa jalur Tim 08 memerlukan tambahan sekitar <code>1,5 jam</code>, serta nyatakan total estimasi waktu secara eksplisit.</td>
+<td>Estimasi durasi belajar dipetakan secara transparan (durasi jalur inti Tim 07 <code>2,5–3 jam</code> ditambah opsi pendalaman Tim 08 <code>±1,5 jam</code>, total <code>±4–4,5 jam</code>) agar pembelajar dapat merencanakan waktu latihan secara realistis.</td>
+</tr>
+<tr class="odd">
+<td><strong>Antisipasi Diskusi Showcase Kelas</strong></td>
+<td><em>“Apakah alur 6 <code>assert</code> dan deduplikasi ini cukup untuk dataset riset dunia nyata yang jauh lebih besar dan tidak terstruktur?”</em></td>
+<td>Kami menjelaskan secara jujur bahwa <code>04.04.01</code> adalah fondasi latihan reproduksibel pada 150 baris data sintetis; untuk data dunia nyata berskala besar, prinsip PUDAL &amp; <em>human-in-the-loop</em> tetap berlaku, namun perlu diperluas dengan <em>schema validation</em> otomatis dan <em>sampling profiling</em>.</td>
+</tr>
+</tbody>
+</table>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
