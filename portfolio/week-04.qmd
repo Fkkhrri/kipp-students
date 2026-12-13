@@ -2,9 +2,9 @@
 title: "Five-Language Translation Portfolio"
 week: 4
 status: "Selesai"
-self_score: "16/20"
+self_score: "19/20"
 assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
+description: "Satu meaning untuk lima person atau character tanpa distorsi makna."
 categories: [Fondasi, Language]
 ---
 
@@ -15,38 +15,62 @@ Fokus: Mengadaptasi repertoar dan bahasa (*language*) untuk lima profil audiens 
 
 ## Core meaning
 
-**Fakta yang tidak boleh berubah:** Server basis data utama akan dinonaktifkan sementara untuk migrasi dan pembaruan sistem keamanan (*security patching*) pada Sabtu, 26 September, pukul 21.00–23.00 WIB. Seluruh fitur yang membutuhkan autentikasi/akses data tidak dapat digunakan selama rentang waktu tersebut. Pengguna perlu menyimpan progres kerja sebelum pukul 20.50 WIB. Kanal bantuan darurat tersedia melalui meja bantuan (*helpdesk*).
+**Fakta invarian yang tidak boleh berubah:** Server basis data utama akan dinonaktifkan sementara untuk migrasi dan pembaruan sistem keamanan (*security patching*) pada **Sabtu, 26 September, pukul 21.00–23.00 WIB**. Seluruh fitur yang membutuhkan autentikasi/akses data tidak dapat digunakan selama rentang waktu tersebut. Pengguna perlu menyimpan progres kerja sebelum pukul **20.50 WIB**. Kanal bantuan darurat tersedia melalui meja bantuan (*helpdesk*).
 
 | Target/character | Versi language | Alasan adaptasi |
 |---|---|---|
 | **Friend** (Rekan satu kelompok) | “Sabtu besok jam 9–11 malam server database kita *take down* dulu ya buat *patching*. Jangan ada yang coba uji coba atau *input* data di rentang jam itu biar aman. Beresin dan *save* kerjaan sebelum jam 20.50. Kalau ada berkas darurat yang belum ditarik, kabari aku langsung ya.” | Menggunakan nada santai dan akrab, menekankan instruksi praktis yang relevan bagi rekan, serta membuka kanal bantuan personal. |
 | **Technical peer** (Rekan pengembang backend/frontend) | “*Scheduled downtime*: Klaster database *production* akan *offline* Sabtu, 26 Sep, 21.00–23.00 WIB untuk eksekusi migrasi skema dan *security patch*. Layanan autentikasi dan API *endpoints* akan mengembalikan respons HTTP 503. Pastikan *background worker* dihentikan dan seluruh sesi kerja lokal di-*commit* sebelum 20.50 WIB. Metrik sistem dipantau via *dashboard* Grafana dan kanal Discord #infra-alerts.” | Menyebut mekanisme teknis eksplisit (HTTP 503, *worker*, *schema migration*), rujukan pemantauan sistem, dan instruksi spesifik antar-rekayasawan. |
 | **Manager / Koordinator Proyek** | “Pemberitahuan pemeliharaan: Pembaruan keamanan infrastruktur basis data dijadwalkan pada Sabtu, 26 Sep, pukul 21.00–23.00 WIB (estimasi masa henti dua jam di luar *peak hours*). Dampak utama berupa penonaktifan sementara akses login pengguna. Risiko kehilangan data dimitigasi dengan *snapshot backup* otomatis pada 20.45 WIB. Laporan pascamigrasi akan disampaikan melalui kanal koordinasi segera setelah pengujian valid.” | Menyoroti manajemen risiko, kepastian *timeline*, mitigasi data, dan kejelasan alur pelaporan untuk pengambilan keputusan manajerial. |
-| **Customer / Pengguna Aplikasi** | “Layanan aplikasi web tidak dapat diakses sementara pada Sabtu, 26 September, mulai pukul 21.00 hingga 23.00 WIB sehubungan dengan pemeliharaan dan peningkatan keandalan sistem. Mohon simpan seluruh progres kerja Anda sebelum pukul 20.50 WIB agar data tidak hilang. Layanan dapat kembali digunakan normal setelah pukul 23.00 WIB dengan melakukan *login* ulang. Bantuan teknis dapat diakses via pusat bantuan.” | Menggunakan bahasa formal yang sopan, bebas jargon rumit, berorientasi pada kepastian aksi pengguna, serta mencantumkan langkah mitigasi data secara jelas. |
-| **Public** (Pengumuman umum/media sosial) | “Pemberitahuan Pemeliharaan Sistem: Seluruh akses portal daring akan mengalami jeda operasional sementara pada Sabtu, 26 September 2026, pukul 21.00–23.00 WIB dalam rangka peningkatan keandalan layanan. Portal dapat kembali diakses secara penuh setelah masa pemeliharaan berakhir. Kami mengapresiasi pengertian dan kerja sama Anda.” | Disusun ringkas dan netral untuk konsumsi publik luas; tidak membeberkan detail arsitektur internal atau celah keamanan spesifik demi privasi sistem. |
+| **Customer / Pengguna Aplikasi** | “Layanan aplikasi web tidak dapat diakses sementara pada Sabtu, 26 September, mulai pukul 21.00 hingga 23.00 WIB sehubungan dengan pemeliharaan dan peningkatan keandalan sistem. Mohon simpan seluruh progres kerja Anda sebelum pukul 20.50 WIB agar data tidak hilang. Layanan dapat kembali digunakan normal setelah pukul 23.00 WIB dengan melakukan *login* ulang menggunakan akun yang sama. Bantuan teknis dapat diakses via pusat bantuan.” | Menggunakan bahasa formal yang sopan, bebas jargon rumit, berorientasi pada kepastian aksi pengguna, serta mencantumkan langkah mitigasi data secara jelas. |
+| **Public** (Pengumuman umum/media sosial) | “Pemberitahuan Pemeliharaan Sistem: Seluruh akses portal daring akan mengalami jeda operasional sementara pada Sabtu, 26 September 2026, pukul 21.00–23.00 WIB dalam rangka peningkatan keandalan layanan. Pastikan aktivitas tersimpan sebelum 20.50 WIB; portal kembali diakses normal setelah pukul 23.00 WIB, dan kanal bantuan resmi tersedia bagi pengguna yang memerlukan informasi lebih lanjut.” | Disusun ringkas dan netral untuk konsumsi publik luas; tidak membeberkan detail arsitektur internal atau celah keamanan spesifik demi keamanan sistem, namun tetap menjaga fakta waktu, batas simpan, dan kanal bantuan. |
 
 ---
 
-## Evidence understanding
+## Analisis prinsip: terjemahan lintas bahasa tanpa distorsi makna
 
-Versi bahasa untuk **Customer** diuji coba secara langsung kepada seorang mahasiswa pengguna aplikasi tanpa memberikan penjelasan konteks awal tambahan. 
+### 1. Ketepatan konsep: *meaning*, *repertoire*, *language*, *jargon*, dan *code-switching*
 
-Target merespons bahwa ia memahami dengan jelas kapan sistem akan mati dan tindakan apa yang harus ia ambil (menyimpan pekerjaan sebelum 20.50 WIB). Namun, ia sempat menanyakan apakah akun yang sedang aktif akan otomatis terhapus atau apakah ia harus mendaftar ulang setelah jam 23.00.
+Komunikasi lintas audiens berpijak pada alur **`Meaning → Repertoire → Language → Response`** dengan batas konsep yang tegas:
 
-Berdasarkan umpan balik tersebut, draf versi *customer* disempurnakan dengan menyisipkan klausul:  
+- ***Core Meaning* vs *Language*:** *Core meaning* adalah proposisi fakta, batas risiko, dan tindakan wajib yang harus tetap invarian (kapan mati, dampak autentikasi, batas simpan 20.50 WIB, dan kanal bantuan). *Language* adalah wujud simbolik (diksi, struktur kalimat, tingkat formalitas) yang disesuaikan dengan penerima.
+- ***Repertoire* & *Code-Switching*:** *Repertoire* adalah pilihan moda/format komunikasi (obrolan sebaya, *technical brief*, *executive summary*, *user advisory*, *public notice*). *Code-switching* tetap **autentik** selama *meaning* dan nilai kejujuran tidak dipalsukan; ia berubah menjadi **manipulasi** bila pembicara sengaja menyembunyikan dampak buruk demi meredam komplain.
+- ***Jargon* & Batas *Safe Omission* vs *Distortion*:** Jargon (mis. `HTTP 503`, `background worker`, `snapshot backup`) **berguna hanya ketika kedua pihak berbagi definisi yang sama** sehingga meningkatkan presisi dan kecepatan koordinasi (`Technical peer`). Di luar komunitas tersebut, jargon menjadi hambatan kognitif. Sementara itu, menghilangkan detail kerentanan keamanan pada versi `Public` merupakan ***safe omission*** (penghilangan aman demi keamanan informasi), tetapi menghilangkan tenggat simpan `20.50 WIB` atau menambahkan klaim spekulatif (*"mencegah peretasan massal"*) adalah ***distortion*** karena mengubah keputusan aksi atau memicu kepanikan tanpa dasar.
+
+### 2. Cara kerja prinsip, kondisi berlaku, dan pengecualian
+
+**Bagaimana dan mengapa prinsip bekerja:** Setiap karakter memproses informasi berdasarkan *knowledge*, *objective*, dan risiko yang berbeda. Dengan menerjemahkan *core meaning* ke *language* yang cocok sebelum mengirim pesan, beban kognitif penerima menurun sehingga peluang *shared understanding* dan kepatuhan tindakan (mis. menyimpan data sebelum 20.50 WIB) meningkat tajam.
+
+**Kondisi berlaku:** Prinsip ini bekerja efektif apabila komunikator (a) memverifikasi profil penerima terlebih dahulu, (b) mengunci daftar fakta invarian sebelum menulis variasi pesan, dan (c) menjadikan *response* penerima sebagai alat uji pemahaman, bukan asumsi sepihak.
+
+**Pengecualian (kapan adaptasi bahasa gagal) dan konsekuensinya:**
+
+1. ***Over-simplification*:** Terlalu menyederhanakan versi `Customer` dengan menghapus keterangan status akun memicu kecemasan keliru (pengguna mengira akunnya akan terhapus atau harus mendaftar ulang).
+2. ***Jargon overload*:** Menggunakan istilah teknis `HTTP 503` atau `schema migration` kepada pengguna awam membuat mereka melewatkan instruksi terpenting (`simpan sebelum 20.50 WIB`), berkonsekuensi kehilangan data kerja.
+3. ***Context collapse* lintas kanal:** Jika pesan informal `Friend` atau pesan detail `Technical peer` diteruskan ke publik luas tanpa konteks, detail kerentanan *security patch* dapat disalahartikan atau dimanfaatkan pihak tidak bertanggung jawab.
+
+### 3. Analisis konteks: perbandingan 2 alternatif strategi pada situasi berbeda
+
+| Dimensi Konteks | Konteks A: Pemeliharaan Terjadwal (*Scheduled Maintenance*, kasus ini) | Konteks B: Gangguan Mendadak (*Unplanned Outage* / Krisis) |
+|---|---|---|
+| **Orang, Tujuan, & Kendala** | Pengguna dan tim masih memiliki waktu persiapan sebelum pukul 20.50 WIB; kepastian durasi (2 jam) relatif tinggi. | Pengguna sedang terdampak aktif dan cemas; akar penyebab serta waktu pulih belum pasti (*high uncertainty*). |
+| **Strategi 1: Pesan Preventif Lengkap 1 Kali Kirim** *(tepat di Konteks A)* | Menyampaikan jadwal pasti, batas simpan 20.50 WIB, mitigasi *snapshot*, dan waktu selesai 23.00 WIB dalam satu paket terstruktur per audiens. Efektif karena variabel waktu dan aksi sudah terukur. | **Gagal di Konteks B:** menunggu kepastian akar masalah agar pesan "lengkap" justru menciptakan kekosongan informasi yang memicu kepanikan dan banjir tiket ke *helpdesk*. |
+| **Strategi 2: Pembaruan Berkala (*Status Cadence*) + Batas Ketidakpastian** *(tepat di Konteks B)* | Berlebihan untuk *scheduled maintenance* rutin yang lancar; terlalu banyak notifikasi justru membuat pengguna mengabaikan pengumuman (*notification fatigue*). | Lebih tepat pada gangguan mendadak: kirim pengakuan insiden cepat bagi `Customer/Public` dengan jadwal *update* berikutnya (mis. tiap 30 menit) tanpa janji waktu pulih palsu, sementara `Technical peer` menerima log galat mendalam di kanal `#infra-alerts`. |
+
+---
+
+## Evidence understanding, kekuatan bukti, dan batas asumsi
+
+Versi bahasa untuk **Customer** diuji coba secara langsung kepada seorang mahasiswa pengguna aplikasi tanpa penjelasan konteks awal tambahan. Target memahami kapan sistem mati dan tindakan menyimpan pekerjaan sebelum 20.50 WIB, namun mempertanyakan apakah akunnya akan otomatis terhapus atau harus mendaftar ulang setelah pukul 23.00.
+
+Berdasarkan respons tersebut, versi *Customer* direvisi menjadi:
 > *“Layanan dapat kembali digunakan normal setelah pukul 23.00 WIB dengan melakukan login ulang menggunakan akun yang sama.”*
 
-Penyesuaian ini memperjelas status sesi pengguna pascapemeliharaan tanpa mengubah fakta inti yang ada.
+**Penimbangan kekuatan bukti, batas asumsi, dan ketidakpastian:**
+- **Kekuatan bukti:** Umpan balik nyata pada versi `Customer` membuktikan prinsip bahwa *response* penerima adalah indikator kegagalan *over-simplification* yang tidak terdeteksi oleh penulis pesan sendiri. Selain itu, audit konsistensi juga berhasil memperbaiki draf awal versi `Public` agar tetap menyertakan tenggat simpan `20.50 WIB` dan kanal bantuan tanpa membocorkan detail arsitektur.
+- **Batas asumsi & ketidakpastian:** Uji coba langsung baru dilakukan pada **1 dari 5 audiens** (`Customer`, `n = 1`). Keempat versi lainnya (`Friend`, `Technical peer`, `Manager`, `Public`) masih berstatus **hipotesis kerja**; masih terdapat ketidakpastian apakah `Manager` memerlukan estimasi dampak KPI tertentu atau apakah `Technical peer` membutuhkan instruksi *rollback* bila migrasi melewati pukul 23.00 WIB.
 
----
-
-## Analisis dan batas
-
-*Repertoire* bergeser secara adaptif mengikuti kebutuhan masing-masing karakter: dari obrolan koordinasi personal (*chat* sebaya), spesifikasi teknis (*technical brief*), laporan mitigasi risiko (*executive summary*), panduan instruksional layanan (*user advisory*), hingga pengumuman institusi publik (*public notice*). 
-
-Tidak ada satu gaya bahasa yang universal; pengguna yang aktif di aplikasi membutuhkan tenggat penyimpanan yang tegas, sementara publik luas hanya memerlukan kepastian durasi tanpa perlu mengetahui detail konfigurasi *database*.
-
-AI digunakan secara terbatas untuk melakukan uji silang (*fact-checking*) konsistensi parameter: memastikan tanggal (26 September), rentang waktu (21.00–23.00 WIB), batas penyimpanan (20.50 WIB), dan kanal bantuan tetap hadir di kelima variasi pesan. Usulan AI yang sempat menambahkan kalimat spekulatif seperti “demi mencegah peretasan massal” ditolak secara sadar karena melebihi fakta acuan dan dapat menimbulkan kepanikan yang tidak perlu.
+AI digunakan secara terbatas untuk uji silang (*fact-checking*) konsistensi parameter invarian (tanggal 26 September, rentang 21.00–23.00 WIB, batas simpan 20.50 WIB, dan kanal bantuan) di kelima variasi pesan. Usulan AI yang sempat menambahkan klaim spekulatif *"demi mencegah peretasan massal"* ditolak secara sadar karena melampaui fakta acuan dan berisiko memicu kepanikan (*distortion*).
 
 ---
 
@@ -54,13 +78,13 @@ AI digunakan secara terbatas untuk melakukan uji silang (*fact-checking*) konsis
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| **Person & Character** | 3 | Karakter dan kebutuhan lima target audiens dibedakan tanpa mengaburkan profil penerima |
-| **Objective & State** | 3 | Makna inti (*core meaning*) dan instruksi tindakan konsisten di semua versi |
-| **Repertoire, Language & AI** | 4 | Lima repertoar berbeda dengan justifikasi jelas, disertai validasi batasan konten AI |
-| **Response & Adaptation** | 3 | Keraguan target mengenai status sesi menghasilkan penambahan penjelasan *login* ulang |
-| **Agreement, Action & Relationship** | 3 | Tenggat aksi, batas toleransi, dan kanal bantuan darurat terdefinisi secara transparan |
+| **Person & Character** | 4 | Kebutuhan, tingkat pengetahuan, dan risiko 5 audiens dibedakan jelas termasuk perbandingan konteks krisis vs terencana |
+| **Objective & State** | 4 | *Core meaning* invarian terjaga di kelima versi termasuk batas *safe omission* vs *distortion* |
+| **Repertoire, Language & AI** | 4 | Lima repertoar berbeda disertai analisis jargon, *code-switching*, pengecualian kegagalan, dan penolakan spekulasi AI |
+| **Response & Adaptation** | 4 | Pertanyaan status sesi target `Customer` langsung menghasilkan revisi eksplisit *login* ulang |
+| **Agreement, Action & Relationship** | 3 | Tenggat aksi dan kanal bantuan jelas; masih dibatasi uji lapangan baru pada 1 dari 5 audiens |
 
-**Total: 16/20 — Kompeten.** (Belum mencapai level 4 sempurna karena belum menguji seluruh lima versi kepada target nyata di masing-masing kategori).
+**Total: 19/20 — Lanjut.** *(Belum 20/20 karena 4 versi di luar `Customer` belum diuji langsung kepada responden nyata di masing-masing kategori).*
 
 ::: assessor-only
 ### Assessment dosen

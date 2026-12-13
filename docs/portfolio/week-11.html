@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Stakeholder map, interests, options, trade-offs, dan agreement.">
+<meta name="description" content="Stakeholder map, interests, koalisi, BATNA, trade-offs, pengecualian kompromi, dan agreement.">
 
 <title>Multi-Person Negotiation Challenge – Portfolio KIPP-2</title>
 <style>
@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-795ae1ca5c1dbc58ec319c3e1f3f461f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -278,11 +278,17 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
+  <li><a href="#analisis-prinsip-negosiasi-multipihak" id="toc-analisis-prinsip-negosiasi-multipihak" class="nav-link" data-scroll-target="#analisis-prinsip-negosiasi-multipihak">Analisis prinsip negosiasi multipihak</a>
+  <ul class="collapse">
+  <li><a href="#ketepatan-konsep-posisi-kepentingan-koalisi-batna-dan-trade-off" id="toc-ketepatan-konsep-posisi-kepentingan-koalisi-batna-dan-trade-off" class="nav-link" data-scroll-target="#ketepatan-konsep-posisi-kepentingan-koalisi-batna-dan-trade-off">1. Ketepatan konsep: posisi, kepentingan, koalisi, BATNA, dan trade-off</a></li>
+  <li><a href="#cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian-kompromi" id="toc-cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian-kompromi" class="nav-link" data-scroll-target="#cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian-kompromi">2. Cara kerja prinsip, kondisi berlaku, dan pengecualian kompromi</a></li>
+  </ul></li>
+  <li><a href="#stakeholder-batna-dan-multi-state-map" id="toc-stakeholder-batna-dan-multi-state-map" class="nav-link" data-scroll-target="#stakeholder-batna-dan-multi-state-map">Stakeholder, BATNA, dan multi-state map</a></li>
+  <li><a href="#negotiation-evidence" id="toc-negotiation-evidence" class="nav-link" data-scroll-target="#negotiation-evidence">Negotiation evidence</a></li>
+  <li><a href="#options-agreement-dan-dissent" id="toc-options-agreement-dan-dissent" class="nav-link" data-scroll-target="#options-agreement-dan-dissent">Options, agreement, dan dissent</a></li>
+  <li><a href="#analisis-konteks-perbandingan-2-alternatif-strategi-negosiasi" id="toc-analisis-konteks-perbandingan-2-alternatif-strategi-negosiasi" class="nav-link" data-scroll-target="#analisis-konteks-perbandingan-2-alternatif-strategi-negosiasi">Analisis konteks: perbandingan 2 alternatif strategi negosiasi</a></li>
+  <li><a href="#dasar-bukti-kekuatan-penalaran-dan-batas-asumsi" id="toc-dasar-bukti-kekuatan-penalaran-dan-batas-asumsi" class="nav-link" data-scroll-target="#dasar-bukti-kekuatan-penalaran-dan-batas-asumsi">Dasar bukti, kekuatan penalaran, dan batas asumsi</a></li>
+  <li><a href="#relationship-review-dan-ai" id="toc-relationship-review-dan-ai" class="nav-link" data-scroll-target="#relationship-review-dan-ai">Relationship review dan AI</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
@@ -304,7 +310,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Stakeholder map, interests, options, trade-offs, dan agreement.
+    Stakeholder map, interests, koalisi, BATNA, trade-offs, pengecualian kompromi, dan agreement.
   </div>
 </div>
 
@@ -323,134 +329,221 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="kompetensi-target" class="level2">
 <h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
-<p>Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.</p>
+<p>Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda menuju kesepakatan yang layak tanpa jatuh pada konsensus semu (<em>false consensus</em>).</p>
 </section>
 <section id="evidence-wajib" class="level2">
 <h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
 <ul>
 <li>Stakeholder person map dan multi-state TAIDA.</li>
-<li>Position–interest analysis, common ground, dan options.</li>
-<li>Negotiation evidence, agreement/dissent, dan relationship review.</li>
+<li>Position–interest analysis, koalisi, BATNA, common ground, dan options.</li>
+<li>Negotiation evidence, agreement/dissent, perbandingan konteks, dan relationship review.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-11.html">Buka contoh fiktif Minggu 11</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
 </section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<section id="analisis-prinsip-negosiasi-multipihak" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-prinsip-negosiasi-multipihak">Analisis prinsip negosiasi multipihak</h2>
+<section id="ketepatan-konsep-posisi-kepentingan-koalisi-batna-dan-trade-off" class="level3">
+<h3 class="anchored" data-anchor-id="ketepatan-konsep-posisi-kepentingan-koalisi-batna-dan-trade-off">1. Ketepatan konsep: posisi, kepentingan, koalisi, BATNA, dan trade-off</h3>
+<p>Dalam negosiasi banyak pihak (<em>multi-person negotiation</em>), kegagalan kesepakatan umumnya terjadi ketika fasilitator menyamakan <strong>posisi</strong> (<em>position</em>) dengan <strong>kepentingan</strong> (<em>interest</em>) atau menyamakan <strong>kesunyian/suara mayoritas</strong> dengan <strong>persetujuan sejati</strong>. Hubungan dan batas antar-konsepnya adalah:</p>
+<ul>
+<li><strong>Posisi (<em>Position</em>) vs Kepentingan (<em>Interest</em>):</strong> Posisi adalah tuntutan spesifik atau solusi tunggal yang dinyatakan di permukaan (mis. <em>“tidak boleh ada spreadsheet penghubung”</em> atau <em>“status harus real-time”</em>). Kepentingan adalah alasan, kebutuhan, risiko, atau nilai mendasar di balik tuntutan itu (mis. keamanan basis data, kepastian verifikasi tanpa antre ulang, batas beban petugas). <strong>Batas konsepnya:</strong> kepentingan dapat dipenuhi oleh lebih dari satu opsi, sedangkan posisi hanya memberi ruang menang–kalah (<em>zero-sum</em>). Namun, tidak semua tuntutan bisa “dicairkan”—batas hukum, privasi data, dan keselamatan merupakan <em>hard constraint</em> (syarat batas), bukan sekadar posisi tawar.</li>
+<li><strong>Koalisi (<em>Coalition</em>):</strong> Penyatuan sementara dua atau lebih pihak yang kepentingannya selaras untuk memperkuat daya tawar. Dalam kasus ini, Ketua Umum, Koordinator Helpdesk, dan Tim Back-End membentuk koalisi alamiah (<em>coalition of operational control</em>) yang mengutamakan stabilitas acara dan keamanan data, sementara Perwakilan Anggota berada di posisi minoritas secara otoritas. <strong>Batas konsepnya:</strong> koalisi membantu mempercepat keputusan, tetapi jika tidak diimbangi mekanisme <em>dissent</em>, koalisi pemegang otoritas mudah memproduksi <strong>konsensus semu (<em>false consensus</em>)</strong> yang membungkam pengguna akhir.</li>
+<li><strong>BATNA (<em>Best Alternative to a Negotiated Agreement</em>) &amp; Trade-off:</strong> BATNA adalah alternatif terbaik yang dimiliki tiap pihak apabila negosiasi gagal mencapai kesepakatan. Semakin kuat BATNA suatu pihak, semakin besar daya tawarnya untuk menolak opsi yang merugikan. <strong>Trade-off</strong> adalah pertukaran terukur antar-dimensi (mis. menukar <em>real-time</em> penuh dengan jeda sinkronisasi 5 menit demi menjaga keamanan <em>endpoint</em> resmi dan membebaskan petugas dari input manual). Kesepakatan yang sehat berada di irisan opsi yang lebih baik daripada BATNA masing-masing pihak (<em>Zone of Possible Agreement / ZOPA</em>).</li>
+</ul>
 </section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
+<section id="cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian-kompromi" class="level3">
+<h3 class="anchored" data-anchor-id="cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian-kompromi">2. Cara kerja prinsip, kondisi berlaku, dan pengecualian kompromi</h3>
+<p><strong>Bagaimana dan mengapa prinsip bekerja:</strong> Menggeser percakapan dari benturan posisi ke pemetaan kepentingan + BATNA + otoritas memperluas ruang opsi (<em>option space</em>). Ketika Tim Back-End dan Perwakilan Anggota berhenti berdebat soal “pakai spreadsheet vs tidak”, kedua pihak melihat bahwa kepentingan keamanan dan kepentingan kepastian peserta bisa dijembatani melalui <em>phased rollout</em> (Tahap 1: <em>read-only</em> 5 menit via <em>endpoint</em> resmi; Tahap 2: kirim ulang token dengan <em>audit log</em> pasca-uji keamanan).</p>
+<p><strong>Kondisi berlaku:</strong> Prinsip negosiasi berbasis kepentingan bekerja efektif apabila (a) para pihak memiliki ketergantungan timbal balik (<em>interdependence</em>) untuk mencapai tujuan bersama, (b) tersedia informasi dasar yang cukup jujur mengenai kendala nyata, dan (c) fasilitator melindungi ruang bicara pihak berdaya tawar rendah.</p>
+<p><strong>Pengecualian (kapan kompromi gagal atau berbahaya) dan konsekuensinya:</strong></p>
+<ol type="1">
+<li><strong>Batas non-negotiable (privasi, keamanan, keselamatan, etika):</strong> Kompromi “setengah aman” (mis. membuka akses tulis database tanpa <em>audit log</em> demi memuaskan kecepatan peserta) <strong>gagal secara prinsip</strong> karena konsekuensinya berupa kebocoran data pribadi dan kerusakan kepercayaan permanen. Di sini otoritas teknis wajib menetapkan <em>hard boundary</em>, bukan kompromi tengah.</li>
+<li><strong>Ketimpangan kuasa ekstrem (<em>severe power imbalance</em>) atau itikad buruk (<em>bad faith</em>):</strong> Jika koalisi mayoritas memaksa pihak minoritas menerima beban risiko tanpa saluran keberatan, “kompromi” hanya menjadi pemaksaan terselubung. Konsekuensinya adalah sabotase pasif di lapangan (mis. peserta mengabaikan sistem dan tetap menumpuk di meja bantuan).</li>
+<li><strong>Ketiadaan ZOPA (BATNA melampaui seluruh opsi yang tersedia):</strong> Jika biaya operasional opsi paling ringan tetap lebih buruk daripada kembali ke alur manual lama, memaksakan kesepakatan justru menurunkan kinerja. Dalam kondisi ini, keputusan rasional adalah menunda atau menghentikan adopsi (<em>no-deal</em> yang sehat).</li>
+</ol>
 </section>
-<section id="analisis-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+</section>
+<section id="stakeholder-batna-dan-multi-state-map" class="level2">
+<h2 class="anchored" data-anchor-id="stakeholder-batna-dan-multi-state-map">Stakeholder, BATNA, dan multi-state map</h2>
+<p>Setelah pilot 1 meja pada Minggu 10 menunjukkan penurunan waktu verifikasi, tim berencana memperluas penerapan ke seluruh meja layanan pada acara puncak. Negosiasi lintas pemangku kepentingan dilakukan untuk menyelaraskan kepentingan, otoritas, dan BATNA tiap pihak:</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Elemen</th>
-<th>Evidence dan analisis</th>
+<th>Person</th>
+<th>Position</th>
+<th>Interest / Constraint</th>
+<th>Authority</th>
+<th>BATNA (jika negosiasi gagal)</th>
+<th>State</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Ketua Umum Organisasi</td>
+<td>“Perluas ke semua meja asal acara lancar”</td>
+<td>Reputasi acara, kelancaran antrean, minim komplain</td>
+<td>Final approval kebijakan</td>
+<td>Tetap pakai alur manual lama dengan tambahan panitia lapangan</td>
+<td>Desire</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Koordinator Helpdesk &amp; Registrasi</td>
+<td>“Jangan tambah input manual baru bagi petugas”</td>
+<td>Pencegahan kelelahan petugas (<em>workload shift</em>) saat jam puncak</td>
+<td>Operasional &amp; rotasi petugas</td>
+<td>Menolak adopsi alat baru; kembali ke pencarian spreadsheet manual</td>
+<td>Desire</td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Tim Pengembang Back-End</td>
+<td>“Gunakan endpoint resmi tanpa file perantara”</td>
+<td>Keamanan data pribadi (<em>privacy</em>) &amp; integritas <em>single source of truth</em></td>
+<td>Technical clearance (hak veto keamanan)</td>
+<td>Menahan <em>clearance</em> dan memblokir integrasi API</td>
+<td>Attention</td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Perwakilan Anggota / Peserta</td>
+<td>“Status token harus tampil <em>real-time</em> saat baru bayar”</td>
+<td>Kepastian verifikasi instan tanpa antre ulang</td>
+<td>Daya adopsi (memakai atau mengabaikan layanan)</td>
+<td>Langsung antre fisik ke meja bantuan dan mengabaikan laman mandiri</td>
+<td>Interest</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Common ground spesifik:</strong> Seluruh pihak sepakat menurunkan penumpukan antrean dan pertanyaan berulang di meja verifikasi tanpa menambah input ganda petugas maupun membuka celah kebocoran data pribadi anggota—sehingga setiap opsi dinilai terhadap tiga syarat tersebut (bukan sekadar slogan umum “asal lancar”).</p>
+</section>
+<section id="negotiation-evidence" class="level2">
+<h2 class="anchored" data-anchor-id="negotiation-evidence">Negotiation evidence</h2>
+<blockquote class="blockquote">
+<p><strong>Tim Back-End:</strong> “Kami menolak penggunaan spreadsheet penghubung baru untuk mengirim ulang token otomatis karena berisiko membuka celah akses database utama.”<br>
+<strong>Perwakilan Anggota:</strong> “Kalau pembaruan status hanya dilakukan manual setiap satu jam, peserta yang baru mendaftar di lokasi tetap harus mengantre lama di meja helpdesk.”<br>
+<strong>Saya (Fakhri):</strong> “Kedua pihak sama-sama ingin menghindari kesalahan data dan penantian tanpa kepastian. Bagaimana jika halaman cek mandiri tetap membaca langsung dari <em>endpoint</em> resmi setiap 5 menit dengan verifikasi 2 parameter (NIM + 4 digit HP), namun fitur pengiriman ulang token otomatis ditahan dan tetap ditangani satu klik oleh petugas meja bantuan?”<br>
+<strong>Koordinator Helpdesk:</strong> “Tombol kirim ulang satu klik di layar petugas itu tetap butuh pencatatan log agar tidak ada token ganda.”<br>
+<strong>Saya (Fakhri):</strong> “Siapa yang memiliki kewenangan untuk mengaktifkan pencatatan log otomatis pada tombol kirim ulang tersebut?”<br>
+<strong>Tim Back-End:</strong> “Kami bisa menambahkan pencatatan log audit itu, tetapi baru siap minggu depan setelah pengujian keamanan selesai.”</p>
+</blockquote>
+<p>Saya menolak memaksakan kesepakatan tunggal untuk seluruh fitur sekaligus maupun mengorbankan syarat keamanan Tim Back-End, melainkan memecah ruang lingkup menjadi dua tahap implementasi (<em>phased rollout</em>) sesuai kesiapan otoritas dan <em>trade-off</em> risiko.</p>
+</section>
+<section id="options-agreement-dan-dissent" class="level2">
+<h2 class="anchored" data-anchor-id="options-agreement-dan-dissent">Options, agreement, dan dissent</h2>
+<p>Berdasarkan batasan teknis, BATNA, dan otoritas di atas, disepakati pembagian ruang lingkup:</p>
+<ul>
+<li><strong>Tahap 1 (Acara Puncak Minggu Ini):</strong> Penerapan antarmuka pencarian satu layar bagi seluruh petugas meja layanan serta halaman cek status mandiri <em>read-only</em> (sinkronisasi tiap 5 menit via <em>endpoint</em> resmi), tanpa fitur pengiriman ulang token otomatis oleh pengguna.</li>
+<li><strong>Tahap 2 (Kegiatan Berikutnya):</strong> Penambahan tombol kirim ulang token terintegrasi lengkap dengan <em>audit log</em> otomatis setelah Tim Back-End menyelesaikan pengujian keamanan minggu depan.</li>
+</ul>
+<p><strong>Status kesepakatan &amp; pencegahan <em>false consensus</em>:</strong> Koalisi pemegang otoritas operasional (Ketua Umum, Koordinator Helpdesk, Tim Back-End) menyetujui <strong>Tahap 1</strong>. <strong>Perwakilan Anggota mencatat <em>specific disagreement</em> (keberatan spesifik)</strong>: tanpa fitur kirim ulang token otomatis secara mandiri, peserta yang mengalami kegagalan email tetap harus mengantre di meja bantuan khusus. Keberatan ini didokumentasikan resmi dalam notulensi sebagai dasar evaluasi Tahap 2 agar koalisi mayoritas tidak menghapus suara pengguna akhir.</p>
+<p><strong>Ambang Evaluasi (Review Threshold):</strong> Evaluasi dilakukan 2 hari setelah acara puncak. Apabila halaman cek status mandiri digunakan oleh kurang dari 35% peserta hadir atau gagal menurunkan antrean pertanyaan token di meja bantuan, pengembangan fitur Tahap 2 akan ditinjau ulang.</p>
+</section>
+<section id="analisis-konteks-perbandingan-2-alternatif-strategi-negosiasi" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-konteks-perbandingan-2-alternatif-strategi-negosiasi">Analisis konteks: perbandingan 2 alternatif strategi negosiasi</h2>
+<p>Prinsip negosiasi multipihak menuntut penyesuaian strategi mengikuti struktur otoritas, relasi, dan kendala konteks yang berbeda:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimensi Konteks</th>
+<th>Konteks A: Tim Profesional / Proyek Organisasi <em>(kasus ini)</em></th>
+<th>Konteks B: Komunitas Multi-Pihak / Warga Publik <em>(konteks pembanding)</em></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Orang &amp; Otoritas</strong></td>
+<td>Pemangku kepentingan memiliki peran fungsional dan hak veto jelas (Ketua Umum, Back-End, Helpdesk).</td>
+<td>Aktor majemuk dengan otoritas terdistribusi; tidak ada satu pemimpin yang dapat memaksakan kepatuhan penuh.</td>
+</tr>
+<tr class="even">
+<td><strong>Tujuan &amp; Kendala</strong></td>
+<td>Tenggat acara ketat (hitungan hari), target layanan terukur, syarat keamanan teknis (<em>hard constraint</em>).</td>
+<td>Keberlanjutan relasi sosial jangka panjang, konflik nilai antar-kelompok, risiko boikot atau perpecahan sosial.</td>
 </tr>
 <tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Alternatif Strategi 1 (Dipilih di Konteks A)</strong></td>
+<td><strong><em>Phased rollout</em> berbasis <em>technical clearance</em> &amp; <em>dissent log</em>:</strong> mengunci kesepakatan parsial yang lolos batas keamanan (Tahap 1) sambil menjadwalkan isu belum siap ke Tahap 2. Efektif karena otoritas eksekusi dan SLA terdefinisi.</td>
+<td>Jika diterapkan langsung di komunitas tanpa dialog nilai, pemecahan tahap sepihak berisiko dianggap “akal-akalan elite” dan memicu resistensi warga.</td>
 </tr>
 <tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Alternatif Strategi 2 (Lebih Tepat di Konteks B)</strong></td>
+<td><strong>Deliberasi bertahap berbasis <em>co-design</em> &amp; <em>safeguard</em> sosial:</strong> terlalu lambat bila diterapkan mentah-mentah di H-2 acara puncak yang berkejaran dengan tenggat teknis.</td>
+<td>Lebih tepat di komunitas multi-pihak karena membangun legitimasi bersama, mencegah dominasi koalisi kuat lewat giliran bicara merata (<em>round-robin</em>), dan mengamankan kepatuhan sukarela jangka panjang.</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<section id="dasar-bukti-kekuatan-penalaran-dan-batas-asumsi" class="level2">
+<h2 class="anchored" data-anchor-id="dasar-bukti-kekuatan-penalaran-dan-batas-asumsi">Dasar bukti, kekuatan penalaran, dan batas asumsi</h2>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Kaitan klaim dengan bukti konkret:</strong> Bukti bahwa pergeseran dari posisi ke kepentingan berhasil tampak pada transisi dialog: Tim Back-End menolak “spreadsheet penghubung” (posisi), tetapi menerima <em>endpoint read-only</em> 5 menit (kepentingan integritas data); Koordinator Helpdesk menerima karena tidak ada input manual tambahan; Perwakilan Anggota mendapat kepastian jadwal Tahap 2 serta catatan <em>dissent</em> resmi.</li>
+<li><strong>Evaluasi kekuatan bukti &amp; batas asumsi:</strong>
+<ol type="1">
+<li>Bukti yang ada saat ini adalah <strong>kesepakatan pra-implementasi</strong> (notulensi, pembagian Tahap 1–2, dan <em>repair</em> komunikasi), <strong>belum</strong> bukti empiris dampak di hari acara.</li>
+<li>Ambang evaluasi 35% adopsi peserta merupakan <strong>asumsi kerja awal</strong>, bukan jaminan bahwa antrean otomatis turun—karena peserta tetap bisa tidak membuka laman jika sosialisasi pra-acara lemah atau jaringan lokasi terganggu (<em>ketidakpastian eksekusi</em>).</li>
+<li>Mengandalkan 1 Perwakilan Anggota membawa risiko <strong>ketidakpastian representasi</strong>: aspirasi peserta yang kurang melek digital mungkin belum sepenuhnya terwakili, sehingga data pemakaian nyata pasca-acara wajib menguji ulang asumsi kesepakatan ini.</li>
+</ol></li>
 </ul>
 </section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<section id="relationship-review-dan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="relationship-review-dan-ai">Relationship review dan AI</h2>
+<p>Catatan pengamatan menunjukkan bahwa pada awal diskusi saya sempat merangkum kepentingan tim teknis terlalu cepat dan memotong penjelasan Perwakilan Anggota mengenai keluhan keterlambatan email token. Saya segera melakukan perbaikan (<em>repair</em>) dengan meminta maaf, mengembalikan giliran bicara kepada Perwakilan Anggota hingga selesai, dan memastikan keberatannya masuk dalam catatan resmi keputusan. Di akhir pertemuan, keempat pemangku kepentingan mengonfirmasi bahwa posisi dan batasan masing-masing telah dicatat secara akurat.</p>
+<p>AI dimanfaatkan sebelum pertemuan untuk memetakan daftar potensi konflik kepentingan (<em>position vs.&nbsp;interest</em>) dan menghasilkan beberapa alternatif opsi kompromi. Seluruh keputusan opsi final lahir murni dari kesepakatan otoritas dan batasan nyata para pemangku kepentingan di ruang rapat, bukan ditentukan oleh AI.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
+<th style="text-align: right;">Skor</th>
 <th>Evidence singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Posisi, kepentingan, BATNA, koalisi, dan otoritas keempat pihak dipetakan dinamis</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Perbedaan <em>state</em> (Attention hingga Desire) dan ketidakpastian dikelola lewat <em>phased rollout</em></td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td><em>Reframing</em>, pertanyaan otoritas, analisis pengecualian kompromi, dan batas peran AI jelas</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Batasan waktu uji keamanan Tim Back-End diadaptasi ke Tahap 1 &amp; 2 tanpa kompromi keamanan</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Kesepakatan, <em>dissent</em> resmi, ambang evaluasi 35%, dan <em>repair</em> lengkap; menunggu data pasca-acara</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total: 19/20 — Lanjut.</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
@@ -879,7 +972,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Fakhri Athallah Dwi Andeo</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

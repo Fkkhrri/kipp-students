@@ -59,6 +59,8 @@ AI dimanfaatkan untuk menyusun tabulasi ringkasan metrik dan memeriksa kelengkap
 
 **Refleksi lintas semester:** Pelajaran paling mendasar dari seluruh rangkaian portofolio KIPP ini adalah bahwa komunikasi interpersonal dan publik yang efektif tidak diukur dari seberapa persuasif kita memaksakan solusi awal, melainkan dari **kesediaan membiarkan respons dan batasan nyata lawan bicara mengoreksi asumsi, tujuan, hingga desain solusi kita sendiri**. Menyerahkan kepemilikan sistem kepada unit yang berwenang dan mundur dari peran operator merupakan bentuk tanggung jawab profesional agar solusi tetap berkelanjutan tanpa bergantung pada satu individu.
 
+**Batas bukti & pengecualian transfer kepemilikan:** Data 64 akses dan penurunan median waktu layanan (`3–4 menit` → `35 detik`) berasal dari satu rangkaian acara tanpa kelompok kontrol eksperimental, sehingga tidak dapat diklaim sebagai bukti kausal mutlak untuk seluruh jenis acara organisasi. Selain itu, strategi serah-terima kepemilikan (*ownership transition*) dapat gagal dan memicu *orphan system* (sistem terbengkalai) apabila terjadi pergantian kepengurusan tanpa dokumentasi *handover* dan *onboarding* pengurus baru—sehingga peninjauan ulang pada awal kepengurusan berikutnya menjadi syarat mutlak keberlanjutan.
+
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |

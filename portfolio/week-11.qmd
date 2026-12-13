@@ -2,34 +2,56 @@
 title: "Multi-Person Negotiation Challenge"
 week: 11
 status: "Selesai"
-self_score: "18/20"
+self_score: "19/20"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
+description: "Stakeholder map, interests, koalisi, BATNA, trade-offs, pengecualian kompromi, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
 ## Kompetensi target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda menuju kesepakatan yang layak tanpa jatuh pada konsensus semu (*false consensus*).
 
 ## Evidence wajib
 
 - Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+- Position–interest analysis, koalisi, BATNA, common ground, dan options.
+- Negotiation evidence, agreement/dissent, perbandingan konteks, dan relationship review.
 
-## Stakeholder dan multi-state map
+## Analisis prinsip negosiasi multipihak
 
-Setelah pilot 1 meja pada Minggu 10 menunjukkan penurunan waktu verifikasi, tim berencana memperluas penerapan ke seluruh meja layanan pada acara puncak. Negosiasi lintas pemangku kepentingan dilakukan untuk menyelaraskan kepentingan dan batasan tiap pihak:
+### 1. Ketepatan konsep: posisi, kepentingan, koalisi, BATNA, dan trade-off
 
-| Person | Position | Interest/constraint | Authority | State |
-|---|---|---|---|---|
-| Ketua Umum Organisasi | “Perluas ke semua meja asal acara lancar” | Reputasi acara, kelancaran antrean, dan minim komplain | Final approval kebijakan | Desire |
-| Koordinator Helpdesk & Registrasi | “Jangan tambah input manual baru bagi petugas” | Pencegahan kelelahan petugas (*workload shift*) saat jam puncak | Operasional & rotasi petugas | Desire |
-| Tim Pengembang Back-End | “Gunakan endpoint resmi tanpa file perantara” | Keamanan data pribadi (*privacy*) dan integritas *single source of truth* | Technical clearance | Attention |
-| Perwakilan Anggota / Peserta | “Status token harus tampil *real-time* saat baru bayar” | Kepastian verifikasi instan tanpa perlu antre ulang di meja bantuan | Dapat menggunakan atau mengabaikan layanan | Interest |
+Dalam negosiasi banyak pihak (*multi-person negotiation*), kegagalan kesepakatan umumnya terjadi ketika fasilitator menyamakan **posisi** (*position*) dengan **kepentingan** (*interest*) atau menyamakan **kesunyian/suara mayoritas** dengan **persetujuan sejati**. Hubungan dan batas antar-konsepnya adalah:
 
-**Common ground:** Seluruh pihak sepakat untuk mengurangi penumpukan antrean verifikasi dan pertanyaan berulang secara tertib, tanpa menimbulkan beban input ganda bagi petugas maupun celah kebocoran data pribadi anggota.
+- **Posisi (*Position*) vs Kepentingan (*Interest*):** Posisi adalah tuntutan spesifik atau solusi tunggal yang dinyatakan di permukaan (mis. *"tidak boleh ada spreadsheet penghubung"* atau *"status harus real-time"*). Kepentingan adalah alasan, kebutuhan, risiko, atau nilai mendasar di balik tuntutan itu (mis. keamanan basis data, kepastian verifikasi tanpa antre ulang, batas beban petugas). **Batas konsepnya:** kepentingan dapat dipenuhi oleh lebih dari satu opsi, sedangkan posisi hanya memberi ruang menang–kalah (*zero-sum*). Namun, tidak semua tuntutan bisa "dicairkan"—batas hukum, privasi data, dan keselamatan merupakan *hard constraint* (syarat batas), bukan sekadar posisi tawar.
+- **Koalisi (*Coalition*):** Penyatuan sementara dua atau lebih pihak yang kepentingannya selaras untuk memperkuat daya tawar. Dalam kasus ini, Ketua Umum, Koordinator Helpdesk, dan Tim Back-End membentuk koalisi alamiah (*coalition of operational control*) yang mengutamakan stabilitas acara dan keamanan data, sementara Perwakilan Anggota berada di posisi minoritas secara otoritas. **Batas konsepnya:** koalisi membantu mempercepat keputusan, tetapi jika tidak diimbangi mekanisme *dissent*, koalisi pemegang otoritas mudah memproduksi **konsensus semu (*false consensus*)** yang membungkam pengguna akhir.
+- **BATNA (*Best Alternative to a Negotiated Agreement*) & Trade-off:** BATNA adalah alternatif terbaik yang dimiliki tiap pihak apabila negosiasi gagal mencapai kesepakatan. Semakin kuat BATNA suatu pihak, semakin besar daya tawarnya untuk menolak opsi yang merugikan. **Trade-off** adalah pertukaran terukur antar-dimensi (mis. menukar *real-time* penuh dengan jeda sinkronisasi 5 menit demi menjaga keamanan *endpoint* resmi dan membebaskan petugas dari input manual). Kesepakatan yang sehat berada di irisan opsi yang lebih baik daripada BATNA masing-masing pihak (*Zone of Possible Agreement / ZOPA*).
+
+### 2. Cara kerja prinsip, kondisi berlaku, dan pengecualian kompromi
+
+**Bagaimana dan mengapa prinsip bekerja:** Menggeser percakapan dari benturan posisi ke pemetaan kepentingan + BATNA + otoritas memperluas ruang opsi (*option space*). Ketika Tim Back-End dan Perwakilan Anggota berhenti berdebat soal "pakai spreadsheet vs tidak", kedua pihak melihat bahwa kepentingan keamanan dan kepentingan kepastian peserta bisa dijembatani melalui *phased rollout* (Tahap 1: *read-only* 5 menit via *endpoint* resmi; Tahap 2: kirim ulang token dengan *audit log* pasca-uji keamanan).
+
+**Kondisi berlaku:** Prinsip negosiasi berbasis kepentingan bekerja efektif apabila (a) para pihak memiliki ketergantungan timbal balik (*interdependence*) untuk mencapai tujuan bersama, (b) tersedia informasi dasar yang cukup jujur mengenai kendala nyata, dan (c) fasilitator melindungi ruang bicara pihak berdaya tawar rendah.
+
+**Pengecualian (kapan kompromi gagal atau berbahaya) dan konsekuensinya:**
+
+1. **Batas non-negotiable (privasi, keamanan, keselamatan, etika):** Kompromi "setengah aman" (mis. membuka akses tulis database tanpa *audit log* demi memuaskan kecepatan peserta) **gagal secara prinsip** karena konsekuensinya berupa kebocoran data pribadi dan kerusakan kepercayaan permanen. Di sini otoritas teknis wajib menetapkan *hard boundary*, bukan kompromi tengah.
+2. **Ketimpangan kuasa ekstrem (*severe power imbalance*) atau itikad buruk (*bad faith*):** Jika koalisi mayoritas memaksa pihak minoritas menerima beban risiko tanpa saluran keberatan, "kompromi" hanya menjadi pemaksaan terselubung. Konsekuensinya adalah sabotase pasif di lapangan (mis. peserta mengabaikan sistem dan tetap menumpuk di meja bantuan).
+3. **Ketiadaan ZOPA (BATNA melampaui seluruh opsi yang tersedia):** Jika biaya operasional opsi paling ringan tetap lebih buruk daripada kembali ke alur manual lama, memaksakan kesepakatan justru menurunkan kinerja. Dalam kondisi ini, keputusan rasional adalah menunda atau menghentikan adopsi (*no-deal* yang sehat).
+
+## Stakeholder, BATNA, dan multi-state map
+
+Setelah pilot 1 meja pada Minggu 10 menunjukkan penurunan waktu verifikasi, tim berencana memperluas penerapan ke seluruh meja layanan pada acara puncak. Negosiasi lintas pemangku kepentingan dilakukan untuk menyelaraskan kepentingan, otoritas, dan BATNA tiap pihak:
+
+| Person | Position | Interest / Constraint | Authority | BATNA (jika negosiasi gagal) | State |
+|---|---|---|---|---|---|
+| Ketua Umum Organisasi | “Perluas ke semua meja asal acara lancar” | Reputasi acara, kelancaran antrean, minim komplain | Final approval kebijakan | Tetap pakai alur manual lama dengan tambahan panitia lapangan | Desire |
+| Koordinator Helpdesk & Registrasi | “Jangan tambah input manual baru bagi petugas” | Pencegahan kelelahan petugas (*workload shift*) saat jam puncak | Operasional & rotasi petugas | Menolak adopsi alat baru; kembali ke pencarian spreadsheet manual | Desire |
+| Tim Pengembang Back-End | “Gunakan endpoint resmi tanpa file perantara” | Keamanan data pribadi (*privacy*) & integritas *single source of truth* | Technical clearance (hak veto keamanan) | Menahan *clearance* dan memblokir integrasi API | Attention |
+| Perwakilan Anggota / Peserta | “Status token harus tampil *real-time* saat baru bayar” | Kepastian verifikasi instan tanpa antre ulang | Daya adopsi (memakai atau mengabaikan layanan) | Langsung antre fisik ke meja bantuan dan mengabaikan laman mandiri | Interest |
+
+**Common ground spesifik:** Seluruh pihak sepakat menurunkan penumpukan antrean dan pertanyaan berulang di meja verifikasi tanpa menambah input ganda petugas maupun membuka celah kebocoran data pribadi anggota—sehingga setiap opsi dinilai terhadap tiga syarat tersebut (bukan sekadar slogan umum "asal lancar").
 
 ## Negotiation evidence
 
@@ -40,18 +62,37 @@ Setelah pilot 1 meja pada Minggu 10 menunjukkan penurunan waktu verifikasi, tim 
 > **Saya (Fakhri):** “Siapa yang memiliki kewenangan untuk mengaktifkan pencatatan log otomatis pada tombol kirim ulang tersebut?”  
 > **Tim Back-End:** “Kami bisa menambahkan pencatatan log audit itu, tetapi baru siap minggu depan setelah pengujian keamanan selesai.”
 
-Saya tidak memaksakan kesepakatan tunggal untuk seluruh fitur sekaligus, melainkan memisahkan rencana perluasan menjadi dua tahap implementasi (*phased rollout*).
+Saya menolak memaksakan kesepakatan tunggal untuk seluruh fitur sekaligus maupun mengorbankan syarat keamanan Tim Back-End, melainkan memecah ruang lingkup menjadi dua tahap implementasi (*phased rollout*) sesuai kesiapan otoritas dan *trade-off* risiko.
 
 ## Options, agreement, dan dissent
 
-Berdasarkan batasan teknis dan operasional di atas, disepakati pembagian ruang lingkup sebagai berikut:
+Berdasarkan batasan teknis, BATNA, dan otoritas di atas, disepakati pembagian ruang lingkup:
 
-- **Tahap 1 (Acara Puncak Minggu Ini):** Penerapan antarmuka pencarian satu layar bagi seluruh petugas meja layanan serta halaman cek status mandiri *read-only* (pembaruan tiap 5 menit via *endpoint* resmi), tanpa fitur pengiriman ulang token otomatis oleh pengguna.
+- **Tahap 1 (Acara Puncak Minggu Ini):** Penerapan antarmuka pencarian satu layar bagi seluruh petugas meja layanan serta halaman cek status mandiri *read-only* (sinkronisasi tiap 5 menit via *endpoint* resmi), tanpa fitur pengiriman ulang token otomatis oleh pengguna.
 - **Tahap 2 (Kegiatan Berikutnya):** Penambahan tombol kirim ulang token terintegrasi lengkap dengan *audit log* otomatis setelah Tim Back-End menyelesaikan pengujian keamanan minggu depan.
 
-Ketua Umum, Koordinator Helpdesk, dan Tim Back-End menyetujui pelaksanaan **Tahap 1**. Sementara itu, **Perwakilan Anggota mencatat *specific disagreement* (keberatan spesifik)**: tanpa fitur kirim ulang token otomatis secara mandiri, peserta yang mengalami kegagalan pengiriman email tetap harus mengantre di meja bantuan khusus. Keberatan ini didokumentasikan secara resmi dalam notulensi keputusan sebagai dasar evaluasi Tahap 2, bukan dihapus demi kesepakatan semu.
+**Status kesepakatan & pencegahan *false consensus*:** Koalisi pemegang otoritas operasional (Ketua Umum, Koordinator Helpdesk, Tim Back-End) menyetujui **Tahap 1**. **Perwakilan Anggota mencatat *specific disagreement* (keberatan spesifik)**: tanpa fitur kirim ulang token otomatis secara mandiri, peserta yang mengalami kegagalan email tetap harus mengantre di meja bantuan khusus. Keberatan ini didokumentasikan resmi dalam notulensi sebagai dasar evaluasi Tahap 2 agar koalisi mayoritas tidak menghapus suara pengguna akhir.
 
-**Ambang Evaluasi (Review Threshold):** Evaluasi dilakukan 2 hari setelah acara puncak. Apabila halaman cek status mandiri digunakan oleh kurang dari 35% peserta yang hadir atau gagal menurunkan antrean pertanyaan token di meja bantuan, pengembangan fitur lanjutan Tahap 2 akan ditinjau ulang.
+**Ambang Evaluasi (Review Threshold):** Evaluasi dilakukan 2 hari setelah acara puncak. Apabila halaman cek status mandiri digunakan oleh kurang dari 35% peserta hadir atau gagal menurunkan antrean pertanyaan token di meja bantuan, pengembangan fitur Tahap 2 akan ditinjau ulang.
+
+## Analisis konteks: perbandingan 2 alternatif strategi negosiasi
+
+Prinsip negosiasi multipihak menuntut penyesuaian strategi mengikuti struktur otoritas, relasi, dan kendala konteks yang berbeda:
+
+| Dimensi Konteks | Konteks A: Tim Profesional / Proyek Organisasi *(kasus ini)* | Konteks B: Komunitas Multi-Pihak / Warga Publik *(konteks pembanding)* |
+|---|---|---|
+| **Orang & Otoritas** | Pemangku kepentingan memiliki peran fungsional dan hak veto jelas (Ketua Umum, Back-End, Helpdesk). | Aktor majemuk dengan otoritas terdistribusi; tidak ada satu pemimpin yang dapat memaksakan kepatuhan penuh. |
+| **Tujuan & Kendala** | Tenggat acara ketat (hitungan hari), target layanan terukur, syarat keamanan teknis (*hard constraint*). | Keberlanjutan relasi sosial jangka panjang, konflik nilai antar-kelompok, risiko boikot atau perpecahan sosial. |
+| **Alternatif Strategi 1 (Dipilih di Konteks A)** | ***Phased rollout* berbasis *technical clearance* & *dissent log*:** mengunci kesepakatan parsial yang lolos batas keamanan (Tahap 1) sambil menjadwalkan isu belum siap ke Tahap 2. Efektif karena otoritas eksekusi dan SLA terdefinisi. | Jika diterapkan langsung di komunitas tanpa dialog nilai, pemecahan tahap sepihak berisiko dianggap "akal-akalan elite" dan memicu resistensi warga. |
+| **Alternatif Strategi 2 (Lebih Tepat di Konteks B)** | **Deliberasi bertahap berbasis *co-design* & *safeguard* sosial:** terlalu lambat bila diterapkan mentah-mentah di H-2 acara puncak yang berkejaran dengan tenggat teknis. | Lebih tepat di komunitas multi-pihak karena membangun legitimasi bersama, mencegah dominasi koalisi kuat lewat giliran bicara merata (*round-robin*), dan mengamankan kepatuhan sukarela jangka panjang. |
+
+## Dasar bukti, kekuatan penalaran, dan batas asumsi
+
+- **Kaitan klaim dengan bukti konkret:** Bukti bahwa pergeseran dari posisi ke kepentingan berhasil tampak pada transisi dialog: Tim Back-End menolak "spreadsheet penghubung" (posisi), tetapi menerima *endpoint read-only* 5 menit (kepentingan integritas data); Koordinator Helpdesk menerima karena tidak ada input manual tambahan; Perwakilan Anggota mendapat kepastian jadwal Tahap 2 serta catatan *dissent* resmi.
+- **Evaluasi kekuatan bukti & batas asumsi:**
+  1. Bukti yang ada saat ini adalah **kesepakatan pra-implementasi** (notulensi, pembagian Tahap 1–2, dan *repair* komunikasi), **belum** bukti empiris dampak di hari acara.
+  2. Ambang evaluasi 35% adopsi peserta merupakan **asumsi kerja awal**, bukan jaminan bahwa antrean otomatis turun—karena peserta tetap bisa tidak membuka laman jika sosialisasi pra-acara lemah atau jaringan lokasi terganggu (*ketidakpastian eksekusi*).
+  3. Mengandalkan 1 Perwakilan Anggota membawa risiko **ketidakpastian representasi**: aspirasi peserta yang kurang melek digital mungkin belum sepenuhnya terwakili, sehingga data pemakaian nyata pasca-acara wajib menguji ulang asumsi kesepakatan ini.
 
 ## Relationship review dan AI
 
@@ -63,13 +104,13 @@ AI dimanfaatkan sebelum pertemuan untuk memetakan daftar potensi konflik kepenti
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Posisi, kepentingan, batasan, dan otoritas keempat pihak dipetakan dinamis sepanjang diskusi |
-| Objective & State | 4 | Perbedaan *state* (Attention hingga Desire) dikelola melalui pemisahan tujuan dua tahap |
-| Repertoire, Language & AI | 3 | Menggunakan teknik *reframing*, pertanyaan otoritas, dan batas peran AI secara jelas |
-| Response & Adaptation | 4 | Batasan waktu pengujian keamanan Tim Back-End diadaptasi dengan memecah rilis menjadi Tahap 1 & 2 |
-| Agreement, Action & Relationship | 3 | Kesepakatan, catatan *dissent* resmi, ambang evaluasi, dan *repair* komunikasi terdokumentasi utuh |
+| Person & Character | 4 | Posisi, kepentingan, BATNA, koalisi, dan otoritas keempat pihak dipetakan dinamis |
+| Objective & State | 4 | Perbedaan *state* (Attention hingga Desire) dan ketidakpastian dikelola lewat *phased rollout* |
+| Repertoire, Language & AI | 4 | *Reframing*, pertanyaan otoritas, analisis pengecualian kompromi, dan batas peran AI jelas |
+| Response & Adaptation | 4 | Batasan waktu uji keamanan Tim Back-End diadaptasi ke Tahap 1 & 2 tanpa kompromi keamanan |
+| Agreement, Action & Relationship | 3 | Kesepakatan, *dissent* resmi, ambang evaluasi 35%, dan *repair* lengkap; menunggu data pasca-acara |
 
-**Total: 18/20 — Lanjut.**
+**Total: 19/20 — Lanjut.**
 
 ::: assessor-only
 ### Assessment dosen

@@ -58,6 +58,12 @@ Tangkapan layar pengaturan pembatasan akses (*permission setting*), log uji pene
 
 AI dimanfaatkan untuk menyusun daftar periksa (*checklist*) potensi celah kebocoran data pada tampilan web *read-only*, namun keputusan kelayakan keamanan (*clearance*) tetap berada pada Tim Back-End. Saya tidak menggunakan AI untuk mengklaim bahwa sistem sudah "100% bebas celah".
 
+## Batas komitmen, pengecualian macet, dan ketidakpastian eksekusi
+
+- **Pengecualian ketika lingkar komitmen macet:** Kesepakatan tertulis tetap dapat gagal bila (1) *stop rule* terpicu di lapangan (keterlambatan sinkronisasi > 3 menit dua kali atau temuan kebocoran data), (2) otoritas hulu berubah mendadak sebelum *go/no-go* 17 November, atau (3) salah satu *owner* berhalangan. Dalam kondisi tersebut, protokolnya bukan memaksakan jalan terus, melainkan mengaktifkan *kill-switch* ke mode manual dan melakukan *re-contracting* jadwal/ruang lingkup bersama seluruh pemilik otoritas.
+- **Perbandingan 2 strategi penguncian komitmen:** Pada konteks lintas-otoritas horizontal (Ketua Umum, Tim Back-End, Koordinator Helpdesk), strategi **pilot terbatas + *stop rule* eksplisit** jauh lebih efektif daripada strategi **mandat kebijakan *top-down***, karena mandat sepihak tanpa *technical clearance* berisiko memicu penolakan operasional petugas atau celah keamanan tak teraudit. Sebaliknya, mandat *top-down* hanya tepat pada situasi darurat keselamatan dengan rantai komando tunggal.
+- **Batas bukti & ketidakpastian eksekusi:** Bukti audit keamanan dan persetujuan *go* membuktikan kesiapan pra-pilot, tetapi sampel pilot 1 meja selama 3 jam (40–60 peserta) belum menjamin ketahanan sinkronisasi saat diterapkan penuh pada seluruh meja di acara puncak (*ketidakpastian skalabilitas*).
+
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |

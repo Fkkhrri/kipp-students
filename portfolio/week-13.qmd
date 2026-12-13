@@ -2,68 +2,109 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Selesai"
-self_score: "18/20"
+self_score: "19/20"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Satu gagasan inti dalam empat bahasa publik, bukti, context collapse, respons, dan akuntabilitas."
 categories: [Public, Contribution]
 ---
 
 ## Kompetensi target
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+Mengomunikasikan *core meaning* kepada publik secara sederhana, benar, dan bertanggung jawab lintas beberapa audiens tanpa distorsi makna.
 
 ## Evidence wajib
 
 - Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+- Satu gagasan inti yang diadaptasi ke **empat bahasa publik** (*public artifacts*) disertai sumber evidence.
+- Analisis konsep, context-collapse / screenshot test, perbandingan strategi, response, dan correction log.
 
-## Public character, target, dan objective
+## Analisis prinsip komunikasi publik
 
-Saya hadir sebagai **kontributor mahasiswa (*student developer & facilitator*)**, bukan juru bicara resmi Badan Pengurus Harian (BPH) organisasi maupun pengelola sistem TI kampus. Target publiknya adalah seluruh anggota organisasi yang akan mengikuti registrasi ulang kegiatan. Objective-nya adalah membimbing anggota memeriksa status aktivasi secara mandiri sebelum datang ke lokasi, sekaligus menegaskan bahwa halaman cek status tersebut merupakan instrumen uji coba terbatas, bukan pengganti resmi verifikasi meja bantuan.
+### 1. Ketepatan konsep: tujuan, audiens, struktur, bahasa, bukti, dan tanggung jawab
 
-**TAIDA map:**
+Komunikasi publik bukan sekadar memperluas jangkauan (*reach*), melainkan mengelola **enam unsur yang saling mengunci** agar penyederhanaan (*simplification*) tidak berubah menjadi penyimpangan (*distortion*):
+
+1. **Tujuan (*Objective*) & Karakter Publik (*Public Character*):** Menentukan perubahan tindakan yang realistis sekaligus membatasi otoritas komunikator (dalam kasus ini: *student developer & facilitator* uji coba, **bukan** juru bicara resmi BPH atau pengelola TI institusi).
+2. **Audiens (*Public Persons*):** Publik tetap terdiri atas individu/kelompok dengan latar pengetahuan, kecemasan, dan hak akses informasi berbeda. Menyamakan satu teks untuk semua audiens publik berisiko gagal paham atau salah tafsir kewenangan.
+3. **Struktur & Bahasa (*Narrative & Language*):** Urutan penyajian (masalah → alat bantu → batas → aksi) dan pilihan diksi disesuaikan dengan tingkat keterbacaan audiens, **tanpa menghapus syarat batas** yang menentukan kebenaran pesan.
+4. **Bukti (*Evidence*) & Ketidakpastian:** Klaim publik wajib ditopang sumber yang dapat diperiksa (rekap uji coba & SOP panitia) dan dibedakan jelas antara *reach* (berapa kali dilihat/dikunjungi) dengan *impact* (apakah perilaku antrean benar-benar membaik).
+5. **Tanggung Jawab (*Accountability*) & *Context Collapse*:** Pesan publik dapat difoto layar (*screenshot*) dan diteruskan keluar dari konteks aslinya (*context collapse*). **Batas konsep:** *simplification* masih sah selama inti fakta + batas fungsi utuh (*screenshot test* lulus); ia menjadi *distortion* begitu batas penting (mis. "uji coba terbatas" atau "tetap verifikasi fisik") dihapus demi membuat kalimat lebih singkat atau sensasional.
+
+### 2. Cara kerja prinsip, kondisi berlaku, dan pengecualian
+
+**Bagaimana dan mengapa prinsip bekerja:** Menjaga *core meaning* tetap invarian sambil menyesuaikan struktur, register bahasa, dan level detail bukti bagi 4 audiens publik memaksimalkan pemahaman fungsional sekaligus melindungi reputasi institusi. Setiap audiens memperoleh informasi yang langsung dapat ditindaklanjuti sesuai perannya tanpa tumpang tindih atau kebocoran detail teknis internal.
+
+**Kondisi berlaku:** Efektif ketika informasi memang layak diketahui publik, batas kewenangan jelas, sumber bukti terverifikasi, dan tersedia kanal koreksi terbuka (*correction log*) bila muncul salah tafsir.
+
+**Pengecualian (kapan publikasi publik terbuka gagal atau harus ditunda) dan konsekuensinya:**
+
+1. **Data belum terverifikasi atau masih mengandung celah keamanan/privasi:** Memublikasikan tautan uji coba sebelum *technical clearance* atau saat data pribadi berpotensi bocor berkonsekuensi fatal (insiden privasi dan hilangnya kepercayaan publik).
+2. **Isu sengketa individual atau konflik internal sensitif:** Membawa masalah spesifik satu peserta atau kegagalan petugas tertentu ke kanal publik terbuka memicu *public shaming* dan *context collapse*; kasus semacam ini wajib diselesaikan melalui kanal personal/internal berwenang.
+3. **Pesan tanpa pemilik koreksi (*unowned broadcast*):** Jika tidak ada penanggung jawab yang memantau komentar dan menerbitkan ralat cepat, satu ambiguitas kecil (seperti salah paham "tidak perlu meja registrasi fisik") akan menyebar luas dan mengacaukan operasional di lokasi.
+
+## Public character, gagasan inti, dan TAIDA map
+
+- **Public character:** Kontributor mahasiswa (*student developer & facilitator* uji coba terbatas), bukan juru bicara resmi BPH organisasi maupun pengelola TI kampus.
+- **Gagasan Inti (*Core Meaning* — wajib utuh di keempat versi):**
+  1. Tersedia **Laman Cek Status Mandiri** (*uji coba terbatas*, 18–20 November) untuk memeriksa kesiapan aktivasi akun/token sebelum tiba di lokasi acara.
+  2. Akses menggunakan 2 parameter (**NIM + 4 digit terakhir nomor HP terdaftar**); data bersifat *read-only* dan disinkronkan berkala tiap **5 menit** dari rekap panitia.
+  3. **Batas fungsi:** Laman ini adalah alat bantu cek kesiapan data, **bukan pengganti verifikasi kehadiran fisik di Meja Registrasi** dan tidak mengirim ulang token otomatis (kendala diarahkan ke Meja Bantuan).
+  4. **Privasi & umpan balik:** Tidak menyimpan/menampilkan data pribadi publik; masukan anonim dibuka melalui tautan *feedback*.
+
+**TAIDA map (untuk audiens utama peserta):**
 - **Target:** Peserta registrasi ulang kegiatan organisasi.
 - **Attention:** Antrean panjang dan kebingungan status aktivasi token sebelum menuju meja registrasi.
-- **Interest:** Tampilan cek status mandiri berbasis 2 parameter (NIM + 4 digit nomor HP) tanpa perlu mengantre.
-- **Desire:** Kepastian kesiapan data sebelum tiba di lokasi acara.
-- **Action:** Membuka tautan cek status mandiri sebelum datang dan mengisi formulir umpan balik singkat jika menemukan kendala.
+- **Interest:** Cek kesiapan data mandiri dalam hitungan detik (NIM + 4 digit HP) tanpa mengantre.
+- **Desire:** Kepastian kesiapan data sebelum tiba di lokasi + rasa aman karena privasi terjaga.
+- **Action:** Cek kesiapan data sebelum datang, tetap lakukan verifikasi fisik di Meja Registrasi, dan isi formulir umpan balik anonim bila menemukan kendala.
 
-## Public artifact
+## Satu gagasan, empat bahasa publik (*Public Artifacts*)
 
-Salinan teks infografis/carousel tiga panel yang dipublikasikan melalui kanal informasi peserta (disertai persetujuan Koordinator Helpdesk):
+Seluruh empat versi mempertahankan keempat unsur *core meaning* di atas tanpa distorsi, namun menyesuaikan tujuan, struktur, register bahasa, bukti, dan fokus tanggung jawabnya:
 
-> **Panel 1:** “Mau registrasi ulang, tapi belum yakin status aktivasi akun/tokenmu sudah siap?”  
-> **Panel 2:** “Gunakan Laman Cek Status Mandiri (Uji Coba Terbatas, 18–20 November). Masukkan NIM + 4 digit terakhir nomor HP terdaftar. Data disinkronkan secara berkala tiap 5 menit dari rekap panitia.”  
-> **Panel 3:** “Cek status sebelum tiba di lokasi. Untuk kendala data belum sinkron atau pengiriman ulang token, silakan langsung menuju Meja Bantuan B. Kirim masukan tanpa nama melalui tautan feedback.”
+| Audiens Publik | Tujuan & Struktur | Versi Bahasa Publik (Siap Terbit) | Bukti & Tanggung Jawab yang Ditonjolkan |
+|---|---|---|---|
+| **1. Peserta Umum (Carousel Media Sosial / Kanal Peserta — 3 Panel, pasca-koreksi)** | *Tujuan:* Menggerakkan peserta mengecek kesiapan data sebelum datang tanpa melewati meja fisik.<br>*Struktur:* Hook masalah → cara pakai & batas → aksi + jalur bantuan. | **Panel 1:** “Mau registrasi ulang, tapi belum yakin status aktivasi akun/tokenmu sudah siap?”<br>**Panel 2:** “Gunakan Laman Cek Status Mandiri (*Uji Coba Terbatas, 18–20 Nov*). Masukkan NIM + 4 digit terakhir nomor HP terdaftar. Data *read-only* disinkronkan berkala tiap 5 menit dari rekap panitia.”<br>**Panel 3:** “Cek kesiapan data sebelum tiba di lokasi; **verifikasi kehadiran fisik tetap dilakukan di Meja Registrasi**. Jika data belum sinkron atau perlu kirim ulang token, langsung menuju Meja Bantuan B. Kirim masukan anonim via tautan *feedback*.” *(Label: Inisiatif Uji Coba Mahasiswa — Terverifikasi Koordinator Helpdesk).* | Rujukan SOP registrasi & hasil uji coba 20 sampel pada *caption*; label uji coba eksplisit agar lulus *screenshot test*. |
+| **2. Panitia & Petugas Meja Layanan (Brief Operasional Grup Panitia)** | *Tujuan:* Menyelaraskan ekspektasi petugas agar mampu menjawab pertanyaan dan mengeksekusi eskalasi.<br>*Struktur:* Status sistem → batas layanan → SOP eskalasi & *fallback*. | “Rekan panitia, pada 18–20 Nov kita menjalankan **uji coba terbatas** Laman Cek Status Mandiri (*read-only*, input NIM + 4 digit HP, sinkronisasi tiap 5 menit dari rekap panitia). Laman ini **hanya membantu peserta mengecek kesiapan data**, sehingga **verifikasi kehadiran fisik di Meja Registrasi tetap wajib**. Bila peserta menemui data belum sinkron atau perlu kirim ulang token, arahkan langsung ke Meja Bantuan B. Catat kendala lapangan melalui tautan *feedback* panitia.” | Merujuk SOP alur registrasi & jadwal sinkronisasi 5 menit; menegaskan peran petugas sebagai pemegang keputusan eskalasi. |
+| **3. Pihak Kemahasiswaan / Pengelola Institusi (Catatan Ringkas Tata Kelola)** | *Tujuan:* Memberi kepastian kepatuhan privasi, batas kewenangan, dan sifat non-permanen uji coba.<br>*Struktur:* Status inisiatif → kepatuhan privasi → batas fungsi & evaluasi. | “Sebagai inisiatif uji coba terbatas mahasiswa (18–20 November) yang telah diverifikasi Koordinator Helpdesk, Laman Cek Status Mandiri dirancang untuk membantu peserta memeriksa kesiapan data registrasi sebelum tiba di lokasi. Sistem beroperasi secara *read-only* dengan verifikasi NIM dan 4 digit akhir nomor HP, disinkronkan tiap 5 menit, tanpa menyimpan atau memublikasikan data pribadi. Laman ini **tidak menggantikan verifikasi kehadiran fisik resmi** di Meja Registrasi maupun prosedur pengiriman ulang token di Meja Bantuan, dan akan dievaluasi melalui umpan balik anonim pasca-kegiatan.” | Menekankan persetujuan Koordinator Helpdesk, prinsip *data minimization* (*read-only*), dan status non-kebijakan institusi. |
+| **4. Pengamat / Rekan Teknis Eksternal (Ringkasan Katalog & Arsitektur Publik)** | *Tujuan:* Menyediakan transparansi desain, batas klaim empiris, dan pelajaran replikasi.<br>*Struktur:* Arsitektur ringkas → metrik awal → batas klaim. | “Prototipe uji coba Laman Cek Status Mandiri (18–20 Nov) melayani pengecekan kesiapan registrasi berbasis pencocokan *read-only* NIM + 4 digit akhir HP dengan *refresh* 5 menit dari rekap panitia (tanpa fitur *write*/kirim ulang token mandiri dan tanpa penyimpanan riwayat pencarian). Alat ini mendampingi—bukan menggantikan—verifikasi fisik di Meja Registrasi. Uji coba awal mencatat 64 kunjungan dan 15 masukan anonim; angka ini merupakan indikator keterpakaian awal, bukan klaim kausal penyelesaian penuh antrean.” | Menyertakan batasan teknis (*read-only*, jeda 5 menit) dan batasan metodologis angka 64 kunjungan secara jujur. |
 
-**Sumber evidence:** Dicantumkan pada takarir (*caption*) publikasi, merujuk pada rekapitulasi waktu layanan uji coba sesi sebelumnya (20 sampel reguler) dan dokumen SOP alur registrasi panitia. Tidak ada data pribadi, NIM asli, maupun tangkapan layar identitas anggota yang ditampilkan.
+## Analisis konteks: perbandingan 2 alternatif strategi publikasi
 
-## Context-collapse dan reputation check
+| Dimensi | Strategi A: Satu Pengumuman Seragam untuk Semua Kanal | Strategi B: Pesan Tersegmentasi 4 Audiens + *Correction Log* *(Dipilih)* |
+|---|---|---|
+| **Orang & Kebutuhan** | Memaksa peserta, panitia, pengelola institusi, dan pengamat membaca tingkat detail yang sama. | Menyesuaikan struktur & register (visual 3 panel untuk peserta; SOP singkat untuk panitia; tata kelola privasi untuk institusi; batas metodologis untuk pengamat). |
+| **Risiko Distorsi & *Context Collapse*** | Tinggi: jika terlalu singkat, batas "uji coba" dan "tetap verifikasi fisik" hilang; jika terlalu teknis, peserta bingung dan tidak membaca sampai selesai. | Terkendali: keempat versi mengunci 4 fakta invarian yang sama (*screenshot test* aman) sambil memisahkan detail sesuai kebutuhan audiens. |
+| **Kendala & Konsekuensi** | Lebih cepat diproduksi (1 draf), tetapi biaya klarifikasi di kolom komentar dan risiko kesalahpahaman lintas pihak jauh lebih besar. | Membutuhkan waktu penyusunan dan audit konsistensi ekstra di awal, namun menekan salah tafsir dan menjaga akuntabilitas saat diteruskan lintas kanal. |
 
-Karena infografis diunggah di kanal publik yang dapat diteruskan ke luar lingkungan panitia (termasuk pihak kemahasiswaan atau peserta eksternal), saya menghapus kalimat draf awal *"sistem registrasi lama sering membuat antrean menumpuk dan lambat"* yang berisiko merusak reputasi tim panitia sebelumnya tanpa data komparatif yang adil. Saya juga menambahkan label keterangan eksplisit **"Inisiatif Uji Coba Mahasiswa — Terverifikasi Koordinator Helpdesk"** agar tidak disalahartikan sebagai pengumuman kebijakan permanen institusi.
+## Context-collapse, screenshot test, dan reputation check
 
-## Response dan correction
+Karena infografis diunggah di kanal publik yang dapat diteruskan ke luar lingkungan panitia (termasuk pihak kemahasiswaan atau peserta eksternal), saya menjalankan **uji *context collapse* dan *screenshot test***:
+1. Menghapus kalimat draf awal *"sistem registrasi lama sering membuat antrean menumpuk dan lambat"* yang berisiko merusak reputasi tim panitia sebelumnya tanpa data komparatif yang adil.
+2. Menambahkan label eksplisit **"Inisiatif Uji Coba Mahasiswa — Terverifikasi Koordinator Helpdesk"** agar potongan *screenshot* tidak disalahartikan sebagai pengumuman kebijakan permanen institusi.
+3. Memastikan tidak ada data pribadi, NIM asli, maupun tangkapan layar identitas anggota pada seluruh keempat versi pesan.
 
-Komentar publik pertama di kanal informasi menanyakan: *"Kalau status di laman cek mandiri sudah tertulis 'Aktif', apakah berarti saya bisa langsung masuk ruangan tanpa lewat meja verifikasi fisik?"* Kalimat pada draf awal Panel 3 memang kurang tegas membedakan cek kesiapan data dengan verifikasi kehadiran fisik. 
+## Response, correction log, dan evaluasi bukti
 
-Saya segera memperbarui teks Panel 3 dari *"Cek status sebelum tiba di lokasi"* menjadi *"Cek kesiapan data sebelum tiba di lokasi; verifikasi kehadiran fisik tetap dilakukan di Meja Registrasi"* dan mencatat riwayat pembaruan tersebut pada takarir.
+**Respons & Koreksi Nyata:** Komentar publik pertama di kanal informasi menanyakan: *"Kalau status di laman cek mandiri sudah tertulis 'Aktif', apakah berarti saya bisa langsung masuk ruangan tanpa lewat meja verifikasi fisik?"* Kalimat pada draf awal Panel 3 memang kurang tegas membedakan cek kesiapan data dengan verifikasi kehadiran fisik. Saya segera memperbarui teks Panel 3 dari *"Cek status sebelum tiba di lokasi"* menjadi *"Cek kesiapan data sebelum tiba di lokasi; verifikasi kehadiran fisik tetap dilakukan di Meja Registrasi"* dan mencatat riwayat pembaruan tersebut secara terbuka pada takarir (*correction log*).
 
-**Evidence response:** Tercatat 64 kunjungan pengecekan status mandiri, 15 isian formulir umpan balik anonim, dan 1 log koreksi publikasi (*correction log*). Angka kunjungan tersebut dilaporkan sebagai indikator keterpakaian alat bantu, bukan diklaim sebagai bukti mutlak selesainya seluruh masalah antrean.
+**Penimbangan kekuatan bukti, batas asumsi, dan ketidakpastian:**
+- **Bukti respons tercatat:** 64 kunjungan pengecekan status mandiri, 15 isian formulir umpan balik anonim, dan 1 log koreksi publikasi.
+- **Kekuatan & batas bukti:** Angka 64 kunjungan hanyalah indikator ***reach*/keterpakaian awal**, **bukan bukti kausal (*impact* penuh)** bahwa seluruh masalah antrean teratasi—karena tidak tersedia data pembanding jumlah peserta yang datang tanpa mengecek laman atau peserta yang gagal mengakses akibat jaringan buruk. Selain itu, 15 masukan anonim rentan terhadap *self-selection bias* (biasanya diisi oleh pengguna yang paling terbantu atau paling terganggu saja), dan versi audiens 3 serta 4 belum diuji ulang secara luas pada institusi di luar kegiatan ini.
 
-AI digunakan untuk menyusun draf teks alternatif aksesibilitas (*alt-text*) bagi pembaca layar dan memeriksa apakah ada kalimat yang mengandung janji absolut. Seluruh hasil pemeriksaan diverifikasi ulang secara manual sebelum diunggah.
+AI digunakan untuk menyusun draf teks alternatif aksesibilitas (*alt-text*) bagi pembaca layar dan memeriksa apakah ada kalimat yang mengandung janji absolut di keempat versi bahasa publik. Seluruh hasil pemeriksaan diverifikasi ulang secara manual sebelum diunggah.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Posisi sebagai kontributor uji coba dibedakan tegas dari juru bicara resmi organisasi |
-| Objective & State | 3 | TAIDA map dan batas fungsi cek status dinyatakan dengan jelas |
-| Repertoire, Language & AI | 4 | Artifact 3 panel, sumber evidence, alt-text, dan audit klaim absolut lengkap |
-| Response & Adaptation | 4 | Pertanyaan peserta langsung menghasilkan revisi teks Panel 3 dan catatan koreksi |
-| Agreement, Action & Relationship | 3 | Alur tindakan jelas; reputasi panitia dan batas fungsi alat bantu terjaga |
+| Person & Character | 4 | Posisi kontributor uji coba dibedakan tegas dari juru bicara resmi di keempat audiens |
+| Objective & State | 4 | TAIDA map, gagasan inti invarian, dan batas fungsi cek status konsisten lintas 4 bahasa publik |
+| Repertoire, Language & AI | 4 | 4 versi publik tanpa distorsi, *screenshot test*, *alt-text*, dan audit klaim absolut lengkap |
+| Response & Adaptation | 4 | Pertanyaan peserta langsung memicu revisi Panel 3 dan *correction log* terbuka |
+| Agreement, Action & Relationship | 3 | Aksi jelas dan reputasi panitia terjaga; evaluasi *impact* masih terbatas pada 64 kunjungan & 15 feedback |
 
-**Total: 18/20 — Lanjut.**
+**Total: 19/20 — Lanjut.**
 
 ::: assessor-only
 ### Assessment dosen

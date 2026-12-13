@@ -2,28 +2,52 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Selesai"
-self_score: "16/20"
+self_score: "18/20"
 assessor_score: "—"
-description: "Discovery menuju shared problem statement."
+description: "Discovery menuju shared problem statement, pengujian asumsi, dan analisis batas metode."
 categories: [Professional, Discovery]
 ---
 
 ::: {.callout-note title="Identitas Mahasiswa"}
 Nama: **Fakhri Athallah Dwi Andeo**  
-Fokus: Mempraktikkan wawancara *discovery* untuk menahan asumsi solusi dini, mendengarkan dampak nyata, dan merumuskan *shared problem statement* yang disepakati bersama rekan kerja.
+Fokus: Mempraktikkan wawancara *discovery* untuk menahan asumsi solusi dini, membedakan problem–need–request–solution, dan merumuskan *shared problem statement* yang tervalidasi bersama rekan kerja.
 :::
 
 ## Initial assumption dan rencana discovery
 
-Saya berasumsi bahwa keterlambatan integrasi modul proyek tim disebabkan oleh **keterbatasan performa server pengujian (*staging server*)** yang spesifikasinya rendah sehingga proses kompilasi (*build*) lambat. Sebelum mengajukan usulan penambahan kapasitas server (yang membutuhkan biaya tambahan), saya mewawancarai “Tristan”, seorang rekan pengembang yang menangani integrasi frontend-backend.
+Saya awalnya berasumsi bahwa keterlambatan integrasi modul proyek tim disebabkan oleh **keterbatasan performa *staging server*** yang spesifikasinya rendah sehingga proses kompilasi (*build*) lambat. Sebelum mengajukan usulan penambahan kapasitas server (yang berbiaya tambahan), saya mewawancarai “Tristan”, rekan pengembang yang menangani integrasi frontend–backend.
 
-**Daftar pertanyaan discovery:**
+**Daftar pertanyaan discovery (berbasis perilaku masa lalu, bukan hipotesis solusi):**
 
 1. Bisakah Anda menceritakan terakhir kali Anda mencoba menguji dan melakukan *build* fitur baru di *staging server*?
 2. Pada tahap mana alur kerja Anda paling sering terhambat?
 3. Seberapa sering hambatan itu terjadi dan apa dampaknya terhadap waktu penyelesaian tugas tim?
 4. Apa langkah darurat (*workaround*) yang selama ini Anda ambil untuk mengatasinya?
 5. Batasan (*constraint*) apa yang tidak boleh dilanggar jika alur pengujian ini diperbaiki?
+
+---
+
+## Analisis prinsip: wawancara *discovery* dan *shared problem statement*
+
+### 1. Ketepatan konsep: *problem*, *need*, *request*, *solution*, dan *constraint*
+
+Kegagalan proyek teknis sering muncul bukan karena solusi gagal dibangun, melainkan karena tim **membangun solusi yang tepat untuk masalah yang keliru**. Alur **`Person → Problem → Need → Shared Problem Statement → Solution Options`** menuntut batas konsep yang tegas:
+
+- ***Problem* vs *Solution* / *Request*:** *Problem* adalah kesenjangan nyata beserta dampaknya yang dapat diamati (*"tabrakan build 3 kali seminggu yang membuang 30–60 menit per insiden"*). Sebaliknya, kalimat seperti *"kita butuh upgrade server"* atau *"kita butuh bot Discord"* adalah ***solution* / *request* awal**, bukan *problem*.
+- ***Need* vs *Constraint*:** *Need* adalah kondisi nilai yang harus terwujud (*visibilitas instan mengenai siapa yang sedang memakai staging server*), sedangkan *constraint* adalah pagar batas yang tidak boleh dilanggar solusi (*tidak menambah birokrasi borang tiket atau persetujuan kaku*).
+- ***Shared Problem Statement*:** Rumusan masalah yang telah dikonfirmasi ulang oleh pemilik masalah (*user/colleague*). Batas konsepnya: pernyataan ini **harus netral teknologi** (itulah sebabnya istilah *"sistem reservasi terpusat"* dihapus atas permintaan Tristan) agar tidak mengunci ruang opsi solusi terlalu dini.
+
+### 2. Cara kerja prinsip, kondisi berlaku, dan pengecualian
+
+**Bagaimana dan mengapa prinsip bekerja:** Menggali cerita kejadian nyata terbaru (*"terakhir kali Anda menguji..."*) dan memparafrasakan temuan memaksa asumsi komunikator berhadapan dengan bukti empiris lawan bicara. Kesepakatan atas *problem* lebih dulu (*shared problem statement*) menekan konflik ego pada tahap desain solusi karena seluruh opsi nanti dinilai terhadap dampak dan *constraint* yang sudah sama-sama diakui.
+
+**Kondisi berlaku:** Wawancara *discovery* bekerja efektif apabila (a) narasumber mengalami langsung hambatan operasional dan mampu mengingat insiden konkret, (b) pewawancara aktif menahan *solution bias*, dan (c) terdapat *psychological safety* sehingga narasumber bebas mengoreksi asumsi pewawancara.
+
+**Pengecualian (kapan wawancara *discovery* gagal) dan konsekuensinya:**
+
+1. ***Leading question* & bias konfirmasi pewawancara:** Ketika saya sempat bertanya *"Apakah bot notifikasi Discord otomatis akan membantu?"*, pertanyaan tersebut melompat ke solusi dan mendorong jawaban *"iya"* semu (*courtesy bias*). Konsekuensinya: tim membangun fitur yang sebenarnya tidak memecahkan akar masalah.
+2. **Kebutuhan laten (*tacit/latent need*) yang tak disadari narasumber:** Pada alur kerja yang sudah terbiasa dilakukan secara otomatis, narasumber sering tidak menyadari langkah yang boros waktu sehingga tidak muncul dalam wawancara lisan.
+3. **Relasi kuasa asimetris (*power imbalance*):** Jika pewawancara adalah atasan atau penilai, bawahan cenderung menyembunyikan *workaround* yang dianggap "melanggar SOP" demi aman. Konsekuensinya: *problem statement* hanya menangkap gejala permukaan, bukan realitas lapangan.
 
 ---
 
@@ -41,27 +65,39 @@ Saya berasumsi bahwa keterlambatan integrasi modul proyek tim disebabkan oleh **
 
 ## Pembaruan pembacaan
 
-Asumsi awal saya bahwa “tim membutuhkan peningkatan spesifikasi komputasi server” gugur berdasarkan fakta lapangan. Data wawancara mengungkap tiga akar persoalan yang berbeda:
+Asumsi awal saya bahwa “tim membutuhkan peningkatan spesifikasi komputasi server” gugur berdasarkan fakta lapangan. Data wawancara mengungkap tiga akar persoalan berbeda:
 
-1. **Visibilitas status:** Ketiadaan indikator sederhana mengenai siapa yang sedang menempati lingkungan pengujian.
-2. **Dampak terukur:** Terbuangnya waktu 2–3 jam per minggu per pengembang murni untuk mengurai konflik kompilasi, bukan untuk menulis kode.
+1. **Visibilitas status (*need*):** Ketiadaan indikator sederhana mengenai siapa yang sedang menempati lingkungan pengujian.
+2. **Dampak terukur (*problem impact*):** Terbuangnya waktu 2–3 jam per minggu per pengembang murni untuk mengurai konflik kompilasi, bukan untuk menulis kode.
 3. **Constraint pengguna:** Penolakan tegas terhadap solusi yang menambah friksi birokrasi (seperti *ticketing form*).
 
 **Shared Problem Statement yang dikonfirmasi Tristan:**
 
 > “Pengembang integrasi modul membutuhkan **mekanisme sinyal status pemakaian yang instan dan transparan** di lingkungan pengujian bersama, karena ketiadaan visibilitas memicu tabrakan *build* berulang yang menghabiskan 2–3 jam kerja tiap minggu untuk investigasi galat, tanpa menambah prosedur izin atau birokrasi yang memperlambat ritme kerja.”
 
-*Catatan konfirmasi:* Tristan secara eksplisit meminta penghapusan istilah awal saya (“sistem reservasi terpusat”) dan menggantinya dengan “mekanisme sinyal status yang instan” agar tidak membatasi ruang eksplorasi solusi teknis ke arah perkakas yang rumit.
+*Catatan konfirmasi:* Tristan secara eksplisit meminta penghapusan istilah awal saya (“sistem reservasi terpusat”) dan menggantinya dengan “mekanisme sinyal status yang instan” agar rumusan masalah tetap bebas dari bias solusi teknis tertentu.
 
 ---
 
-## Evidence, feedback, dan next step
+## Analisis konteks: perbandingan 2 alternatif strategi *discovery*
 
-- **Evidence rekaman & catatan:** Catatan wawancara berdurasi 14 menit dengan persetujuan verbal (*verbal consent*), dilengkapi penanda waktu (*timestamps*).
-- **Konfirmasi tertulis:** Tangkapan layar konfirmasi pernyataan masalah via aplikasi perpesanan setelah rumusan akhir disepakati.
-- **Tinjauan observer:** Pengamat mencatat saya sempat mengajukan satu pertanyaan yang mengarahkan (*leading question*): *“Apakah bot notifikasi Discord otomatis akan membantu?”* Pertanyaan ini segera saya anulir dari catatan analisis karena melompat ke solusi sebelum masalah tervalidasi.
-- **Pemanfaatan AI:** Model AI digunakan secara terbatas di lingkungan lokal untuk memetakan transkrip menjadi kategori `Fact`, `Interpretation`, dan `Solution Bias`. Tidak ada nama proyek atau data privat yang dimasukkan ke platform eksternal.
-- **Langkah lanjutan:** Menguji *shared problem statement* ini kepada dua rekan pengembang lainnya untuk memastikan apakah dampak yang dirasakan bersifat sistemik di seluruh divisi.
+| Dimensi Konteks | Konteks A: Rekan Teknis Setara (`Tristan`, *kasus ini*) | Konteks B: Pengguna Operasional Sibuk / Relasi Hierarkis |
+|---|---|---|
+| **Orang, Tujuan, & Kendala** | Rekan sejawat tanpa tekanan kuasa; sangat fasih menceritakan alur teknis dan *root cause* (*deployment overwrite*). | Petugas lapangan/pengguna non-teknis dengan waktu sempit atau bawahan di hadapan atasan; rentan *social desirability bias* dan kesulitan mengartikulasikan hambatan laten. |
+| **Strategi 1: Wawancara Terbuka 1-on-1 Berbasis Insiden** *(dipilih di Konteks A)* | Sangat efektif: dalam 14 menit menggugurkan asumsi *upgrade* server dan menghasilkan *shared problem statement* yang dikoreksi langsung oleh narasumber. | **Sering kurang akurat di Konteks B:** jawaban verbal cenderung normatif (*"semua lancar"*) atau lupa menyebut *workaround* kecil yang mereka lakukan tiap hari. |
+| **Strategi 2: Observasi Kontekstual (*Shadowing*) + Analisis Log Aktual** *(lebih tepat di Konteks B)* | Memakan waktu lebih lama jika dipakai sendiri tanpa wawancara untuk rekan teknis yang sudah siap menjelaskan. | Lebih kuat di Konteks B karena memperlihatkan perilaku aktual, titik macet nyata, dan *workaround* tersembunyi secara objektif sebelum divalidasi lewat diskusi singkat. |
+
+---
+
+## Evidence, kekuatan bukti, batas asumsi, dan next step
+
+- **Evidence nyata:** Catatan wawancara berdurasi 14 menit dengan *verbal consent* dan *timestamps*; tangkapan layar konfirmasi tertulis *shared problem statement*; serta catatan observer atas 1 *leading question* (*"Apakah bot notifikasi Discord otomatis akan membantu?"*) yang langsung dianulir dari analisis.
+- **Penimbangan kekuatan bukti, batas asumsi, & ketidakpastian:**
+  1. **Ukuran sampel (`n = 1`):** Temuan baru berasal dari satu pengembang (`Tristan`). Belum ada bukti bahwa masalah tabrakan *build* bersifat sistemik bagi seluruh divisi (*ketidakpastian generalisasi*).
+  2. ***Availability bias* & estimasi lisan:** Angka "3 kali minggu ini" dan "2–3 jam per minggu" masih berupa ingatan lisan narasumber pada minggu sibuk, belum diverifikasi terhadap *deployment log* CI/CD aktual selama 1 bulan.
+  3. **Batas asumsi *constraint*:** Penolakan Tristan terhadap *ticketing* bisa berbeda dengan kebutuhan *release manager* atau auditor keamanan jika kelak proyek membutuhkan jejak audit resmi.
+- **Pemanfaatan AI:** Model AI lokal dipakai terbatas untuk mengelompokkan transkrip menjadi kategori `Fact`, `Interpretation`, dan `Solution Bias` tanpa mengunggah nama proyek/identitas privat ke pihak ketiga.
+- **Langkah lanjutan:** Triangulasi *shared problem statement* kepada minimal dua rekan pengembang lain serta pengecekan *deployment log* dua minggu terakhir sebelum menyusun opsi solusi.
 
 ---
 
@@ -69,13 +105,13 @@ Asumsi awal saya bahwa “tim membutuhkan peningkatan spesifikasi komputasi serv
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| **Person & Character** | 3 | Pengalaman personal, kebiasaan kerja, dan batasan (*constraint*) mitra terpetakan jelas. |
-| **Objective & State** | 3 | Asumsi awal (spesifikasi mesin) bergeser ke fakta nyata (visibilitas status pemakaian). |
-| **Repertoire, Language & AI** | 3 | Mengajukan pertanyaan terbuka, konfirmasi parafrasa, serta menyaring bias solusi AI. |
-| **Response & Adaptation** | 3 | Menggugurkan proposal belanja server baru setelah mendengar respons nyata narasumber. |
-| **Agreement, Action & Relationship** | 4 | *Shared problem statement* dirumuskan bersama dan dikonfirmasi langsung oleh mitra wawancara. |
+| **Person & Character** | 4 | Pengalaman, *constraint*, dan perbandingan konteks rekan setara vs relasi hierarkis dipetakan jelas |
+| **Objective & State** | 4 | Asumsi awal (spesifikasi server) gugur dan berubah menjadi *shared problem statement* bebas bias solusi |
+| **Repertoire, Language & AI** | 4 | Pertanyaan berbasis insiden, parafrasa, koreksi *leading question* observer, dan klasifikasi AI lokal |
+| **Response & Adaptation** | 4 | Menggugurkan proposal belanja server serta menerima koreksi istilah Tristan (*"reservasi"* → *"sinyal status"*) |
+| **Agreement, Action & Relationship** | 2 | *Shared problem statement* dikonfirmasi Tristan, namun validasi masih `n = 1` dan belum diverifikasi ke log aktual |
 
-**Total: 16/20 — Kompeten.** (Belum mencapai nilai maksimal 20 karena temuan ini baru berbasis satu sesi wawancara mendalam dan memerlukan verifikasi silang pada skala tim yang lebih besar).
+**Total: 18/20 — Lanjut.** *(Disimpan di 18/20 secara jujur karena validasi lintas anggota tim dan log CI/CD aktual masih menjadi langkah lanjutan).*
 
 ::: assessor-only
 ### Assessment dosen
