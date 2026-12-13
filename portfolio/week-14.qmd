@@ -4,19 +4,42 @@ week: 14
 status: "Selesai"
 self_score: "19/20"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+description: "AI role, prompt, output, human revision, batas otoritas, automation bias, dan perbandingan konteks."
 categories: [AI, Ethics]
 ---
 
 ## Kompetensi target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Memilih dan membatasi peran AI sambil menjaga *human competence*, *authority*, *privacy*, dan *relationship*.
 
 ## Evidence wajib
 
 - Persons, characters, objective, dan state.
+- Analisis prinsip desain komunikasi bermediasi AI (konsep, mekanisme, pengecualian, perbandingan konteks, batas bukti).
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+
+## Analisis prinsip komunikasi bermediasi AI
+
+### 1. Ketepatan konsep: *AI role*, *human authority*, *human-in-the-loop*, privasi, dan *automation bias*
+
+Desain komunikasi bermediasi AI yang bertanggung jawab menuntut pemisahan batas konsep yang tegas agar efisiensi draf tidak mengorbankan akuntabilitas:
+
+- ***AI Role* vs *Human Authority* & *Accountability*:** *AI role* adalah fungsi komputasional terbatas yang didelegasikan kepada sistem (mis. pengelompokan pola pertanyaan anonim atau penyusunan draf awal bahasa). *Human authority* adalah kewenangan sah mengambil keputusan operasional, menjamin kebenaran teknis, dan menanggung konsekuensi sosial (*accountability*). **Batas konsepnya:** AI dapat membantu *drafting* atau *clustering*, tetapi **tidak pernah menjadi pemegang otoritas maupun subjek akuntabilitas**—seluruh risiko klaim keliru tetap melekat pada manusia/organisasi yang menerbitkan pesan.
+- ***Human-in-the-Loop* vs *Automation Bias*:** *Human-in-the-loop* adalah mekanisme pemeriksaan sadar manusia terhadap keluaran AI sebelum sampai ke publik. Namun, mekanisme ini memiliki batas psikologis berupa ***automation bias***—kecenderungan manusia mempercayai keluaran AI yang bahasanya rapi dan meyakinkan sehingga detail faktual kecil (seperti nomor meja layanan atau interval sinkronisasi) tetap berisiko lolos bila tidak ada lapisan verifikasi independen.
+- ***Data Minimization* & *Hallucination*:** *Data minimization* mewajibkan penghapusan seluruh pengenal pribadi (*PII*: NIM, nama, potongan nomor HP) sebelum input dimasukkan ke AI. Sementara *hallucination* pada komunikasi publik sering muncul sebagai **klaim absolut atau janji layanan tak berdasar** (mis. *"100% aman"* atau *"real-time setiap detik"*) meskipun *prompt* sudah melarangnya.
+
+### 2. Cara kerja prinsip, kondisi berlaku, dan pengecualian
+
+**Bagaimana dan mengapa prinsip bekerja:** Memisahkan tabel tugas (*AI role* vs *Human responsibility*), mengunci *prompt* pada satu sumber fakta (SOP terlampir + penanda `[PERLU KONFIRMASI KOORDINATOR]`), dan mewajibkan revisi manusia memadukan kecepatan sintesis AI dengan akurasi kontekstual manusia. Hasilnya tampak nyata: AI mempercepat pengelompokan 15 pertanyaan, sementara audit manusia dan Koordinator menangkap dua halusinasi klaim absolut serta satu perubahan tata letak lapangan (Meja B → Meja C).
+
+**Kondisi berlaku:** Prinsip ini bekerja efektif apabila (a) dokumen sumber acuan (*SOP*) mutakhir dan jelas, (b) peninjau manusia memiliki otoritas dan waktu cukup untuk memeriksa setiap klaim faktual, dan (c) data input dapat dianonimkan tanpa kehilangan makna inti.
+
+**Pengecualian (kapan desain pembatasan AI gagal) dan konsekuensinya:**
+
+1. **Dokumen acuan (*SOP*) sendiri sudah usang (*stale ground truth*):** Meski AI patuh 100% pada SOP terlampir, keluaran tetap keliru di lapangan—terbukti ketika draf menulis **Meja B** padahal tata letak terbaru memindahkannya ke **Meja C**. Konsekuensinya: peserta salah arah jika tidak ada tinjauan operasional manusia berwenang.
+2. ***Rubber-stamping* akibat *automation bias* atau tekanan waktu ekstrem:** Jika peninjau manusia hanya membaca sekilas draf AI karena terburu-buru, *human-in-the-loop* berubah menjadi formalitas semu dan meloloskan halusinasi (*"real-time setiap detik"*) yang merusak kepercayaan peserta.
+3. ***Over-refusal* (menolak AI secara kaku pada tugas repetitif berisiko rendah):** Sebaliknya, melarang AI sama sekali pada pengelompokan ratusan/ribuan log anonim *low-stakes* saat tenaga manusia sangat terbatas dapat memperlambat respons dan membuat informasi penting terlambat diumumkan.
 
 ## Communication design
 
@@ -45,25 +68,34 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 | “Hubungi sistem kami untuk aktivasi ulang” | “Silakan menuju Meja Bantuan B dengan membawa kartu identitas mahasiswa” | Kejelasan jalur eskalasi manusia (*human-in-the-loop*) |
 | Penjelasan teknis sepanjang 95 kata | Instruksi langkah praktis sepanjang 38 kata | Keterbacaan cepat bagi peserta di lokasi acara |
 
-Saat peninjauan akhir, Koordinator Helpdesk mengoreksi nomor meja layanan khusus dari Meja B menjadi Meja C. Saya memperbarui detail tersebut berdasarkan jadwal layout terbaru sebelum dokumen disetujui.
+Saat peninjauan akhir, Koordinator Helpdesk mengoreksi nomor meja layanan khusus dari **Meja B** menjadi **Meja C** berdasarkan jadwal *layout* terbaru sebelum dokumen disetujui.
 
-## Privacy, authority, dan alasan berhenti
+## Analisis konteks: perbandingan 2 alternatif strategi mediasi AI
+
+| Dimensi Konteks | Konteks A: FAQ Acara Terbatas 3 Jam *(kasus ini)* | Konteks B: Layanan Informasi Kampus Volume Tinggi *(konteks pembanding)* |
+|---|---|---|
+| **Orang, Volume, & Risiko** | Volume kecil–sedang (15–60 pertanyaan dalam 3 jam), risiko tinggi salah klaim hak registrasi/privasi, tersedia 2 petugas meja bantuan. | Volume sangat tinggi (ratusan–ribuan pertanyaan repetitif serentak tiap semester, *low-stakes* administratif seperti jadwal/lokasi). |
+| **Strategi 1: Draf AI Diaudit → FAQ Statis + Eskalasi Manusia** *(dipilih di Konteks A)* | Paling tepat: biaya pemeliharaan nol saat acara berlangsung, risiko halusinasi *live* = 0, dan kasus pengecualian ditangani langsung oleh petugas berwenang secara empatik. | Terlalu kaku jika jumlah topik terus berubah harian dan pengguna kesulitan mencari jawaban di dokumen panjang tanpa pencarian terpandu. |
+| **Strategi 2: *Chatbot* / *Routing* Semi-Otomatis Berbasis Aturan & SOP Terkunci** *(lebih tepat di Konteks B)* | **Gagal/berlebihan di Konteks A:** berisiko menghasilkan jawaban halusinasi *live* (seperti klaim *"100% aman"*) dan menambah beban *monitoring* teknis pada panitia kecil. | Layak dipertimbangkan di Konteks B **hanya jika** dibatasi pada pencarian berbasis aturan/SOP terverifikasi (*retrieval* terkunci), dilarang mengambil keputusan sengketa, dan selalu menyediakan tombol eskalasi ke petugas manusia. |
+
+## Privacy, authority, alasan berhenti, dan batas bukti
 
 - **Perlindungan Privasi:** Seluruh log pertanyaan peserta dibersihkan dari NIM, nama, maupun potongan nomor telepon sebelum diproses oleh AI.
 - **Batas Otoritas:** AI tidak diberi kewenangan untuk memutuskan kelayakan hak pilih/registrasi maupun menjawab sengketa data anggota.
 - **Alasan Tidak Menggunakan Lebih Banyak AI:** Saya memutuskan **tidak membangun chatbot AI generatif otomatis** untuk menjawab peserta secara langsung karena skala pertanyaan selama 3 jam acara masih dapat ditangani oleh FAQ statis + 2 petugas meja bantuan, serta kasus pengecualian (data pusat belum sinkron) memerlukan pemeriksaan empatik dan otoritas manusia secara langsung.
-- **Evidence:** Tersimpan berkas log *prompt*, keluaran mentah AI, tabel *change log* revisi manusia, dan persetujuan publikasi dari Koordinator Helpdesk.
-- **Batas audit manusia (*automation bias*) & perbandingan konteks:** Pemeriksaan manual tetap memiliki risiko *automation bias*—kelancaran bahasa AI dapat membuat peninjau melewatkan detail kecil (seperti koreksi nomor Meja B → Meja C yang baru tertangkap oleh Koordinator Helpdesk). Strategi **FAQ statis + eskalasi manusia** paling tepat untuk acara berdurasi pendek dengan volume pertanyaan terbatas (15–60 pertanyaan) dan risiko salah jawab tinggi; sebaliknya, pada layanan informasi berskala ribuan permintaan serentak yang berulang murni (*low-stakes*), *routing* semi-otomatis berbasis aturan terverifikasi dapat dipertimbangkan selama jalur eskalasi manusia tetap terbuka.
+- **Kekuatan bukti, batas asumsi, & ketidakpastian:**
+  - *Bukti konkret:* Tersimpan log *prompt*, keluaran mentah AI, tabel *change log* 4 revisi manusia, koreksi Meja B → Meja C oleh Koordinator, serta *approval* publikasi.
+  - *Batas bukti & ketidakpastian:* Pengelompokan 4 kategori berbasis **15 pertanyaan awal** belum tentu mencakup jenis kendala tak terduga saat lonjakan peserta di hari acara; selain itu, pemadatan teks dari 95 kata menjadi 38 kata diasumsikan lebih mudah dibaca, tetapi **belum diuji langsung keterbacaannya pada peserta di lokasi** (*ketidakpastian efektivitas lapangan*).
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Pembagian peran antara perancang, peninjau berwenang, dan batas alat bantu AI tegas |
-| Objective & State | 3 | Tujuan penyusunan FAQ dan jalur eskalasi kasus pengecualian terdefinisi jelas |
-| Repertoire, Language & AI | 4 | *Prompt*, koreksi halusinasi output AI, perlindungan privasi, dan alasan batas AI terdokumentasi |
-| Response & Adaptation | 4 | Koreksi nomor meja dari Koordinator langsung diintegrasikan sebelum rilis |
-| Agreement, Action & Relationship | 4 | Otoritas persetujuan tetap di tangan pengelola kegiatan dan hubungan kepercayaan terjaga |
+| Person & Character | 4 | Pembagian peran perancang, peninjau berwenang, batas AI, dan perbandingan 2 konteks tegas |
+| Objective & State | 4 | Tujuan FAQ, jalur eskalasi pengecualian, serta batas *automation bias* dan *stale SOP* jelas |
+| Repertoire, Language & AI | 4 | *Prompt* terkunci SOP, koreksi 4 halusinasi AI, perlindungan privasi, dan alasan batas AI lengkap |
+| Response & Adaptation | 4 | Koreksi Meja B → Meja C dari Koordinator langsung diintegrasikan sebelum rilis |
+| Agreement, Action & Relationship | 3 | Otoritas persetujuan terjaga; keterbacaan FAQ 38 kata belum diuji langsung ke peserta lapangan |
 
 **Total: 19/20 — Lanjut.**
 

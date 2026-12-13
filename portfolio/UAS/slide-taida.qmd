@@ -127,31 +127,34 @@ Pada fase Target kita menyasar analis mahasiswa tanpa nada menggurui. Pada fase 
 :::
 
 ::: {.column width="50%"}
-### Desire (*Bukti Nilai Tambah*)
-- **Transparan:** Potensi kesalahan AI dicatat dan diaudit secara *human-in-the-loop*.
-- **Teruji lintas-tim:** Konsisten saat dijalankan ulang oleh penguji Tim 08 (`150 → 142` baris).
-- **Kredibel:** Hasil analisis siap dipertanggungjawabkan ke dosen & juri.
+### Desire (*Nilai Terbukti & Trade-off*)
+- **Nilai nyata:** Audit `150 → 142` baris unik, *sanity check* **6 `assert`**, prompt `P-C02`, & batas **asosiasi non-kausal** (`r = 0.727`).
+- **Teruji lintas-tim:** Konsisten saat diverifikasi ulang oleh Tim 08 (*Approved* PR `#16`).
+- **Trade-off jujur:** Dampak kecepatan **belum diukur secara empiris**—ada tambahan waktu verifikasi di awal, sepadan untuk mencegah *silent error* & *rework*.
 :::
 ::::
 
 ::: {.notes}
-Interest dibangun lewat struktur PUDAL yang praktis; Desire dikuatkan dengan bukti nyata bahwa pendekatan human-in-the-loop menjaga kredibilitas tanpa memperlambat kerja.
+Interest dibangun lewat struktur PUDAL yang praktis; Desire disampaikan secara proporsional: kami nyatakan jujur dampak kecepatan belum diukur secara empiris dan memang ada trade-off waktu verifikasi awal di depan, tetapi sepadan untuk mencegah kegagalan analisis senyap berkat audit 150 menjadi 142 baris unik, 6 assert, prompt P-C02, dan batas klaim non-kausal (r = 0.727).
 :::
 
 ---
 
 ## 6. Pesan TAIDA — Action {.smaller}
 
-::: {.callout-tip title="Ajakan Tindakan Konkret pada Dataset Berikutnya"}
-Terapkan **3 langkah wajib** sebelum menjalankan statistik atau melatih model:
+::: {.callout-tip title="Pemicu & Durasi: ±10–15 Menit Tepat Setelah `read_csv()` (Sebelum Statistik/Model)"}
+Jalankan **3 pemeriksaan awal** pada dataset mentah Anda *(alur belajar penuh Learning Path `04-coding-data`: `±4–4,5 jam`)*:
 :::
 
-1. **Sanity Check 3 Lapis:** Periksa jumlah baris, duplikasi, *missing values*, dan anomali format.
-2. **Gunakan Kerangka Prompt `P-C02`:** Minta AI memaparkan asumsi kolom & dampak penghapusan data (`04-03-02-p-c02.qmd`).
-3. **Verifikasi Manual Sebelum–Sesudah:** Cocokkan selisih baris (mis. `150 → 142`) dan verifikasi ulang metrik statistik.
+1. **Sanity Check 3 Lapis (`~3–5 mnt`):** Cek jumlah baris, duplikasi kunci, *missing values*, & anomali format/rentang.
+2. **Audit dengan Prompt `P-C02` (`~4–5 mnt`):** Minta AI memaparkan asumsi pembersihan & cek potensi klaim kausal (`04-03-02-p-c02.qmd`).
+3. **Verifikasi Manual + `assert` (`~3–5 mnt`):** Cocokkan selisih baris (`150 → 142`), uji `assert`, & simpan log metrik akhir.
+
+- **Output yang dapat diperiksa:** Log `[PASS]` `assert` + tabel sebelum–sesudah + catatan batas non-kausal.
+- **Jalur respons & umpan balik:** Catat hasil uji lewat **Checklist Verifikasi `04.04.01`** atau buka **GitHub Issue / komentar [PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)**.
 
 ::: {.notes}
-Tutup bagian TAIDA dengan ajakan aksi yang sangat spesifik dan berfriksi rendah agar audiens bisa langsung mempraktikkannya di notebook Python mereka hari ini juga.
+Tutup bagian TAIDA dengan aksi yang terukur: pemicunya jelas (tepat setelah memuat CSV mentah sebelum analisis), estimasi 10–15 menit untuk 3 pemeriksaan awal, output yang bisa diperiksa rekan (log assert, tabel selisih baris, catatan batas non-kausal), serta jalur umpan balik lewat Issue/komentar PR #16 atau checklist 04.04.01.
 :::
 
 ---

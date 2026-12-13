@@ -454,17 +454,17 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><strong>Desire</strong></td>
-<td>Masih ragu apakah sepadan dengan waktunya → yakin audit <em>human-in-the-loop</em> memberi keunggulan nyata.</td>
+<td>Masih ragu apakah sepadan dengan waktunya → yakin audit <em>human-in-the-loop</em> memberi keunggulan nyata meski ada <em>trade-off</em> waktu verifikasi di awal.</td>
 <td><em>Attitude</em> &amp; <em>Skill</em></td>
-<td><em>“Potensi kesalahan AI terdokumentasi terbuka dan setiap angka terverifikasi manual—membuat analisis Anda siap diuji dosen maupun juri.”</em></td>
+<td><em>“Meski dampak kecepatan belum diukur secara empiris dan ada biaya waktu verifikasi awal, audit <code>150 → 142</code> baris, 6 <code>assert</code>, <code>P-C02</code>, dan batas non-kausal (<code>r = 0.727</code>) mencegah silent error sehingga analisis siap diuji dosen maupun juri.”</em></td>
 <td>Bukti audit AI, hasil uji konsisten lintas-tim (Tim 07 &amp; Tim 08), dan <em>approval</em> PR <code>#16</code>.</td>
 </tr>
 <tr class="odd">
 <td><strong>Action</strong></td>
 <td>Paham secara konsep → berkomitmen menerapkan pada dataset berikutnya.</td>
 <td><em>Skill</em> (aksi terukur)</td>
-<td><em>“Sebelum memodelkan dataset berikutnya, jalankan sanity check 3 lapis dan gunakan kerangka prompt <code>P-C02</code> dari Studi Kasus <code>04.04.01</code>.”</em></td>
-<td>Tautan langsung ke <code>04.04.01</code>, <code>04-03-02-p-c02.qmd</code>, dan <em>checklist</em> eksekusi cepat.</td>
+<td><em>“Tepat setelah <code>read_csv()</code>, luangkan ±10–15 menit untuk sanity check 3 lapis, audit prompt <code>P-C02</code>, dan verifikasi <code>assert</code>, lalu catat hasilnya pada checklist <code>04.04.01</code> atau Issue/PR <code>#16</code>.”</em></td>
+<td>Tautan langsung ke <code>04.04.01</code>, <code>04-03-02-p-c02.qmd</code>, <em>output</em> log <code>assert</code>, dan jalur umpan balik GitHub.</td>
 </tr>
 </tbody>
 </table>
@@ -476,8 +476,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Fase Target (<em>Audience Framing</em>):</strong> &gt; <em>“Untuk teman-teman mahasiswa yang sedang mengolah data riset kuliah atau mengejar tenggat kompetisi data science dengan Python dan bantuan AI—alur ini tidak dibuat untuk melarang penggunaan AI, melainkan untuk memastikan kecepatan kerja Anda tidak dirusak oleh data yang belum tervalidasi.”</em></li>
 <li><strong>Fase Attention (<em>Cognitive Disruption</em>):</strong> &gt; <em>“Masalah paling berbahaya dalam analisis data bukan pesan <code>SyntaxError</code> berwarna merah—karena itu langsung terlihat. Masalah paling berbahaya adalah <strong>silent error</strong>: kode buatan AI berjalan mulus 100%, tetapi 8 baris duplikat, nilai kosong tersembunyi, atau anomali format membuat angka rata-rata dan kesimpulan riset Anda meleset tanpa peringatan.”</em></li>
 <li><strong>Fase Interest (<em>Structured Pathway</em>):</strong> &gt; <em>“Melalui Studi Kasus <code>04.04.01</code>, kami memetakan siklus <strong>PUDAL Putaran 1 &amp; 2</strong> yang menghubungkan prinsip validasi (Knowledge), eksekusi notebook Python (<code>S-C01</code>/<code>S-C02</code>), dan kerangka prompt teruji (<code>P-C02</code> / <code>04-03-02-p-c02.qmd</code>). Dalam dataset sintetis kami, proses ini menelusuri secara transparan bagaimana 150 baris data mentah diaudit hingga menyisakan 142 baris valid yang konsisten.”</em></li>
-<li><strong>Fase Desire (<em>Evidence &amp; Credibility</em>):</strong> &gt; <em>“Keunggulannya bukan hanya pada kode yang bersih, tetapi pada keterlacakan (<em>traceability</em>). Setiap asumsi dan potensi kesalahan skrip AI dicatat dan diverifikasi manusia secara eksplisit. Alur ini telah diuji lintas-tim bersama Tim 08 dan disetujui pada peer review PR <code>#16</code> dengan hasil pembersihan yang sepenuhnya reproduksibel.”</em></li>
-<li><strong>Fase Action (<em>Concrete Next Step</em>):</strong> &gt; <em>“Pada notebook Python Anda berikutnya, terapkan tiga langkah sebelum menyentuh fungsi statistik atau pemodelan: (1) cek jumlah baris, duplikasi, missing values, dan tipe data; (2) pakai kerangka prompt <code>P-C02</code> agar AI memaparkan asumsi pembersihannya; dan (3) verifikasi manual selisih baris sebelum–sesudah pembersihan.”</em></li>
+<li><strong>Fase Desire (<em>Evidence, Credibility, &amp; Trade-off</em>):</strong> &gt; <em>“Kami menyatakan secara jujur bahwa dampak kecepatan alur ini belum diukur secara empiris, dan memang ada trade-off waktu verifikasi awal di depan. Namun, biaya waktu tersebut sepadan untuk mencegah kegagalan analisis senyap: audit <code>150 → 142</code> baris unik, validasi 6 <code>assert</code>, prompt <code>P-C02</code>, serta pembatasan klaim asosiasi non-kausal (<code>r = 0.727</code>) telah diuji lintas-tim bersama Tim 08 dan disetujui pada peer review PR <code>#16</code> secara reproduksibel.”</em></li>
+<li><strong>Fase Action (<em>Concrete Next Step</em>):</strong> &gt; <em>“Tepat setelah memuat CSV mentah dengan <code>read_csv()</code>—sebelum menyentuh fungsi statistik atau pemodelan—luangkan ±10–15 menit untuk 3 pemeriksaan awal (sedangkan alur belajar penuh Learning Path <code>04-coding-data</code> berdurasi ±4–4,5 jam): (1) sanity check 3 lapis (~3–5 menit) atas jumlah baris, duplikasi, missing values, dan format/rentang; (2) audit dengan kerangka prompt <code>P-C02</code> (~4–5 menit) agar AI memaparkan asumsi dan mencegah klaim kausal berlebih; serta (3) verifikasi manual selisih baris dan <code>assert</code> (~3–5 menit). Simpan keluarannya (log <code>[PASS]</code> <code>assert</code>, tabel sebelum–sesudah, dan catatan batas non-kausal), lalu laporkan temuan atau umpan balik uji coba melalui checklist verifikasi <code>04.04.01</code> maupun GitHub Issue/komentar pada PR <code>#16</code>.”</em></li>
 </ol>
 </section>
 <section id="antisipasi-keberatan-objection-handling" class="level3" data-number="3.3">
@@ -500,7 +500,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td><em>“Kalau harus cek manual semua, nanti pengerjaan kompetisi atau tugas jadi terlalu lama.”</em></td>
 <td><em>Threat</em> terhadap tenggat waktu</td>
-<td><em>“Benar, efisiensi waktu sangat krusial saat mengejar tenggat. Justru karena itu <code>04.04.01</code> memadukan AI untuk membuat draf kode dan <code>P-C02</code> untuk mempercepat audit, sehingga Anda hanya memverifikasi titik kritis (seperti selisih <code>150 → 142</code> baris) alih-alih mengulang analisis dari nol saat hasil akhir dicurigai keliru.”</em></td>
+<td><em>“Benar, efisiensi waktu sangat krusial saat mengejar tenggat, dan kami mengakui ada tambahan ±10–15 menit di awal karena dampak kecepatannya belum kami ukur secara empiris. Namun, <code>04.04.01</code> memadukan AI untuk draf kode dan <code>P-C02</code> untuk audit terarah sehingga Anda hanya memverifikasi titik kritis (seperti selisih <code>150 → 142</code> baris dan 6 <code>assert</code>) alih-alih mengulang analisis dari nol saat hasil akhir dicurigai keliru.”</em></td>
 </tr>
 <tr class="even">
 <td><em>“AI terbaru sudah sangat pintar menulis kode Python, jarang salah.”</em></td>
@@ -540,7 +540,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td><strong>Individual Intelligence (II)</strong></td>
-<td>Fakhri Athallah Dwi Andeo (<code>18225029</code>) sebagai Ketua Tim (L/C) &amp; <em>All-Rounder</em>: merancang skenario <code>04.04.01</code>, mengaudit &amp; menduplikasi dataset sintetis (<code>150 → 142</code> baris), serta memverifikasi ulang kode Python dan perhitungan statistik secara manual.</td>
+<td>Fakhri Athallah Dwi Andeo (<code>18225029</code>) sebagai Ketua Tim (L/C) &amp; <em>All-Rounder</em>: merancang skenario <code>04.04.01</code>, mengaudit &amp; mendeduplikasi dataset sintetis (<code>150 → 142</code> baris), serta memverifikasi ulang kode Python dan perhitungan statistik secara manual.</td>
 <td>Memegang otoritas akhir atas kebenaran data, logika kode, dan kejujuran klaim.</td>
 </tr>
 <tr class="even">
@@ -567,7 +567,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Review Lintas Tim (<em>Peer Review</em>) oleh Dua Reviewer Tim 08:</strong> Pada <strong>6 Desember 2026</strong>, <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">Pull Request #16</a> memperoleh status <strong>Approve</strong> dari dua reviewer Tim 08:
 <ul>
 <li><strong>Tio Christian Doly Silitonga (<code>18225057</code>, Tim 08)</strong> mengonfirmasi bahwa deduplikasi dataset (<code>150 → 142</code> baris unik, <code>r = 0.727</code>), pemetaan siklus PUDAL, rujukan <code>assert</code>, dan transparansi verifikasi AI telah akurat tanpa klaim kausal berlebihan, dengan saran tindak lanjut memastikan tautan relatif menuju <code>04-03-02-p-c02.qmd</code> tetap valid setelah <em>merge</em> ke <code>main</code>.</li>
-<li><strong>Ariya Nanda Harimawan (<code>18225089</code>, Tim 08)</strong> mengonfirmasi kejelasan urutan TAIDA dan PUDAL serta etika penggunaan data sintetis, dengan saran menyelaraskan estimasi durasi <em>learning path</em> (<code>2,5–3 jam</code> jalur inti + <code>±1,5 jam</code> pendalaman Tim 08) agar total waktu eksplisit bagi pembelajar.</li>
+<li><strong>Ariya Nanda Harimawan (<code>18225089</code>, Tim 08)</strong> mengonfirmasi kejelasan urutan TAIDA dan PUDAL serta etika penggunaan data sintetis, dengan saran menyelaraskan estimasi durasi <em>learning path</em> (<code>2,5–3 jam</code> jalur inti + <code>±1,5 jam</code> pendalaman Tim 08, total <code>±4–4,5 jam</code>) agar total waktu eksplisit bagi pembelajar.</li>
 </ul></li>
 <li><strong>Validasi Otomatis, Integrasi Lintas-Tim, &amp; Merge ke <code>main</code>:</strong> Skrip pemeriksaan <code>check_artifacts.py</code> dan <code>check_portal.py</code> lulus (<strong>PASS</strong>), integrasi bersama kolaborator Tim 08 (<strong>Eka Suci Ramadhani <code>18225063</code></strong> &amp; <strong>Muhammad Faisal Ramadhan <code>18225085</code></strong>) berjalan konsisten, dan PR <code>#16</code> resmi di-<strong><em>merge</em> ke branch <code>main</code></strong> oleh dosen (<code>azral1962</code>) pada <strong>7 Desember 2026</strong> (commit <code>c43eeef</code>).</li>
 </ol>
@@ -577,7 +577,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Secara jujur, rancangan dan validasi saat ini memiliki tiga batas ruang lingkup:</p>
 <ol type="1">
 <li><strong>Skala dan Sifat Dataset:</strong> Uji reproduksibilitas saat ini dilakukan pada <strong>dataset sintetis terkurasi (<code>150</code> baris → <code>142</code> baris)</strong> demi kemudahan audit pembelajaran; dataset riset dunia nyata yang jauh lebih besar, tidak terstruktur, atau berasal dari banyak sumber membutuhkan strategi <em>profiling</em> dan pengujian performa tambahan.</li>
-<li><strong>Batas Pengukuran Perubahan Perilaku Jangka Panjang:</strong> Uji lintas-tim membuktikan keterbacaan, konsistensi teknis, dan reproduksibilitas artefak, tetapi belum mengukur secara longitudinal apakah mahasiswa tetap konsisten menerapkan <em>sanity check</em> pada proyek riset atau kompetisi beberapa bulan setelahnya.</li>
+<li><strong>Batas Pengukuran Perubahan Perilaku Jangka Panjang &amp; Kecepatan:</strong> Uji lintas-tim membuktikan keterbacaan, konsistensi teknis, dan reproduksibilitas artefak, tetapi belum mengukur secara empiris dampak kecepatan pengerjaan maupun secara longitudinal apakah mahasiswa tetap konsisten menerapkan <em>sanity check</em> pada proyek riset atau kompetisi beberapa bulan setelahnya.</li>
 <li><strong>Ketergantungan pada Disiplin Pengguna:</strong> Meskipun kerangka <code>P-C02</code> dan alur PUDAL menurunkan friksi pemeriksaan, pencegahan <em>silent error</em> tetap bergantung pada kesediaan pengguna menjalankan verifikasi <em>human-in-the-loop</em> dan tidak sekadar melewati bagian refleksi audit.</li>
 </ol>
 <hr>
@@ -588,7 +588,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Kebiasaan mahasiswa memproses dataset mentah tanpa validasi kualitas data dan bergantung pada kode AI tanpa verifikasi manual adalah persoalan ganda—teknis sekaligus komunikatif. Melalui perancangan <strong>Pesan TAIDA</strong> yang terintegrasi dengan <strong>Studi Kasus <code>04.04.01</code></strong>:</p>
 <ol type="1">
 <li><strong>Diagnosis ASK &amp; SWOT subjektif</strong> menunjukkan bahwa hambatan utama bukan ketiadaan niat baik, melainkan <em>over-trust</em> terhadap kode bebas <em>error</em> dan ketiadaan alur audit yang ringkas.</li>
-<li><strong>Strategi Pesan TAIDA</strong> mentransisikan mahasiswa dari ilusi keamanan sintaksis (<em>Attention</em> melalui kasus <em>silent error</em> <code>150 → 142</code> baris) menuju adopsi alur terstruktur siklus <strong>PUDAL</strong> (<code>S-C01</code>/<code>S-C02</code> dan <code>P-C02</code>), keyakinan berbasis bukti uji lintas-tim (<em>Desire</em>), hingga tindakan <em>sanity check</em> konkret (<em>Action</em>).</li>
+<li><strong>Strategi Pesan TAIDA</strong> mentransisikan mahasiswa dari ilusi keamanan sintaksis (<em>Attention</em> melalui kasus <em>silent error</em> <code>150 → 142</code> baris) menuju adopsi alur terstruktur siklus <strong>PUDAL</strong> (<code>S-C01</code>/<code>S-C02</code> dan <code>P-C02</code>), keyakinan proporsional berbasis bukti uji lintas-tim &amp; <em>trade-off</em> waktu awal (<em>Desire</em>), hingga tindakan <em>sanity check</em> terukur <code>±10–15 menit</code> dengan <em>output</em> dan jalur umpan balik jelas (<em>Action</em>).</li>
 <li><strong>Sinergi Triune (II, CI, dan AI)</strong> yang dibuktikan melalui sprint Tim 07, uji lintas-tim bersama Tim 08, dan <em>approval</em> PR <code>#16</code> memperlihatkan bahwa kolaborasi manusia dan AI yang transparan mampu menghasilkan sumber belajar akademik yang akurat, reproduksibel, dan dapat digunakan kembali.</li>
 </ol>
 <hr>
