@@ -283,6 +283,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#options-dan-trade-off" id="toc-options-dan-trade-off" class="nav-link" data-scroll-target="#options-dan-trade-off">Options dan trade-off</a></li>
   <li><a href="#agreement-eksplisit" id="toc-agreement-eksplisit" class="nav-link" data-scroll-target="#agreement-eksplisit">Agreement eksplisit</a></li>
   <li><a href="#action-evidence-dan-adaptation" id="toc-action-evidence-dan-adaptation" class="nav-link" data-scroll-target="#action-evidence-dan-adaptation">Action evidence dan adaptation</a></li>
+  <li><a href="#batas-komitmen-pengecualian-macet-dan-ketidakpastian-eksekusi" id="toc-batas-komitmen-pengecualian-macet-dan-ketidakpastian-eksekusi" class="nav-link" data-scroll-target="#batas-komitmen-pengecualian-macet-dan-ketidakpastian-eksekusi">Batas komitmen, pengecualian macet, dan ketidakpastian eksekusi</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
@@ -400,6 +401,14 @@ ul.task-list li input[type="checkbox"] {
 <p>Saat melakukan audit teknis pada 16 November, perwakilan Tim Back-End menemukan bahwa tautan <em>published view</em> spreadsheet V3 masih mengizinkan pengguna menyalin teks (<em>copy/download</em>) pada kolom status mentah jika pengguna membuka <em>developer tools</em> peramban. Saya segera memutus akses ekspor/salin dan mengganti lapisan tampilan publik dengan endpoint <em>read-only</em> terfilter yang hanya mengembalikan satu nilai boolean status berdasarkan kecocokan hash NIM + 4 digit nomor HP.</p>
 <p>Tangkapan layar pengaturan pembatasan akses (<em>permission setting</em>), log uji penetrasi sederhana dari Tim Back-End, serta pesan konfirmasi <em>go</em> dari Ketua Umum terdokumentasi sebagai bukti tindakan nyata (<em>action evidence</em>), bukan sekadar kesepakatan lisan.</p>
 <p>AI dimanfaatkan untuk menyusun daftar periksa (<em>checklist</em>) potensi celah kebocoran data pada tampilan web <em>read-only</em>, namun keputusan kelayakan keamanan (<em>clearance</em>) tetap berada pada Tim Back-End. Saya tidak menggunakan AI untuk mengklaim bahwa sistem sudah “100% bebas celah”.</p>
+</section>
+<section id="batas-komitmen-pengecualian-macet-dan-ketidakpastian-eksekusi" class="level2">
+<h2 class="anchored" data-anchor-id="batas-komitmen-pengecualian-macet-dan-ketidakpastian-eksekusi">Batas komitmen, pengecualian macet, dan ketidakpastian eksekusi</h2>
+<ul>
+<li><strong>Pengecualian ketika lingkar komitmen macet:</strong> Kesepakatan tertulis tetap dapat gagal bila (1) <em>stop rule</em> terpicu di lapangan (keterlambatan sinkronisasi &gt; 3 menit dua kali atau temuan kebocoran data), (2) otoritas hulu berubah mendadak sebelum <em>go/no-go</em> 17 November, atau (3) salah satu <em>owner</em> berhalangan. Dalam kondisi tersebut, protokolnya bukan memaksakan jalan terus, melainkan mengaktifkan <em>kill-switch</em> ke mode manual dan melakukan <em>re-contracting</em> jadwal/ruang lingkup bersama seluruh pemilik otoritas.</li>
+<li><strong>Perbandingan 2 strategi penguncian komitmen:</strong> Pada konteks lintas-otoritas horizontal (Ketua Umum, Tim Back-End, Koordinator Helpdesk), strategi <strong>pilot terbatas + <em>stop rule</em> eksplisit</strong> jauh lebih efektif daripada strategi <strong>mandat kebijakan <em>top-down</em></strong>, karena mandat sepihak tanpa <em>technical clearance</em> berisiko memicu penolakan operasional petugas atau celah keamanan tak teraudit. Sebaliknya, mandat <em>top-down</em> hanya tepat pada situasi darurat keselamatan dengan rantai komando tunggal.</li>
+<li><strong>Batas bukti &amp; ketidakpastian eksekusi:</strong> Bukti audit keamanan dan persetujuan <em>go</em> membuktikan kesiapan pra-pilot, tetapi sampel pilot 1 meja selama 3 jam (40–60 peserta) belum menjamin ketahanan sinkronisasi saat diterapkan penuh pada seluruh meja di acara puncak (<em>ketidakpastian skalabilitas</em>).</li>
+</ul>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>

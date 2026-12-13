@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Discovery menuju shared problem statement.">
+<meta name="description" content="Discovery menuju shared problem statement, pengujian asumsi, dan analisis batas metode.">
 
 <title>Professional Discovery Interview – Portfolio KIPP-2</title>
 <style>
@@ -278,9 +278,15 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#initial-assumption-dan-rencana-discovery" id="toc-initial-assumption-dan-rencana-discovery" class="nav-link active" data-scroll-target="#initial-assumption-dan-rencana-discovery">Initial assumption dan rencana discovery</a></li>
+  <li><a href="#analisis-prinsip-wawancara-discovery-dan-shared-problem-statement" id="toc-analisis-prinsip-wawancara-discovery-dan-shared-problem-statement" class="nav-link" data-scroll-target="#analisis-prinsip-wawancara-discovery-dan-shared-problem-statement">Analisis prinsip: wawancara <em>discovery</em> dan <em>shared problem statement</em></a>
+  <ul class="collapse">
+  <li><a href="#ketepatan-konsep-problem-need-request-solution-dan-constraint" id="toc-ketepatan-konsep-problem-need-request-solution-dan-constraint" class="nav-link" data-scroll-target="#ketepatan-konsep-problem-need-request-solution-dan-constraint">1. Ketepatan konsep: <em>problem</em>, <em>need</em>, <em>request</em>, <em>solution</em>, dan <em>constraint</em></a></li>
+  <li><a href="#cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian" id="toc-cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian" class="nav-link" data-scroll-target="#cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian">2. Cara kerja prinsip, kondisi berlaku, dan pengecualian</a></li>
+  </ul></li>
   <li><a href="#potongan-transcript" id="toc-potongan-transcript" class="nav-link" data-scroll-target="#potongan-transcript">Potongan transcript</a></li>
   <li><a href="#pembaruan-pembacaan" id="toc-pembaruan-pembacaan" class="nav-link" data-scroll-target="#pembaruan-pembacaan">Pembaruan pembacaan</a></li>
-  <li><a href="#evidence-feedback-dan-next-step" id="toc-evidence-feedback-dan-next-step" class="nav-link" data-scroll-target="#evidence-feedback-dan-next-step">Evidence, feedback, dan next step</a></li>
+  <li><a href="#analisis-konteks-perbandingan-2-alternatif-strategi-discovery" id="toc-analisis-konteks-perbandingan-2-alternatif-strategi-discovery" class="nav-link" data-scroll-target="#analisis-konteks-perbandingan-2-alternatif-strategi-discovery">Analisis konteks: perbandingan 2 alternatif strategi <em>discovery</em></a></li>
+  <li><a href="#evidence-kekuatan-bukti-batas-asumsi-dan-next-step" id="toc-evidence-kekuatan-bukti-batas-asumsi-dan-next-step" class="nav-link" data-scroll-target="#evidence-kekuatan-bukti-batas-asumsi-dan-next-step">Evidence, kekuatan bukti, batas asumsi, dan next step</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
@@ -302,7 +308,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Discovery menuju shared problem statement.
+    Discovery menuju shared problem statement, pengujian asumsi, dan analisis batas metode.
   </div>
 </div>
 
@@ -330,13 +336,13 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="callout-body-container callout-body">
 <p>Nama: <strong>Fakhri Athallah Dwi Andeo</strong><br>
-Fokus: Mempraktikkan wawancara <em>discovery</em> untuk menahan asumsi solusi dini, mendengarkan dampak nyata, dan merumuskan <em>shared problem statement</em> yang disepakati bersama rekan kerja.</p>
+Fokus: Mempraktikkan wawancara <em>discovery</em> untuk menahan asumsi solusi dini, membedakan problem–need–request–solution, dan merumuskan <em>shared problem statement</em> yang tervalidasi bersama rekan kerja.</p>
 </div>
 </div>
 <section id="initial-assumption-dan-rencana-discovery" class="level2">
 <h2 class="anchored" data-anchor-id="initial-assumption-dan-rencana-discovery">Initial assumption dan rencana discovery</h2>
-<p>Saya berasumsi bahwa keterlambatan integrasi modul proyek tim disebabkan oleh <strong>keterbatasan performa server pengujian (<em>staging server</em>)</strong> yang spesifikasinya rendah sehingga proses kompilasi (<em>build</em>) lambat. Sebelum mengajukan usulan penambahan kapasitas server (yang membutuhkan biaya tambahan), saya mewawancarai “Tristan”, seorang rekan pengembang yang menangani integrasi frontend-backend.</p>
-<p><strong>Daftar pertanyaan discovery:</strong></p>
+<p>Saya awalnya berasumsi bahwa keterlambatan integrasi modul proyek tim disebabkan oleh <strong>keterbatasan performa <em>staging server</em></strong> yang spesifikasinya rendah sehingga proses kompilasi (<em>build</em>) lambat. Sebelum mengajukan usulan penambahan kapasitas server (yang berbiaya tambahan), saya mewawancarai “Tristan”, rekan pengembang yang menangani integrasi frontend–backend.</p>
+<p><strong>Daftar pertanyaan discovery (berbasis perilaku masa lalu, bukan hipotesis solusi):</strong></p>
 <ol type="1">
 <li>Bisakah Anda menceritakan terakhir kali Anda mencoba menguji dan melakukan <em>build</em> fitur baru di <em>staging server</em>?</li>
 <li>Pada tahap mana alur kerja Anda paling sering terhambat?</li>
@@ -345,6 +351,30 @@ Fokus: Mempraktikkan wawancara <em>discovery</em> untuk menahan asumsi solusi di
 <li>Batasan (<em>constraint</em>) apa yang tidak boleh dilanggar jika alur pengujian ini diperbaiki?</li>
 </ol>
 <hr>
+</section>
+<section id="analisis-prinsip-wawancara-discovery-dan-shared-problem-statement" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-prinsip-wawancara-discovery-dan-shared-problem-statement">Analisis prinsip: wawancara <em>discovery</em> dan <em>shared problem statement</em></h2>
+<section id="ketepatan-konsep-problem-need-request-solution-dan-constraint" class="level3">
+<h3 class="anchored" data-anchor-id="ketepatan-konsep-problem-need-request-solution-dan-constraint">1. Ketepatan konsep: <em>problem</em>, <em>need</em>, <em>request</em>, <em>solution</em>, dan <em>constraint</em></h3>
+<p>Kegagalan proyek teknis sering muncul bukan karena solusi gagal dibangun, melainkan karena tim <strong>membangun solusi yang tepat untuk masalah yang keliru</strong>. Alur <strong><code>Person → Problem → Need → Shared Problem Statement → Solution Options</code></strong> menuntut batas konsep yang tegas:</p>
+<ul>
+<li><strong><em>Problem</em> vs <em>Solution</em> / <em>Request</em>:</strong> <em>Problem</em> adalah kesenjangan nyata beserta dampaknya yang dapat diamati (<em>“tabrakan build 3 kali seminggu yang membuang 30–60 menit per insiden”</em>). Sebaliknya, kalimat seperti <em>“kita butuh upgrade server”</em> atau <em>“kita butuh bot Discord”</em> adalah <strong><em>solution</em> / <em>request</em> awal</strong>, bukan <em>problem</em>.</li>
+<li><strong><em>Need</em> vs <em>Constraint</em>:</strong> <em>Need</em> adalah kondisi nilai yang harus terwujud (<em>visibilitas instan mengenai siapa yang sedang memakai staging server</em>), sedangkan <em>constraint</em> adalah pagar batas yang tidak boleh dilanggar solusi (<em>tidak menambah birokrasi borang tiket atau persetujuan kaku</em>).</li>
+<li><strong><em>Shared Problem Statement</em>:</strong> Rumusan masalah yang telah dikonfirmasi ulang oleh pemilik masalah (<em>user/colleague</em>). Batas konsepnya: pernyataan ini <strong>harus netral teknologi</strong> (itulah sebabnya istilah <em>“sistem reservasi terpusat”</em> dihapus atas permintaan Tristan) agar tidak mengunci ruang opsi solusi terlalu dini.</li>
+</ul>
+</section>
+<section id="cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian" class="level3">
+<h3 class="anchored" data-anchor-id="cara-kerja-prinsip-kondisi-berlaku-dan-pengecualian">2. Cara kerja prinsip, kondisi berlaku, dan pengecualian</h3>
+<p><strong>Bagaimana dan mengapa prinsip bekerja:</strong> Menggali cerita kejadian nyata terbaru (<em>“terakhir kali Anda menguji…”</em>) dan memparafrasakan temuan memaksa asumsi komunikator berhadapan dengan bukti empiris lawan bicara. Kesepakatan atas <em>problem</em> lebih dulu (<em>shared problem statement</em>) menekan konflik ego pada tahap desain solusi karena seluruh opsi nanti dinilai terhadap dampak dan <em>constraint</em> yang sudah sama-sama diakui.</p>
+<p><strong>Kondisi berlaku:</strong> Wawancara <em>discovery</em> bekerja efektif apabila (a) narasumber mengalami langsung hambatan operasional dan mampu mengingat insiden konkret, (b) pewawancara aktif menahan <em>solution bias</em>, dan (c) terdapat <em>psychological safety</em> sehingga narasumber bebas mengoreksi asumsi pewawancara.</p>
+<p><strong>Pengecualian (kapan wawancara <em>discovery</em> gagal) dan konsekuensinya:</strong></p>
+<ol type="1">
+<li><strong><em>Leading question</em> &amp; bias konfirmasi pewawancara:</strong> Ketika saya sempat bertanya <em>“Apakah bot notifikasi Discord otomatis akan membantu?”</em>, pertanyaan tersebut melompat ke solusi dan mendorong jawaban <em>“iya”</em> semu (<em>courtesy bias</em>). Konsekuensinya: tim membangun fitur yang sebenarnya tidak memecahkan akar masalah.</li>
+<li><strong>Kebutuhan laten (<em>tacit/latent need</em>) yang tak disadari narasumber:</strong> Pada alur kerja yang sudah terbiasa dilakukan secara otomatis, narasumber sering tidak menyadari langkah yang boros waktu sehingga tidak muncul dalam wawancara lisan.</li>
+<li><strong>Relasi kuasa asimetris (<em>power imbalance</em>):</strong> Jika pewawancara adalah atasan atau penilai, bawahan cenderung menyembunyikan <em>workaround</em> yang dianggap “melanggar SOP” demi aman. Konsekuensinya: <em>problem statement</em> hanya menangkap gejala permukaan, bukan realitas lapangan.</li>
+</ol>
+<hr>
+</section>
 </section>
 <section id="potongan-transcript" class="level2">
 <h2 class="anchored" data-anchor-id="potongan-transcript">Potongan transcript</h2>
@@ -361,27 +391,66 @@ Fokus: Mempraktikkan wawancara <em>discovery</em> untuk menahan asumsi solusi di
 </section>
 <section id="pembaruan-pembacaan" class="level2">
 <h2 class="anchored" data-anchor-id="pembaruan-pembacaan">Pembaruan pembacaan</h2>
-<p>Asumsi awal saya bahwa “tim membutuhkan peningkatan spesifikasi komputasi server” gugur berdasarkan fakta lapangan. Data wawancara mengungkap tiga akar persoalan yang berbeda:</p>
+<p>Asumsi awal saya bahwa “tim membutuhkan peningkatan spesifikasi komputasi server” gugur berdasarkan fakta lapangan. Data wawancara mengungkap tiga akar persoalan berbeda:</p>
 <ol type="1">
-<li><strong>Visibilitas status:</strong> Ketiadaan indikator sederhana mengenai siapa yang sedang menempati lingkungan pengujian.</li>
-<li><strong>Dampak terukur:</strong> Terbuangnya waktu 2–3 jam per minggu per pengembang murni untuk mengurai konflik kompilasi, bukan untuk menulis kode.</li>
+<li><strong>Visibilitas status (<em>need</em>):</strong> Ketiadaan indikator sederhana mengenai siapa yang sedang menempati lingkungan pengujian.</li>
+<li><strong>Dampak terukur (<em>problem impact</em>):</strong> Terbuangnya waktu 2–3 jam per minggu per pengembang murni untuk mengurai konflik kompilasi, bukan untuk menulis kode.</li>
 <li><strong>Constraint pengguna:</strong> Penolakan tegas terhadap solusi yang menambah friksi birokrasi (seperti <em>ticketing form</em>).</li>
 </ol>
 <p><strong>Shared Problem Statement yang dikonfirmasi Tristan:</strong></p>
 <blockquote class="blockquote">
 <p>“Pengembang integrasi modul membutuhkan <strong>mekanisme sinyal status pemakaian yang instan dan transparan</strong> di lingkungan pengujian bersama, karena ketiadaan visibilitas memicu tabrakan <em>build</em> berulang yang menghabiskan 2–3 jam kerja tiap minggu untuk investigasi galat, tanpa menambah prosedur izin atau birokrasi yang memperlambat ritme kerja.”</p>
 </blockquote>
-<p><em>Catatan konfirmasi:</em> Tristan secara eksplisit meminta penghapusan istilah awal saya (“sistem reservasi terpusat”) dan menggantinya dengan “mekanisme sinyal status yang instan” agar tidak membatasi ruang eksplorasi solusi teknis ke arah perkakas yang rumit.</p>
+<p><em>Catatan konfirmasi:</em> Tristan secara eksplisit meminta penghapusan istilah awal saya (“sistem reservasi terpusat”) dan menggantinya dengan “mekanisme sinyal status yang instan” agar rumusan masalah tetap bebas dari bias solusi teknis tertentu.</p>
 <hr>
 </section>
-<section id="evidence-feedback-dan-next-step" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-feedback-dan-next-step">Evidence, feedback, dan next step</h2>
+<section id="analisis-konteks-perbandingan-2-alternatif-strategi-discovery" class="level2">
+<h2 class="anchored" data-anchor-id="analisis-konteks-perbandingan-2-alternatif-strategi-discovery">Analisis konteks: perbandingan 2 alternatif strategi <em>discovery</em></h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimensi Konteks</th>
+<th>Konteks A: Rekan Teknis Setara (<code>Tristan</code>, <em>kasus ini</em>)</th>
+<th>Konteks B: Pengguna Operasional Sibuk / Relasi Hierarkis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Orang, Tujuan, &amp; Kendala</strong></td>
+<td>Rekan sejawat tanpa tekanan kuasa; sangat fasih menceritakan alur teknis dan <em>root cause</em> (<em>deployment overwrite</em>).</td>
+<td>Petugas lapangan/pengguna non-teknis dengan waktu sempit atau bawahan di hadapan atasan; rentan <em>social desirability bias</em> dan kesulitan mengartikulasikan hambatan laten.</td>
+</tr>
+<tr class="even">
+<td><strong>Strategi 1: Wawancara Terbuka 1-on-1 Berbasis Insiden</strong> <em>(dipilih di Konteks A)</em></td>
+<td>Sangat efektif: dalam 14 menit menggugurkan asumsi <em>upgrade</em> server dan menghasilkan <em>shared problem statement</em> yang dikoreksi langsung oleh narasumber.</td>
+<td><strong>Sering kurang akurat di Konteks B:</strong> jawaban verbal cenderung normatif (<em>“semua lancar”</em>) atau lupa menyebut <em>workaround</em> kecil yang mereka lakukan tiap hari.</td>
+</tr>
+<tr class="odd">
+<td><strong>Strategi 2: Observasi Kontekstual (<em>Shadowing</em>) + Analisis Log Aktual</strong> <em>(lebih tepat di Konteks B)</em></td>
+<td>Memakan waktu lebih lama jika dipakai sendiri tanpa wawancara untuk rekan teknis yang sudah siap menjelaskan.</td>
+<td>Lebih kuat di Konteks B karena memperlihatkan perilaku aktual, titik macet nyata, dan <em>workaround</em> tersembunyi secara objektif sebelum divalidasi lewat diskusi singkat.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+<section id="evidence-kekuatan-bukti-batas-asumsi-dan-next-step" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-kekuatan-bukti-batas-asumsi-dan-next-step">Evidence, kekuatan bukti, batas asumsi, dan next step</h2>
 <ul>
-<li><strong>Evidence rekaman &amp; catatan:</strong> Catatan wawancara berdurasi 14 menit dengan persetujuan verbal (<em>verbal consent</em>), dilengkapi penanda waktu (<em>timestamps</em>).</li>
-<li><strong>Konfirmasi tertulis:</strong> Tangkapan layar konfirmasi pernyataan masalah via aplikasi perpesanan setelah rumusan akhir disepakati.</li>
-<li><strong>Tinjauan observer:</strong> Pengamat mencatat saya sempat mengajukan satu pertanyaan yang mengarahkan (<em>leading question</em>): <em>“Apakah bot notifikasi Discord otomatis akan membantu?”</em> Pertanyaan ini segera saya anulir dari catatan analisis karena melompat ke solusi sebelum masalah tervalidasi.</li>
-<li><strong>Pemanfaatan AI:</strong> Model AI digunakan secara terbatas di lingkungan lokal untuk memetakan transkrip menjadi kategori <code>Fact</code>, <code>Interpretation</code>, dan <code>Solution Bias</code>. Tidak ada nama proyek atau data privat yang dimasukkan ke platform eksternal.</li>
-<li><strong>Langkah lanjutan:</strong> Menguji <em>shared problem statement</em> ini kepada dua rekan pengembang lainnya untuk memastikan apakah dampak yang dirasakan bersifat sistemik di seluruh divisi.</li>
+<li><strong>Evidence nyata:</strong> Catatan wawancara berdurasi 14 menit dengan <em>verbal consent</em> dan <em>timestamps</em>; tangkapan layar konfirmasi tertulis <em>shared problem statement</em>; serta catatan observer atas 1 <em>leading question</em> (<em>“Apakah bot notifikasi Discord otomatis akan membantu?”</em>) yang langsung dianulir dari analisis.</li>
+<li><strong>Penimbangan kekuatan bukti, batas asumsi, &amp; ketidakpastian:</strong>
+<ol type="1">
+<li><strong>Ukuran sampel (<code>n = 1</code>):</strong> Temuan baru berasal dari satu pengembang (<code>Tristan</code>). Belum ada bukti bahwa masalah tabrakan <em>build</em> bersifat sistemik bagi seluruh divisi (<em>ketidakpastian generalisasi</em>).</li>
+<li><strong><em>Availability bias</em> &amp; estimasi lisan:</strong> Angka “3 kali minggu ini” dan “2–3 jam per minggu” masih berupa ingatan lisan narasumber pada minggu sibuk, belum diverifikasi terhadap <em>deployment log</em> CI/CD aktual selama 1 bulan.</li>
+<li><strong>Batas asumsi <em>constraint</em>:</strong> Penolakan Tristan terhadap <em>ticketing</em> bisa berbeda dengan kebutuhan <em>release manager</em> atau auditor keamanan jika kelak proyek membutuhkan jejak audit resmi.</li>
+</ol></li>
+<li><strong>Pemanfaatan AI:</strong> Model AI lokal dipakai terbatas untuk mengelompokkan transkrip menjadi kategori <code>Fact</code>, <code>Interpretation</code>, dan <code>Solution Bias</code> tanpa mengunggah nama proyek/identitas privat ke pihak ketiga.</li>
+<li><strong>Langkah lanjutan:</strong> Triangulasi <em>shared problem statement</em> kepada minimal dua rekan pengembang lain serta pengecekan <em>deployment log</em> dua minggu terakhir sebelum menyusun opsi solusi.</li>
 </ul>
 <hr>
 </section>
@@ -403,32 +472,32 @@ Fokus: Mempraktikkan wawancara <em>discovery</em> untuk menahan asumsi solusi di
 <tbody>
 <tr class="odd">
 <td><strong>Person &amp; Character</strong></td>
-<td style="text-align: right;">3</td>
-<td>Pengalaman personal, kebiasaan kerja, dan batasan (<em>constraint</em>) mitra terpetakan jelas.</td>
+<td style="text-align: right;">4</td>
+<td>Pengalaman, <em>constraint</em>, dan perbandingan konteks rekan setara vs relasi hierarkis dipetakan jelas</td>
 </tr>
 <tr class="even">
 <td><strong>Objective &amp; State</strong></td>
-<td style="text-align: right;">3</td>
-<td>Asumsi awal (spesifikasi mesin) bergeser ke fakta nyata (visibilitas status pemakaian).</td>
+<td style="text-align: right;">4</td>
+<td>Asumsi awal (spesifikasi server) gugur dan berubah menjadi <em>shared problem statement</em> bebas bias solusi</td>
 </tr>
 <tr class="odd">
 <td><strong>Repertoire, Language &amp; AI</strong></td>
-<td style="text-align: right;">3</td>
-<td>Mengajukan pertanyaan terbuka, konfirmasi parafrasa, serta menyaring bias solusi AI.</td>
+<td style="text-align: right;">4</td>
+<td>Pertanyaan berbasis insiden, parafrasa, koreksi <em>leading question</em> observer, dan klasifikasi AI lokal</td>
 </tr>
 <tr class="even">
 <td><strong>Response &amp; Adaptation</strong></td>
-<td style="text-align: right;">3</td>
-<td>Menggugurkan proposal belanja server baru setelah mendengar respons nyata narasumber.</td>
+<td style="text-align: right;">4</td>
+<td>Menggugurkan proposal belanja server serta menerima koreksi istilah Tristan (<em>“reservasi”</em> → <em>“sinyal status”</em>)</td>
 </tr>
 <tr class="odd">
 <td><strong>Agreement, Action &amp; Relationship</strong></td>
-<td style="text-align: right;">4</td>
-<td><em>Shared problem statement</em> dirumuskan bersama dan dikonfirmasi langsung oleh mitra wawancara.</td>
+<td style="text-align: right;">2</td>
+<td><em>Shared problem statement</em> dikonfirmasi Tristan, namun validasi masih <code>n = 1</code> dan belum diverifikasi ke log aktual</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total: 16/20 — Kompeten.</strong> (Belum mencapai nilai maksimal 20 karena temuan ini baru berbasis satu sesi wawancara mendalam dan memerlukan verifikasi silang pada skala tim yang lebih besar).</p>
+<p><strong>Total: 18/20 — Lanjut.</strong> <em>(Disimpan di 18/20 secara jujur karena validasi lintas anggota tim dan log CI/CD aktual masih menjadi langkah lanjutan).</em></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
