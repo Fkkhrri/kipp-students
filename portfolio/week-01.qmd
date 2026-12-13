@@ -24,7 +24,7 @@ Dokumen ini disusun untuk memenuhi lembar kerja refleksi dan pemetaan peran komu
 
 ## Episode yang dianalisis
 
-**Konteks:** Menjelang *milestone* penyerahan modul sistem, berkas API dan skema basis data milik “Banu” belum diunggah padahal tenggat kesepakatan sudah lewat satu hari. Reaksi awal saya adalah menganggap Farrel menyepelekan tanggung jawab tim (*story*). Faktanya baru satu: repositori Git belum menerima *commit* berkas tersebut (*fact*).
+**Konteks:** Menjelang *milestone* penyerahan modul sistem, berkas API dan skema basis data milik “Banu” belum diunggah padahal tenggat kesepakatan sudah lewat satu hari. Reaksi awal saya adalah menganggap Banu menyepelekan tanggung jawab tim (*story*). Faktanya baru satu: repositori Git belum menerima *commit* berkas tersebut (*fact*).
 
 **Objective:** Mendapatkan kepastian status kode dan menyusun langkah penyesuaian jadwal integrasi tanpa merusak rasa saling percaya di dalam tim.
 
@@ -34,11 +34,13 @@ Dokumen ini disusun untuk memenuhi lembar kerja refleksi dan pemetaan peran komu
 > **Banu:** “Iya, skema dasarnya sudah selesai, tinggal mastiin respons rutenya valid.”  
 > **Saya:** “Kita punya dua opsi: kita *push* dulu skemanya siang ini agar tim frontend bisa bekerja dengan *mock*, lalu kita selesaikan konfigurasi lokal bersama sore nanti. Opsi mana yang memungkinkan?”
 
-Respons Banu menggeser *repertoire* saya dari dorongan mendesak kepatuhan (*demanding*) menjadi pemecahan masalah teknis secara kolaboratif (*problem-solving*). Kesepakatan akhir: Farrel mengunggah skema mentah sebelum pukul 13.00, dan kami menjadwalkan sesi bersama selama 30 menit pada pukul 16.00 untuk menyelesaikan konfigurasi pengujian.
+Respons Banu menggeser *repertoire* saya dari dorongan mendesak kepatuhan (*demanding*) menjadi pemecahan masalah teknis secara kolaboratif (*problem-solving*). Kesepakatan akhir: Banu mengunggah skema mentah sebelum pukul 13.00, dan kami menjadwalkan sesi bersama selama 30 menit pada pukul 16.00 untuk menyelesaikan konfigurasi pengujian.
 
 ## Perubahan language
 
 Sebagai **teman santai**, saya mungkin hanya berujar, “Santai saja, nanti kalau sempat baru dikerjakan.” Namun sebagai **koordinator teknis**, saya memilih kalimat, “Tim membutuhkan struktur skema sebelum pengujian antarmuka; opsi mana yang realistis agar integrasi tidak terhenti?” Nilai kepedulian pada rekan tetap terjaga, namun batas tanggung jawab dan orientasi tindakan disesuaikan dengan konteks kerja tim.
+
+**Catatan batas peran & relasi kuasa:** Posisi sebagai koordinator teknis tetap membawa relasi kuasa implisit menjelang tenggat, sehingga jika saya langsung menawarkan dua opsi tanpa memberi jeda, Banu bisa merasa terdorong menyetujui opsi saya demi menghindari konflik. Prinsip pemisahan *fact vs story* bekerja optimal pada rekan setara yang kooperatif, tetapi bila terjadi keterlambatan berulang tanpa itikad komunikasi, pendekatan kolaboratif perlu dikombinasikan dengan eskalasi kesepakatan tertulis yang tegas.
 
 ## Evidence, AI, dan feedback
 

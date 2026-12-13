@@ -53,6 +53,7 @@ Saat peninjauan akhir, Koordinator Helpdesk mengoreksi nomor meja layanan khusus
 - **Batas Otoritas:** AI tidak diberi kewenangan untuk memutuskan kelayakan hak pilih/registrasi maupun menjawab sengketa data anggota.
 - **Alasan Tidak Menggunakan Lebih Banyak AI:** Saya memutuskan **tidak membangun chatbot AI generatif otomatis** untuk menjawab peserta secara langsung karena skala pertanyaan selama 3 jam acara masih dapat ditangani oleh FAQ statis + 2 petugas meja bantuan, serta kasus pengecualian (data pusat belum sinkron) memerlukan pemeriksaan empatik dan otoritas manusia secara langsung.
 - **Evidence:** Tersimpan berkas log *prompt*, keluaran mentah AI, tabel *change log* revisi manusia, dan persetujuan publikasi dari Koordinator Helpdesk.
+- **Batas audit manusia (*automation bias*) & perbandingan konteks:** Pemeriksaan manual tetap memiliki risiko *automation bias*—kelancaran bahasa AI dapat membuat peninjau melewatkan detail kecil (seperti koreksi nomor Meja B → Meja C yang baru tertangkap oleh Koordinator Helpdesk). Strategi **FAQ statis + eskalasi manusia** paling tepat untuk acara berdurasi pendek dengan volume pertanyaan terbatas (15–60 pertanyaan) dan risiko salah jawab tinggi; sebaliknya, pada layanan informasi berskala ribuan permintaan serentak yang berulang murni (*low-stakes*), *routing* semi-otomatis berbasis aturan terverifikasi dapat dipertimbangkan selama jalur eskalasi manusia tetap terbuka.
 
 ## Self-assessment
 

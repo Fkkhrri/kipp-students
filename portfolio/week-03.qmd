@@ -2,23 +2,53 @@
 title: "Relationship Conversation"
 week: 3
 status: "Selesai"
-self_score: "16/20"
+self_score: "18/20"
 assessor_score: "—"
-description: "Evidence listening, boundary, request, atau repair."
+description: "Mendengarkan tanpa memperbaiki (listening without fixing), O-F-N-R, boundary, request, dan repair."
 categories: [Fondasi, Relationship]
 ---
 
 ::: {.callout-note title="Identitas Mahasiswa"}
 Nama: **Fakhri Athallah Dwi Andeo**  
-Fokus: Penerapan *active listening*, perumusan batasan (*boundary*), penyampaian permintaan (*request*), serta pemulihan hubungan (*repair*) dalam dinamika kerja sama rekan sebaya.
+Fokus: Penerapan prinsip **mendengarkan tanpa memperbaiki (*listening without fixing*)**, kerangka O-F-N-R, perumusan batasan (*boundary*), permintaan (*request*), dan pemulihan relasi (*repair*).
 :::
 
 ## Konteks dan relationship state
 
-Selama dua minggu pengerjaan proyek, rekan satu tim saya, “Izar”, memiliki kebiasaan mengirim pesan koordinasi teknis mendesak dan panggilan suara via Discord setelah pukul 23.00. Saya merasa tertekan dan cemas setiap mendengar notifikasi ponsel menjelang tidur, lalu merespons secara pasif-agresif dengan hanya membalas singkat atau mendiamkan pesan hingga siang keesokan harinya.
+Selama dua minggu pengerjaan proyek, rekan satu tim sekaligus sahabat saya, “Izar”, memiliki kebiasaan mengirim pesan koordinasi teknis mendesak dan panggilan suara via Discord setelah pukul 23.00. Saya merasa tertekan dan cemas setiap mendengar notifikasi ponsel menjelang tidur, lalu merespons secara pasif-agresif dengan hanya membalas singkat atau mendiamkan pesan hingga siang keesokan harinya.
 
-**State sebelum percakapan:** Hubungan pertemanan dan profesionalitas kerja mulai merenggang. Muncul keengganan untuk membuka kanal obrolan proyek, dengan tingkat ketegangan subjektif berada pada angka 7/10.  
-**Objective:** Mengomunikasikan kebutuhan waktu istirahat secara asertif, menyepakati kanal komunikasi asinkron, dan menetapkan batas waktu interaksi langsung tanpa memutus ritme produktivitas Izar.
+**State sebelum percakapan:** Hubungan pertemanan dan kerja sama mulai merenggang. Muncul keengganan membuka kanal obrolan proyek, dengan tingkat ketegangan subjektif pada angka 7/10.  
+**Objective:** Memahami pengalaman dan maksud Izar terlebih dahulu tanpa menyudutkan atau langsung memaksakan aturan sepihak, lalu mengomunikasikan kebutuhan waktu istirahat secara asertif dan menyepakati alur asinkron yang adil.
+
+---
+
+## Analisis prinsip: mendengarkan tanpa memperbaiki (*listening without fixing*)
+
+### 1. Ketepatan konsep: 3 tingkat *listening*, *understanding* vs *agreement*, *validation* vs *approval*, dan O-F-N-R
+
+Dalam relasi dekat (keluarga dan sahabat), masalah sering memburuk bukan karena niat buruk, melainkan karena refleks **langsung memberi solusi atau menghakimi (*fixing*)** sebelum lawan bicara merasa dipahami. Hubungan dan batas antar-konsepnya adalah:
+
+- **Tiga Tingkat *Listening*:**
+  1. *Tingkat 1 (Kata literal):* hanya menangkap teks permukaan (*"kirim pesan jam 23.00"*).
+  2. *Tingkat 2 (Makna/isi):* menangkap maksud informasional (*"Izar ingin mencatat progres proyek"*).
+  3. *Tingkat 3 (Person — pengalaman & kebutuhan):* menangkap ritme, ketakutan, dan kebutuhan manusia di balik perilaku (*"Izar baru punya ruang fokus malam hari dan cemas idenya hilang di pagi hari"*).
+- ***Understanding* vs *Agreement* dan *Validation* vs *Approval*:** Memahami (*understanding*) dan mengakui validitas pengalaman lawan bicara (*validation*, mis. mengakui bahwa malam hari memang jam fokus Izar) **tidak berarti** menyetujui seluruh perilakunya (*approval*) atau mengorbankan batas diri sendiri (*agreement*). Batas ini penting agar sikap empatik tidak berubah menjadi pembiaran (*people-pleasing*).
+- **O-F-N-R (*Observation – Feeling – Need – Request*) & *Repair*:**
+  - *Observation:* fakta netral tanpa label moral (*"tiga hari berturut-turut menghubungi di atas jam 23.00"*, bukan *"kamu egois"*).
+  - *Feeling & Need:* menamai dampak pada diri sendiri (*sulit beristirahat, butuh waktu tenang*) tanpa menyerang karakter lawan bicara.
+  - *Request & Boundary:* batas perilaku yang konkret (*mode senyap 22.30*) + permintaan yang dapat dinegosiasikan (kanal asinkron), diikuti *repair* yang bertanggung jawab (mengakui dampak sikap pasif-agresif diri sendiri tanpa membela motif).
+
+### 2. Cara kerja prinsip, kondisi berlaku, dan pengecualian
+
+**Bagaimana dan mengapa prinsip bekerja:** Menahan dorongan "memperbaiki" atau menyalahkan di awal percakapan menurunkan respons defensif (*threat response*) lawan bicara. Saat saya memparafrasakan motif Izar pada giliran ke-3, Izar merasa dipahami sehingga tidak perlu membela diri—malah secara sukarela menawarkan solusi tambahan (*"taruh di issue board tanpa mention mendesak"*).
+
+**Kondisi berlaku:** Prinsip *listening without fixing* bekerja optimal pada relasi yang saling peduli, ketika emosi sedang mengendap, atau ketika akar masalah belum terverifikasi karena kedua pihak masih terjebak asumsi sepihak.
+
+**Pengecualian (kapan "mendengarkan tanpa memperbaiki" gagal atau tidak cukup) dan konsekuensinya:**
+
+1. **Kondisi darurat keselamatan / risiko mendesak:** Jika sahabat atau anggota keluarga berada dalam bahaya fisik, krisis medis, atau situasi mendesak (mis. *production system down* kritis yang mengancam tenggat bersama), hanya mendengarkan tanpa intervensi konkret berkonsekuensi memperburuk kerugian nyata.
+2. **Pelanggaran batas (*boundary*) berulang yang merugikan:** Jika lawan bicara terus mengabaikan batas yang sudah disepakati meski sudah didengarkan, sikap hanya mendengarkan tanpa penegasan konsekuensi akan melanggengkan relasi tidak sehat (*enabling*).
+3. **Permintaan eksplisit atas bantuan/keputusan:** Apabila lawan bicara secara sadar menyatakan *"aku butuh saran konkret atau keputusan sekarang"*, terus menahan masukan justru terasa dingin dan tidak membantu.
 
 ---
 
@@ -37,20 +67,31 @@ Selama dua minggu pengerjaan proyek, rekan satu tim saya, “Izar”, memiliki k
 
 ## Analisis listening, boundary, dan repair
 
-- **Listening & Paraphrase:** Saya mengawali dialog dengan observasi konkret tanpa tuduhan moral (“tiga hari berturut-turut di atas jam 23.00”, bukan “kamu egois”). Parafrasa saya mengklarifikasi bahwa Izar adalah seorang *night owl* yang berfokus mendokumentasikan ide, bukan berniat mengganggu waktu tidur rekan.
-- **Boundary & Request:** Batasan (*boundary*) dinyatakan tegas: ponsel masuk mode senyap setelah pukul 22.30. Permintaan (*request*) dialihkan menjadi skema kerja asinkron yang adil Izar bebas bekerja di malam hari, namun respons interaktif baru diberikan pada pagi hari.
-- **Repair:** Pada akhir sesi, saya melakukan *repair* atas sikap pasif-agresif sebelumnya:  
+- **Listening Tingkat 3 & Paraphrase:** Saya memulai dengan *Observation–Feeling* tanpa tuduhan moral (*"tiga hari berturut-turut di atas jam 23.00"*). Sebelum menawarkan solusi, saya memparafrasakan pengalaman Izar terlebih dahulu sehingga terkonfirmasi bahwa motifnya adalah mencatat ide (*night owl*), bukan menuntut balasan instan.
+- **Boundary & Request (tanpa *approval* sepihak):** Saya memvalidasi jam fokus Izar (*validation*), sambil tetap tegas menyatakan batas (*boundary*: ponsel mode senyap pukul 22.30) dan permintaan asinkron (*request*: obrolan langsung maksimal 22.00, balasan mulai 08.00).
+- **Repair yang bertanggung jawab:** Pada akhir sesi, saya mengakui dampak perilaku pasif-agresif saya sendiri tanpa memaksa Izar langsung memaafkan:  
   > *“Aku juga minta maaf karena dua hari lalu sempat membalas sangat singkat dan terkesan dingin di grup. Seharusnya aku menyampaikan kebutuhan istirahatku lebih awal secara langsung.”*  
   Izar menerima permintaan maaf tersebut dengan santai, mencairkan ketegangan yang sempat mengendap.
 
 ---
 
-## Relationship outcome dan evidence
+## Analisis konteks: perbandingan 2 alternatif strategi pada relasi berbeda
 
-- **Evidence konkret:** Ringkasan tertulis alur kerja yang disematkan (*pinned message*) pada grup koordinasi proyek mengenai aturan *quiet hours* (pukul 22.30–07.30).
-- **Hasil evaluasi relasi:** Ketegangan subjektif turun dari 7/10 menjadi 2/10. Tidak ada lagi rasa was-was saat membuka aplikasi pesan di malam hari.
-- **Tindak lanjut 7 hari:** Izar tetap membagikan pembaruan modul pada pukul 00.30 via teks, dan saya membalasnya secara runut pada pukul 08.15 pagi hari tanpa ada friksi atau perasaan bersalah.
-- **Etika dan privasi:** Dialog di atas menyangkut ranah interpersonal. Seluruh ringkasan refleksi ditulis langsung secara mandiri tanpa memasukkan transkrip mentah atau identitas personal ke platform AI pihak ketiga.
+| Dimensi Konteks | Konteks A: Keluarga / Sahabat Curhat Emosional *(non-operasional)* | Konteks B: Sahabat sekaligus Rekan Proyek (`Izar`, *kasus ini*) |
+|---|---|---|
+| **Orang, Tujuan, & Kendala** | Lawan bicara sedang lelah/terluka secara emosional; tujuannya merasa didengar dan aman, bukan menyelesaikan kontrak kerja. | Relasi persahabatan sekaligus ketergantungan tenggat tugas; ada benturan kebutuhan konkret (jam fokus malam vs jam istirahat). |
+| **Strategi 1: *Pure Listening Without Fixing*** *(tepat di Konteks A)* | Fokus penuh pada *listening* tingkat 3, parafrasa emosi, validasi pengalaman, dan pertanyaan *"kamu lagi butuh didengarkan dulu atau butuh cari opsi bareng?"* tanpa menyodorkan solusi dini. | **Tidak cukup bila berhenti di sini pada Konteks B:** tanpa *boundary* dan *request* operasional, kebingungan jam respons akan terulang dan ketegangan pasif-agresif muncul lagi. |
+| **Strategi 2: *Listening & Validation* → Transisi ke O-F-N-R & *Boundary*** *(tepat di Konteks B)* | **Gagal di Konteks A** jika diterapkan terlalu cepat: langsung menetapkan aturan atau solusi saat anggota keluarga sedang curhat terasa mekanis, dingin, dan memutus kedekatan. | Tepat di Konteks B karena *listening* tingkat 3 membuka motif asli Izar lebih dulu, sehingga batas *quiet hours* yang dirumuskan setelahnya bersifat adil bagi kedua ritme kerja. |
+
+---
+
+## Relationship outcome, kekuatan bukti, dan batas asumsi
+
+- **Evidence konkret:** Ringkasan tertulis alur kerja yang disematkan (*pinned message*) pada grup koordinasi proyek mengenai aturan *quiet hours* (pukul 22.30–07.30), serta pengamatan tindak lanjut selama 7 hari (Izar mengirim pembaruan pukul 00.30 via teks tanpa *mention*, saya membalas runut pukul 08.15 tanpa friksi).
+- **Penimbangan kekuatan bukti & ketidakpastian:**
+  1. Penurunan ketegangan dari `7/10` menjadi `2/10` merupakan ***self-report* subjektif dari satu pihak** (saya sendiri); belum ada pengukuran terstruktur mengenai apakah Izar benar-benar merasa leluasa 100% atau diam-diam menahan diri saat menemui kendala malam hari.
+  2. Tindak lanjut 7 hari berjalan pada **minggu operasional normal**. Masih terdapat ketidakpastian ketahanan kesepakatan ini apabila muncul **kondisi darurat proyek** (mis. *bug* kritis atau *server down* menjelang *deadline* pukul 00.30) karena protokol eskalasi darurat di luar *quiet hours* belum disepakati dalam percakapan tersebut.
+- **Etika dan privasi:** Dialog menyangkut ranah interpersonal. Seluruh ringkasan refleksi ditulis mandiri tanpa memasukkan transkrip mentah atau identitas personal ke platform AI pihak ketiga.
 
 ---
 
@@ -58,13 +99,13 @@ Selama dua minggu pengerjaan proyek, rekan satu tim saya, “Izar”, memiliki k
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| **Person & Character** | 3 | Mengakui perbedaan ritme kerja pribadi lawan bicara tanpa stereotip negatif |
-| **Objective & State** | 3 | Mengubah ketegangan (7/10) menjadi kejelasan batas kerja (2/10) secara terukur |
-| **Repertoire, Language & AI** | 3 | Menggunakan *observation*, *paraphrasing*, *boundary statement*, dan *repair* |
-| **Response & Adaptation** | 3 | Mengakomodasi kebutuhan dokumentasi malam Rendy lewat kesepakatan komunikasi asinkron |
-| **Agreement, Action & Relationship** | 4 | Batasan jam, kanal pencatatan alternatif, dan perbaikan sikap dinyatakan secara eksplisit |
+| **Person & Character** | 4 | Membedakan motif *night owl* Izar dari niat mengganggu serta membandingkan konteks sahabat vs rekan kerja |
+| **Objective & State** | 4 | Mengubah ketegangan (7/10 → 2/10) dan mengurai hubungan *understanding*, *validation*, dan *boundary* |
+| **Repertoire, Language & AI** | 4 | Menggunakan *observation*, *paraphrasing* tingkat 3, O-F-N-R, *repair*, dan menjaga privasi tanpa AI eksternal |
+| **Response & Adaptation** | 3 | Mengakomodasi kebutuhan dokumentasi malam **Izar** lewat kesepakatan asinkron; protokol darurat masih perlu ditambah |
+| **Agreement, Action & Relationship** | 3 | *Pinned message* & bukti 7 hari ada; evaluasi baru berbasis *self-report* sepihak dan belum teruji pada kondisi krisis |
 
-**Total: 16/20 — Kompeten.** (Belum mencapai skor sempurna 20 karena belum menganalisis skenario mitigasi darurat jika terdapat sistem *down* yang memang memerlukan penanganan mendesak di luar jam kerja normal).
+**Total: 18/20 — Lanjut.** *(Belum 20/20 karena belum menyepakati protokol pengecualian darurat bila terjadi insiden sistem di luar jam kerja normal).*
 
 ::: assessor-only
 ### Assessment dosen

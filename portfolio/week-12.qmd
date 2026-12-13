@@ -69,6 +69,12 @@ Dalam sesi *round-robin* (giliran bicara merata per kelompok), seorang perwakila
 
 AI hanya digunakan setelah musyawarah untuk memeriksa apakah draf ringkasan notulensi telah memuat seluruh catatan keberatan (*dissent*) dari perwakilan BPH secara akurat. Transkrip percakapan dan identitas personal anggota tidak diunggah ke AI.
 
+## Batas musyawarah deliberatif, ketimpangan kuasa, dan perbandingan konteks
+
+- **Musyawarah deliberatif vs voting mayoritas vs konsensus semu (*false consensus*):** *Voting* cepat di awal hanya menghitung preferensi mentah tanpa menguji alasan dan membungkam minoritas (seperti anggota baru yang minim akses Wi-Fi). *Konsensus semu* terjadi ketika perbedaan ditekan agar tampak "setuju semua" padahal keberatan BPH soal kunci pintu belum diatasi. Sebaliknya, **deliberasi** menghasilkan *sufficient agreement* (16/19 setuju, 2 abstain, 1 *dissent* tercatat resmi) setelah pertukaran fakta dan nilai lintas kelompok.
+- **Mitigasi ketimpangan kuasa & pengecualian:** Mekanisme *round-robin*, *safeguard no public shaming*, dan pencatatan *dissent* menekan ketimpangan kuasa antara BPH/senior dan anggota baru. Namun, deliberasi **memiliki pengecualian (gagal/tidak tepat)** pada situasi darurat keselamatan gedung yang menuntut keputusan hitungan menit atau ketika ada pihak beritikad buruk yang sengaja mengulur forum (*filibustering*).
+- **Perbandingan 2 konteks komunitas & batas bukti:** Pada **komunitas homogen kampus** (tujuan belajar bersama, struktur BPH jelas), zonasi + piket sukarela 14 hari efektif karena norma timbal balik mudah dipantau. Pada **komunitas publik majemuk** dengan konflik nilai/ekonomi tajam dan tidak ada pengelola tunggal, strategi ini perlu diganti dengan mediasi pihak ketiga netral dan sanksi kelembagaan yang lebih formal. Secara bukti, kepatuhan 13/14 hari dan penurunan keluhan (3 → 1) merupakan sinyal awal skala kecil—1 hari yang luput justru membuktikan kekhawatiran *dissent* BPH tetap relevan dan belum dapat digeneralisasi untuk operasional jangka panjang tanpa evaluasi rutin.
+
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
