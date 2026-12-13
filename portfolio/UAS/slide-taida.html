@@ -313,15 +313,15 @@ Fakhri Athallah Dwi Andeo (18225029) · Tim 07
 <li>Tidak melarang AI—justru memaksa AI menjelaskan asumsi pembersihannya sebelum kode dijalankan.</li>
 </ul>
 </div><div class="column" style="width:50%;">
-<h3 id="desire-bukti-nilai-tambah">Desire (<em>Bukti Nilai Tambah</em>)</h3>
+<h3 id="desire-nilai-terbukti-trade-off">Desire (<em>Nilai Terbukti &amp; Trade-off</em>)</h3>
 <ul>
-<li><strong>Transparan:</strong> Potensi kesalahan AI dicatat dan diaudit secara <em>human-in-the-loop</em>.</li>
-<li><strong>Teruji lintas-tim:</strong> Konsisten saat dijalankan ulang oleh penguji Tim 08 (<code>150 → 142</code> baris).</li>
-<li><strong>Kredibel:</strong> Hasil analisis siap dipertanggungjawabkan ke dosen &amp; juri.</li>
+<li><strong>Nilai nyata:</strong> Audit <code>150 → 142</code> baris unik, <em>sanity check</em> <strong>6 <code>assert</code></strong>, prompt <code>P-C02</code>, &amp; batas <strong>asosiasi non-kausal</strong> (<code>r = 0.727</code>).</li>
+<li><strong>Teruji lintas-tim:</strong> Konsisten saat diverifikasi ulang oleh Tim 08 (<em>Approved</em> PR <code>#16</code>).</li>
+<li><strong>Trade-off jujur:</strong> Dampak kecepatan <strong>belum diukur secara empiris</strong>—ada tambahan waktu verifikasi di awal, sepadan untuk mencegah <em>silent error</em> &amp; <em>rework</em>.</li>
 </ul>
 </div></div>
 <aside class="notes">
-<p>Interest dibangun lewat struktur PUDAL yang praktis; Desire dikuatkan dengan bukti nyata bahwa pendekatan human-in-the-loop menjaga kredibilitas tanpa memperlambat kerja.</p>
+<p>Interest dibangun lewat struktur PUDAL yang praktis; Desire disampaikan secara proporsional: kami nyatakan jujur dampak kecepatan belum diukur secara empiris dan memang ada trade-off waktu verifikasi awal di depan, tetapi sepadan untuk mencegah kegagalan analisis senyap berkat audit 150 menjadi 142 baris unik, 6 assert, prompt P-C02, dan batas klaim non-kausal (r = 0.727).</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -342,20 +342,24 @@ Fakhri Athallah Dwi Andeo (18225029) · Tim 07
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Ajakan Tindakan Konkret pada Dataset Berikutnya</strong></p>
+<p><strong>Pemicu &amp; Durasi: ±10–15 Menit Tepat Setelah <code>read_csv()</code> (Sebelum Statistik/Model)</strong></p>
 </div>
 <div class="callout-content">
-<p>Terapkan <strong>3 langkah wajib</strong> sebelum menjalankan statistik atau melatih model:</p>
+<p>Jalankan <strong>3 pemeriksaan awal</strong> pada dataset mentah Anda <em>(alur belajar penuh Learning Path <code>04-coding-data</code>: <code>±4–4,5 jam</code>)</em>:</p>
 </div>
 </div>
 </div>
 <ol type="1">
-<li><strong>Sanity Check 3 Lapis:</strong> Periksa jumlah baris, duplikasi, <em>missing values</em>, dan anomali format.</li>
-<li><strong>Gunakan Kerangka Prompt <code>P-C02</code>:</strong> Minta AI memaparkan asumsi kolom &amp; dampak penghapusan data (<code>04-03-02-p-c02.qmd</code>).</li>
-<li><strong>Verifikasi Manual Sebelum–Sesudah:</strong> Cocokkan selisih baris (mis. <code>150 → 142</code>) dan verifikasi ulang metrik statistik.</li>
+<li><strong>Sanity Check 3 Lapis (<code>~3–5 mnt</code>):</strong> Cek jumlah baris, duplikasi kunci, <em>missing values</em>, &amp; anomali format/rentang.</li>
+<li><strong>Audit dengan Prompt <code>P-C02</code> (<code>~4–5 mnt</code>):</strong> Minta AI memaparkan asumsi pembersihan &amp; cek potensi klaim kausal (<code>04-03-02-p-c02.qmd</code>).</li>
+<li><strong>Verifikasi Manual + <code>assert</code> (<code>~3–5 mnt</code>):</strong> Cocokkan selisih baris (<code>150 → 142</code>), uji <code>assert</code>, &amp; simpan log metrik akhir.</li>
 </ol>
+<ul>
+<li><strong>Output yang dapat diperiksa:</strong> Log <code>[PASS]</code> <code>assert</code> + tabel sebelum–sesudah + catatan batas non-kausal.</li>
+<li><strong>Jalur respons &amp; umpan balik:</strong> Catat hasil uji lewat <strong>Checklist Verifikasi <code>04.04.01</code></strong> atau buka <strong>GitHub Issue / komentar <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a></strong>.</li>
+</ul>
 <aside class="notes">
-<p>Tutup bagian TAIDA dengan ajakan aksi yang sangat spesifik dan berfriksi rendah agar audiens bisa langsung mempraktikkannya di notebook Python mereka hari ini juga.</p>
+<p>Tutup bagian TAIDA dengan aksi yang terukur: pemicunya jelas (tepat setelah memuat CSV mentah sebelum analisis), estimasi 10–15 menit untuk 3 pemeriksaan awal, output yang bisa diperiksa rekan (log assert, tabel selisih baris, catatan batas non-kausal), serta jalur umpan balik lewat Issue/komentar PR #16 atau checklist 04.04.01.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;

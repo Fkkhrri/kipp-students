@@ -350,14 +350,14 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><strong>Desire</strong></td>
-<td>Membangun keyakinan bahwa audit <em>human-in-the-loop</em> meningkatkan kredibilitas tanpa menghambat kerja.</td>
-<td>Potensi kesalahan AI terdokumentasi terbuka; alur telah diuji lintas-tim, <em>approved</em> dua reviewer Tim 08, dan <em>merged</em> ke <code>main</code>.</td>
+<td>Membangun keyakinan proporsional bahwa audit <em>human-in-the-loop</em> sepadan sebagai <em>trade-off</em> waktu verifikasi awal untuk mencegah <em>silent error</em>.</td>
+<td>Dampak kecepatan belum diukur secara empiris, tetapi audit <code>150 → 142</code> baris, 6 <code>assert</code>, <code>P-C02</code>, &amp; batas non-kausal (<code>r = 0.727</code>) telah <em>approved</em> dua reviewer Tim 08 dan <em>merged</em> ke <code>main</code>.</td>
 <td>Bukti <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a> &amp; hasil <code>check_artifacts.py</code> PASS.</td>
 </tr>
 <tr class="odd">
 <td><strong>Action</strong></td>
 <td>Mendorong adopsi langsung pada proyek data berikutnya.</td>
-<td>Jalankan <em>sanity check</em> 3 lapis, pasang validasi <code>assert</code>, dan gunakan kerangka <code>P-C02</code> sebelum menyimpulkan statistik.</td>
+<td>Tepat setelah <code>read_csv()</code>, luangkan <code>±10–15 menit</code> untuk <em>sanity check</em> 3 lapis, audit <code>P-C02</code>, &amp; verifikasi <code>assert</code>, lalu laporkan via checklist <code>04.04.01</code> atau Issue/PR <code>#16</code>.</td>
 <td>Akses langsung ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>, <a href="../../portfolio/UAS/paper-taida.html">paper-taida.qmd</a>, dan <a href="../../portfolio/UAS/slide-taida.html">slide-taida.qmd</a>.</td>
 </tr>
 </tbody>
