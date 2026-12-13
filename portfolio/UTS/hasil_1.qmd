@@ -2,6 +2,7 @@
 title: "Laporan UTS KIPP 2026 — Versi 2.0"
 subtitle: "Sesi 1 — Kasus 1: Memimpin Diri dan Terus Belajar"
 author: "Fakhri Athallah Dwi Andeo"
+date: 2026-10-14
 lang: id
 format:
   html:
@@ -13,166 +14,251 @@ execute:
 # A) Identitas
 
 | Elemen | Keterangan |
-|------------------------------------|------------------------------------|
+|---|---|
 | Nama mahasiswa | Fakhri Athallah Dwi Andeo |
 | NIM | 18225029 |
 | Kelas dan tanggal | K-01; 14 Oktober 2026 |
 | Nomor/judul kasus | Sesi 1; Kasus 1: Memimpin Diri dan Terus Belajar |
-| Nama dan ID target | Diri mahasiswa; pembanding Dimas (K1-04) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Nama dan ID target | Target utama: diri mahasiswa; tokoh pembanding: Dimas (K1-04) |
+| Sumber penugasan | `kasus_1_18225029.zip` (`PENUGASAN.md`, `profil_komunikan.md`) |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks |
-| Kasus nyata/fiktif | Konteks nyata pengembangan diri mahasiswa; skenario tokoh pembanding fiktif |
-| Kelengkapan transkrip | Lengkap (seluruh rangkaian identifikasi, dialog diri, pembanding, uji ulang, hingga refleksi) |
-| Nama laporan menurut paket | hasil_1_18225029.qmd |
-| Konfirmasi identitas/ringkasan | Terkonfirmasi pada sesi UTS |
+| Kasus nyata/fiktif | Konteks nyata pengembangan diri mahasiswa; skenario tokoh pembanding Dimas (K1-04) fiktif |
+| Kelengkapan transkrip | Lengkap (identifikasi, rencana, dialog diri, simulasi tokoh pembanding, evaluasi sementara, uji ulang, refleksi, dan konfirmasi formal) |
+| Nama laporan menurut paket | `hasil_1_18225029.qmd` |
+| Konfirmasi identitas/ringkasan | Terkonfirmasi pada [U001](#u001) dan konfirmasi akhir pada [U009](#u009) (konfirmasi bukan verifikasi identitas formal) |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Brief Kasus 1 berfokus pada memilih satu kemampuan yang ingin dikembangkan guna mendukung perkuliahan, kerja, dan kehidupan nyata, serta memeriksa mekanisme memimpin diri (*self-leadership*) saat berhadapan dengan hambatan belajar. Kemampuan yang dipilih adalah **komunikasi publik (*public speaking*) dan penyampaian gagasan teknis**.
+Kasus 1 berfokus pada kemampuan memimpin diri (*self-leadership*) untuk mengembangkan satu keterampilan nyata yang mendukung kuliah, kerja tim, dan kehidupan sehari-hari. Keterampilan sasaran yang dipilih adalah **komunikasi publik (*public speaking*) dan penyampaian gagasan teknis secara terstruktur**. Diri mahasiswa menjadi target utama pengembangan, sedangkan Dimas (K1-04) berperan sebagai tokoh pembanding yang skeptis terhadap latihan tanpa bukti dan menuntut efisiensi waktu.
 
-Tujuan tindakan: 1. Mengidentifikasi pemicu internal respon reaktif (*panik, blank, dan kekhawatiran penilaian negatif*). 2. Membangun dialog internal yang rasional dan memfasilitasi transisi dari mode reaktif menuju mode responsif-apresiatif. 3. Menguji kelenturan komunikasi saat berhadapan dengan rekan bertipe analitis-kritis (Dimas, K1-04) yang menuntut kejelasan metrik dan efisiensi waktu. 4. Menetapkan parameter latihan mandiri yang terukur dan realistis.
+**Pengelolaan tujuan yang saling bertentangan:**
+1. Menyeimbangkan keinginan menyampaikan materi teknis secara presisi dan tenang dengan kecenderungan panik atau terburu-buru saat merasa dievaluasi audiens.
+2. Menyeimbangkan kebutuhan mahasiswa untuk melatih artikulasi bersama rekan dengan kebutuhan Dimas menjaga fokus kerja, otonomi, dan batas waktu tanpa sesi yang terasa sia-sia.
 
-Indikator keberhasilan: - Mahasiswa mampu merumuskan pesan penenang diri berbasis data dan reframing kognitif. - Mahasiswa mampu menyajikan rancangan eksperimen latihan yang terikat batasan waktu (*time-boxed*), memiliki indikator terukur, serta menghargai otonomi rekan pembanding. - Tercapainya kesepakatan uji coba terukur tanpa manipulasi relasional.
+**Tujuan tindakan dan indikator operasional:**
+- **Tujuan 1 (Regulasi diri):** Merumuskan kalimat dialog internal berbasis fakta dan *reframing* tanpa klaim keberhasilan mutlak sebelum berbicara ([U002](#u002)). *Indikator:* pikiran otomatis negatif teridentifikasi beserta satu kalimat pengarah fokus yang realistis.
+- **Tujuan 2 (Validasi dan keselarasan dengan pembanding):** Menggali pengalaman dan kendala Dimas sebelum menawarkan bentuk latihan, lalu mengoreksi dugaan awal berdasarkan respons aktualnya ([U003](#u003), [U004](#u004)). *Indikator:* hambatan sikap, kebutuhan ukuran, dan batas waktu Dimas terkonfirmasi sebelum opsi diajukan.
+- **Tujuan 3 (Eksperimen terbatas yang terukur):** Menyepakati format uji coba berbatas waktu (*time-boxed*) dengan PIC, durasi, metrik, jadwal, serta batas berhenti/eskalasi yang menghormati hak menolak atau menunda ([U005](#u005), [U007](#u007)). *Indikator:* kesepakatan tertulis memuat durasi maksimal, jumlah metrik, jadwal *checkpoint*, dan opsi berhenti jika mengganggu pekerjaan kritis.
 
 ## Profil awal komunikator
 
-| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
-|------------------|------------------|------------------|------------------|
-| SWOT subjektif | Kekuatan: penguasaan materi teknis dan analitis. Keterbatasan: rentan panik dan tertekan oleh persepsi audiens. Peluang: forum presentasi akademik dan organisasi. Ancaman: sindrom imposter dan kecemasan performa. | U001, U002 | Laporan diri aktual |
-| Attitude | Menghargai kompetensi dan presisi; memiliki keinginan kuat berkembang meski sempat terhambat rasa malu. | U001, U003 | Laporan diri |
-| Knowledge | Memahami materi yang akan dipresentasikan, namun minim pengetahuan mengenai teknik regulasi fisiologis dan manajemen tempo vokal. | U002 | Terkonfirmasi |
-| Skill | Mampu menyusun slide dan struktur logis; keterampilan artikulasi spontan di bawah tekanan masih terbatas. | U001, U004 | Terkonfirmasi |
-| Preferensi/MBTI jika dilaporkan | INTJ/INTP (kecenderungan Introversion-Thinking yang memproses mendalam secara internal sebelum berucap). | Refleksi diri | Hipotesis kerja |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa Sistem dan Teknologi Informasi; terbiasa dengan lingkungan teknis yang mengutamakan ketepatan fungsional dibanding ekspresi emosional. | Identitas | Faktual |
+| Unsur | Laporan/dugaan awal | Bukti giliran | Kepastian dan batas |
+|---|---|---|---|
+| SWOT subjektif | Kekuatan: penguasaan materi teknis dan struktur logis. Keterbatasan: mudah panik, sulit memilih kata spontan saat gugup. Peluang: forum presentasi kuliah dan diskusi tim. Ancaman: kekhawatiran dinilai tidak kompeten saat salah bicara. | [U001](#u001), [U002](#u002) | Laporan diri aktual; belum terukur di kelas nyata |
+| Attitude | Menghargai presisi dan tanggung jawab; ingin berkembang tetapi sempat terdorong menghindari latihan karena cemas. | [U001](#u001), [U002](#u002) | Laporan diri |
+| Knowledge | Memahami isi materi teknis yang akan dibawakan, namun belum menguasai cara menyusun metrik latihan berbicara yang ringkas dan objektif. | [U001](#u001), [U004](#u004) | Terkonfirmasi |
+| Skill | Mampu menyusun alur logis secara tertulis, tetapi artikulasi lisan spontan di bawah tekanan waktu masih terbatas. | [U001](#u001), [U007](#u007) | Laporan diri dan simulasi teks |
+| Preferensi/MBTI jika dilaporkan | Kecenderungan memproses informasi secara analitis dan internal sebelum berbicara (laporan diri sementara, bukan diagnosis psikometri). | [U001](#u001) | Hipotesis kerja sementara |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa Sistem dan Teknologi Informasi; terbiasa pada lingkungan teknis yang menekankan ketepatan substansi dan efisiensi waktu. | [U001](#u001) | Faktual |
 
 ## Dugaan awal profil target dan rencana
 
+*Catatan:* Dugaan berikut dicatat sebelum pengungkapan profil lengkap pembanding dan tidak diubah setelah mengetahui rincian tokoh. Diri mahasiswa adalah target utama; dugaan awal terhadap Dimas masih bersifat sementara dan harus diuji lewat pertanyaan terbuka.
+
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
-|---------------|---------------|---------------|---------------|---------------|
-| Target | Membangun keselarasan latihan bersama Dimas (K1-04) tanpa membuang waktu. | Diagnosis kebutuhan target akan ukuran terukur dan otonomi. | Pendekatan berbasis data, batasan waktu ketat, dan rubrik evaluasi objektif. | Dimas bersedia mencoba simulasi singkat 10 menit. |
-| Attention | Rendah terhadap latihan publik; fokus hanya pada kebenaran substansi teknis. | Mengaitkan artikulasi dengan efisiensi transfer informasi teknis. | Pertanyaan pengait dampak teknis. | Dimas merespons tanpa penolakan instan. |
-| Interest | Skeptis terhadap konsep 'latihan agar tidak malu'. | Menyodorkan parameter objektif (*filler words*, durasi, kejelasan poin). | Penawaran matriks metrik evaluasi. | Dimas menanyakan format teknis latihan. |
-| Desire | Menolak komitmen jangka panjang yang tidak terbukti dampaknya. | Menghargai otonomi dan menawarkan *pilot test* berisiko rendah. | Penawaran eksperimen berbatas waktu 10 menit. | Dimas menyetujui batasan waktu yang diajukan. |
-| Action | Enggan terlibat tanpa agenda konkret. | Menyepakati peran evaluator timbal balik dengan instrumen tertulis. | Kesepakatan jadwal dan pembagian peran simulasi. | Penjadwalan sesi uji coba mandiri. |
+|---|---|---|---|---|
+| Target | Mengelola kecemasan berbicara diri sendiri sekaligus membangun latihan ringkas yang layak bersama Dimas tanpa memaksakan waktu. | Menggali hambatan pengalaman (A), kebutuhan ukuran peningkatan (K), dan batas eksperimen (S). | Reframing diri, pertanyaan *discovery* terbuka, dan opsi berbatas waktu. | Dimas bersedia mengungkapkan kendalanya dan menimbang format uji coba. |
+| Attention | Diri sendiri cemas saat mulai berbicara; dugaan awal Dimas menganggap latihan berbicara kurang penting dibanding substansi teknis. | Menurunkan defensivitas dengan mengakui keterbatasan waktu dan menghargai fokus teknis. | Pertanyaan terbuka mengenai pengalaman dan sudut pandang Dimas terlebih dahulu. | Dimas menjelaskan alasannya meragukan latihan tanpa memutus percakapan. |
+| Interest | Skeptis terhadap latihan yang hanya berisi nasihat umum tanpa ukuran jelas. | Mengklarifikasi hubungan kejelasan penyampaian dengan keefektifan diskusi teknis serta menanyakan ukuran yang dinilai layak. | Parafrasa fakta, koreksi dugaan awal, dan penyusunan metrik objektif. | Dimas mengonfirmasi parameter evaluasi yang dianggap masuk akal. |
+| Desire | Enggan terikat jadwal panjang atau format yang mengorbankan prioritas kerja. | Menawarkan eksperimen kecil berisiko rendah dengan pembagian peran adil dan hak penuh untuk menunda/menolak. | Proposal eksperimen 10 menit dengan batas berhenti dan peran timbal balik. | Dimas menilai format tersebut proporsional terhadap waktunya. |
+| Action | Belum ada jadwal latihan dan mekanisme pemeriksaan progres. | Menetapkan PIC, jadwal, metrik, *checkpoint*, dan aturan penyesuaian bila muncul kendala mendadak. | Kesepakatan tertulis langkah pertama dan penyesuaian pada uji ulang. | Kesepakatan jadwal dan adaptasi terukur saat waktu menyempit. |
 
 # C) Skrip Percakapan
 
-### U001 - Mahasiswa - Identifikasi & Tujuan Diri
+### AI001 — Fasilitator — Identifikasi dan Eksplorasi Awal {#ai001}
 
-Kemampuan yang ingin saya kembangkan adalah public speaking dan presentasi gagasan teknis. Hambatan utama yang sering muncul adalah rasa panik, kebingungan memilih kata yang tepat secara spontan, dan rasa gugup berlebihan sesaat sebelum berbicara di depan umum.
+Selamat datang pada Sesi 1 (Kasus 1: Memimpin Diri dan Terus Belajar). Mohon konfirmasi nama, NIM, kemampuan yang ingin Anda kembangkan, kendala nyata yang Anda hadapi, serta tujuan dan batasan yang ingin Anda jaga.
 
-### AI001 - Fasilitator - Eksplorasi Hambatan Diri
+### U001 — Mahasiswa — Identifikasi Diri, Konflik Tujuan, dan Indikator Awal {#u001}
 
-Catatan identifikasi awal Anda sudah dicatat. Kemampuan sasaran adalah public speaking dengan kendala panik, pemilihan kata, dan gugup. Ketika rasa panik dan gugup itu muncul sesaat sebelum Anda berbicara, apa pikiran otomatis yang kerap muncul di kepala Anda, dan kalimat apa yang ingin Anda katakan kepada diri sendiri untuk mengendalikannya?
+Saya Fakhri Athallah Dwi Andeo, NIM 18225029. Kemampuan yang ingin saya kembangkan adalah komunikasi publik dan penyampaian gagasan teknis secara terstruktur. Hambatan yang paling sering saya alami adalah rasa panik, kesulitan memilih kata secara spontan, dan gugup berlebihan tepat sebelum berbicara di depan forum.
 
-### U002 - Mahasiswa - Dialog Diri & Reframing
+Saya menyadari ada dua tujuan yang sering bertabrakan pada diri saya: di satu sisi saya ingin menyampaikan substansi teknis secara presisi dan tenang, tetapi di sisi lain rasa takut dinilai tidak kompeten membuat saya terburu-buru dan ingin cepat mengakhiri pembicaraan. Tujuan saya pada sesi ini adalah merumuskan dialog internal yang realistis untuk mengendalikan panik, lalu menguji rancangan latihan singkat bersama rekan pembanding tanpa memaksakan waktu atau mengabaikan prioritas kerjanya. Indikator keberhasilan awal saya adalah memiliki protokol latihan berbatas waktu maksimal 10 menit, parameter ukur yang jelas, jadwal *checkpoint*, serta batas berhenti jika latihan mengganggu tugas prioritas.
 
-Pikiran otomatis yang sering muncul adalah: "Bagaimana kalau saya salah bicara, lupa alur materi, dan audiens menganggap saya tidak kompeten?" Pesan penenang yang ingin saya katakan kepada diri sendiri adalah: "Rasa gugup ini wajar karena tubuh sedang bersiap. Audiens hadir untuk menyerap solusi dan informasi yang saya bawa, bukan untuk menghakimi individu saya. Fokus pada satu poin demi satu poin secara tenang, ini pasti akan berlalu dengan hasil yang baik."
+### AI002 — Fasilitator — Pendalaman Dialog Diri {#ai002}
 
-### AI002 - Fasilitator - Pembuka Tokoh Pembanding (Dimas / K1-04)
+Konfirmasi nama, NIM, dan sasaran kemampuan telah dicatat. Ketika rasa panik muncul sesaat sebelum Anda berbicara, pikiran otomatis apa yang biasanya muncul, dan kalimat apa yang ingin Anda katakan kepada diri sendiri untuk mengarahkannya tanpa melebih-lebihkan janji?
 
-Sekarang kita masuk ke simulasi tokoh pembanding. Di hadapan Anda ada Dimas (K1-04), rekan Anda yang analitis dan skeptis terhadap latihan yang tidak memiliki ukuran terukur. Dimas menatap Anda dengan nada datar: "Apa bukti pendekatan ini lebih baik? Buat apa buang waktu latihan public speaking kalau pada akhirnya kita cuma butuh tahu konten teknisnya? Kalau mau latihan, harus jelas ukurannya dan jangan buang waktu saya."
+### U002 — Mahasiswa — Dialog Diri dan Reframing Realistis {#u002}
 
-### U003 - Mahasiswa - Respons Awal
+Pikiran otomatis yang paling sering muncul adalah: "Bagaimana kalau saya lupa alur, terbata-bata, lalu audiens langsung menyimpulkan saya tidak menguasai materi?" Jika saya membiarkan pikiran itu, saya biasanya langsung berbicara terlalu cepat.
 
-Saya memahami pandanganmu, Dimas. Namun, konten teknis yang solid akan kehilangan nilainya jika audiens atau penguji salah menangkap kesimpulan akibat penyampaian yang terburu-buru atau tidak terstruktur. Latihan ini bukan sekadar mengejar penampilan, melainkan memastikan pesan teknis tersampaikan secara presisi dengan energi yang efisien.
+Kalimat yang ingin saya katakan kepada diri sendiri adalah: "Rasa gugup ini sinyal fisiologis yang wajar saat menghadapi situasi penting, bukan bukti bahwa saya tidak mampu. Saya tidak perlu tampil sempurna tanpa satu pun jeda. Tugas saya saat ini adalah menyampaikan satu poin inti per satu bagian sesuai urutan catatan, memberi jeda napas satu detik di tiap transisi, dan mengecek apakah pesan utamanya tertangkap. Ini belum menjamin hasil sempurna seketika, tetapi memberi langkah konkret yang bisa saya kendalikan sekarang."
 
-### AI003 - Dimas (K1-04) - Keberatan Terkait Metrik & Efisiensi
+### AI003 — Dimas (K1-04) — Pembuka Tokoh Pembanding {#ai003}
 
-Dimas melipat tangan dan menanggapi: "Masuk akal secara teori, tapi eksekusinya bagaimana? Saya tidak mau sesi latihan yang cuma berisi saling memuji atau basa-basi emosional. Kalau mau simulasi bareng, berapa lama alokasi waktunya, apa metrik yang dinilai, dan bagaimana kita tahu ada peningkatan nyata?"
+Sekarang kita masuk ke simulasi pembanding. Dimas, rekan Anda, menatap catatan proyeknya dengan nada datar dan berkata:
 
-### U004 - Mahasiswa - Usulan Eksperimen Terukur & Menghargai Otonomi
+"Apa bukti pendekatan ini lebih baik?"
 
-Mari kita buat eksperimen berbatas waktu (time-boxed) selama 10 menit saja agar tidak mengganggu fokus kerjamu: 1. 3 menit: Saya presentasi satu sub-modul teknis. 2. 2 menit: Kamu mengevaluasi berdasarkan 3 metrik objektif: jumlah filler words (e.g., 'umm', 'anu'), kesesuaian durasi terhadap target waktu, dan kejelasan poin utama (skala 1-5). 3. 5 menit berikutnya: Kita bertukar peran, kamu yang presentasi dan saya yang mencatat metrik untukmu. Dengan cara ini, kita mendapatkan data kuantitatif performa berbicara tanpa membuang waktu lebih dari 10 menit. Bagaimana menurutmu?
+### U003 — Mahasiswa — Discovery Terbuka dan Validasi Sikap Kritis {#u003}
 
-### AI004 - Dimas (K1-04) - Penerimaan & Kesepakatan
+Pertanyaan yang adil, Dimas, dan saya belum punya bukti empiris bahwa pendekatan saya cocok untuk semua orang—karena itu saya ingin mengujinya secara terbatas lebih dulu, bukan memintamu langsung percaya. Sebelum saya mengusulkan format apa pun, boleh saya dengar dulu dari pengalamanmu: apakah sebelumnya kamu pernah mengikuti latihan presentasi yang terasa tidak efektif, dan menurutmu ukuran atau kendala waktu apa yang paling penting supaya sesi latihan tidak mengganggu pekerjaanmu?
 
-Dimas mengangguk pelan setelah melihat pembagian waktu dan metrik yang jelas: "Bagus. Format 10 menit dengan 3 metrik kuantitatif itu rasional dan adil. Saya setuju coba satu putaran besok jam 13.00 di lab. Kalau metriknya terbukti membantu mereduksi waktu presentasi kita yang bertele-tele, kita bisa jadwalkan sesi kedua."
+### AI004 — Dimas (K1-04) — Pengungkapan Hambatan A, K, dan S {#ai004}
 
-### AI005 - Fasilitator - Uji Ulang (Kendala Baru)
+Dimas menurunkan sedikit nada defensifnya dan menjelaskan dengan ringkas:
 
-Keesokan harinya jam 12.45, Dimas mengirim pesan singkat: "Modul kodingan saya sedang ada bug kritis yang harus push sebelum sore. Saya hanya punya waktu maksimal 5 menit, bukan 10 menit. Apakah kita tunda saja, atau kamu bisa adaptasikan format latihannya sekarang?"
+"Semester lalu saya pernah ikut sesi latihan berbicara bersama teman selama 45 menit. Hasilnya cuma saling memberi komentar umum seperti 'sudah bagus' atau 'kurang santai' tanpa ukuran yang bisa dibandingkan. Sementara minggu ini beban kodingan saya padat dan jadwal saya ketat. Kalau memang mau coba, bagaimana saya tahu ada peningkatan nyata dan bagaimana batas waktunya supaya tidak menggerus jam kerja saya?"
 
-### U005 - Mahasiswa - Adaptasi Uji Ulang
+### U004 — Mahasiswa — Koreksi Dugaan Awal dan Klarifikasi Ukuran (Hambatan K) {#u004}
 
-Tetap jalan dengan format ringkas 5 menit, Dimas. Kita pangkas menjadi: - 2 menit: Saya presentasi inti solusi bug/arsitektur modulmu. - 1 menit: Kamu beri skor cepat pada 2 metrik: kejelasan alur logika dan ketepatan waktu. - 2 menit sisanya langsung kamu pakai untuk kembali menyelesaikan kodingan. Waktumu tetap aman, dan kita tetap dapat satu data pengujian.
+Terima kasih sudah menjelaskan langsung, Dimas. Saya perlu mengoreksi dugaan awal saya sendiri: tadi saya sempat mengira kamu menolak karena menganggap komunikasi tidak penting, padahal masalah utamanya adalah pengalaman sesi 45 menit tanpa ukuran objektif dan kepadatan jadwal kodinganmu minggu ini.
 
-### AI006 - Dimas (K1-04) - Konfirmasi Tindakan
+Saya sepakat komentar umum seperti "sudah bagus" memang tidak memberi dasar evaluasi. Untuk melihat apakah ada perubahan terukur tanpa klaim berlebihan, saya mengusulkan tiga indikator sederhana yang bisa dihitung langsung: (1) jumlah jeda pengisi (*filler words*) per menit, (2) selisih durasi bicara terhadap target waktu, dan (3) satu kalimat uji pemahaman dari pendengar untuk memeriksa apakah poin inti teknis tertangkap akurat. Saya sendiri hanya punya slot longgar 15 menit setelah kelas siang, jadi saya juga berkepentingan menjaga sesi tetap singkat. Menurutmu, apakah ketiga ukuran ini cukup konkret, atau ada indikator lain yang lebih relevan bagimu?
 
-"Sepakat. Itu sangat efisien. Mulai sekarang jam 12.50, hitung mundur 2 menit jalan."
+### AI005 — Dimas (K1-04) — Respons atas Ukuran dan Syarat Eksperimen Terbatas (Hambatan S) {#ai005}
+
+Dimas menimbang ketiga indikator tersebut:
+
+"Tiga ukuran itu jauh lebih masuk akal karena bisa dicatat angkanya, bukan opini kosong. Terutama poin ketiga untuk mengecek apakah pesan teknis benar-benar tertangkap. Tapi saya tetap tidak mau komitmen rutin jangka panjang sebelum melihat hasilnya pada satu percobaan kecil. Kalau mau dicoba satu kali dulu, berapa menit totalnya, siapa pegang peran apa, dan apa batasnya kalau saya sedang padat?"
+
+### U005 — Mahasiswa — Proposal Eksperimen Terbatas, PIC, dan Hak Menolak (Action) {#u005}
+
+Sepakat, kita cukup jalankan **satu kali eksperimen terbatas** tanpa komitmen jangka panjang, dan kamu tetap bebas menolak atau menunda jika beban kerjamu berubah. Rincian operasionalnya:
+
+- **Waktu dan Durasi:** Besok pukul 13.00–13.10 WIB (total tepat 10 menit, *hard stop* pada menit ke-10).
+- **Pembagian Peran (PIC):**
+  1. Menit 1–3: Saya (Fakhri) mempresentasikan satu sub-modul teknis; kamu mencatat 3 metrik (jumlah *filler words*, ketepatan durasi 3 menit, dan satu kalimat inti yang tertangkap).
+  2. Menit 4–5: Kamu menyampaikan catatan angka 3 metrik tersebut secara langsung.
+  3. Menit 6–10: Tukar peran jika kamu berkenan—kamu presentasi 3 menit dan saya mencatat metrik yang sama; jika kamu hanya ingin menjadi evaluator agar waktumu lebih hemat, sesi kita cukup 5 menit saja.
+- **Indikator dan Batas Berhenti:** Evaluasi dilakukan di menit ke-10; jika hasil catatan dianggap tidak membantu memperjelas penyampaian teknis atau melebihi waktu, kita hentikan tanpa kewajiban sesi kedua.
+
+Apakah format 10 menit dengan opsi berhenti dan pilihan peran ini sesuai dengan batas waktumu?
+
+### AI006 — Dimas (K1-04) — Penerimaan Eksperimen dan Evaluasi Sementara oleh Fasilitator {#ai006}
+
+Dimas mengangguk: "Format 10 menit dengan *hard stop* dan pilihan peran itu adil dan rasional. Saya setuju mencoba satu putaran besok jam 13.00, dengan catatan kita mulai tepat waktu."
+
+*(Fasilitator — Evaluasi Sementara):* Sebelum masuk ke uji ulang, mohon pisahkan secara tegas fakta yang sudah terkonfirmasi dari respons Dimas dan asumsi yang masih belum terbukti.
+
+### U006 — Mahasiswa — Evaluasi Sementara (Fakta vs Asumsi Belum Terbukti) {#u006}
+
+Fakta yang sudah terkonfirmasi dari percakapan: (1) Dimas menolak sesi panjang tanpa ukuran karena pengalaman 45 menit sebelumnya ([AI004](#ai004)); (2) Dimas menerima tiga metrik kuantitatif dan menyetujui satu percobaan 10 menit dengan *hard stop* ([AI005](#ai005), [AI006](#ai006)).
+
+Asumsi yang **belum terbukti**: (1) kesepakatan dalam percakapan belum membuktikan bahwa performa berbicara nyata saya (tempo suara, ketenangan, pengurangan *filler words*) benar-benar meningkat; (2) belum teruji apakah format ini tetap bertahan apabila jadwal kerja Dimas tiba-tiba terganggu oleh kendala mendadak di hari pelaksanaan.
+
+### AI007 — Fasilitator — Uji Ulang (Hambatan Baru Terkait Eksperimen Terbatas / S) {#ai007}
+
+Keesokan harinya pukul 12.45 WIB, Dimas mengirim pesan singkat:
+
+"Fakhri, modul kodingan saya barusan kena *bug* kritis yang harus selesai sebelum sore. Waktu saya paling maksimal cuma 5 menit, bukan 10 menit, dan saya tidak sempat menyiapkan bahan presentasi sendiri. Apakah kita batalkan saja, atau kamu punya cara penyesuaian yang tetap masuk akal?"
+
+### U007 — Mahasiswa — Adaptasi Uji Ulang dengan Penghormatan Otonomi {#u007}
+
+Terima kasih sudah mengabari lebih awal, Dimas. Penyelesaian *bug* kritismu tetap prioritas utama, jadi kalau kamu perlu membatalkan atau menunda ke hari lain, saya menghormati penuh keputusanmu.
+
+Namun jika kamu masih punya celah tepat 5 menit tanpa mengganggu perbaikan *bug*, kita bisa pangkas menjadi format darurat tanpa perlu kamu menyiapkan bahan apa pun:
+- **Menit 1–2:** Saya mempresentasikan ringkasan struktur modul yang relevan dengan integrasi kerjamu (tepat 2 menit, saya pakai *timer* sendiri).
+- **Menit 3:** Kamu cukup beri dua catatan cepat: apakah alur logikanya tertangkap dalam satu kalimat dan apakah durasinya pas 2 menit (kita tangguhkan dulu hitung *filler words* dan sesi tukar peran).
+- **Menit 4–5 (Batas Berhenti):** Kita tutup tepat di menit ke-3 atau maksimal menit ke-4 agar kamu segera kembali menangani *bug*, lalu hasil catatan singkatnya saya simpan sebagai satu data uji awal.
+
+Mana yang paling aman buat kondisimu sekarang: kita tunda saja, atau jalankan format 3–4 menit ini?
+
+### AI008 — Dimas (K1-04) — Pemeriksaan Respons Aktual Pasca-Adaptasi {#ai008}
+
+"Karena saya tidak perlu menyiapkan bahan dan waktunya jelas dibatasi 3–4 menit dengan opsi menunda yang dihormati, format ringkas itu masih bisa saya sisipkan sekarang. Kita mulai jam 12.50, *timer* 2 menit jalan, lalu jam 12.54 saya langsung kembali ke *bug*."
+
+### AI009 — Fasilitator — Pertanyaan Refleksi Relasional {#ai009}
+
+Simulasi dan uji ulang selesai. Mohon jawab refleksi berikut: pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, apa bukti responsnya, strategi mana yang efektif atau berisiko, serta bagaimana transfer dan batas penerapannya pada situasi lain?
+
+### U008 — Mahasiswa — Refleksi Kritis dan Lesson Learned {#u008}
+
+Pesan yang paling membantu rasa dipercaya dan dipedulikan adalah pengakuan jujur atas keterbatasan bukti di [U003](#u003), koreksi terbuka terhadap dugaan awal saya di [U004](#u004), transparansi slot waktu saya sendiri, serta pemberian hak penuh kepada Dimas untuk menunda saat menghadapi *bug* kritis di [U007](#u007). Buktinya tampak pada perubahan nada Dimas dari skeptis di [AI003](#ai003) menjadi bersedia membuka pengalaman semester lalu di [AI004](#ai004), menyetujui format 10 menit di [AI006](#ai006), hingga tetap bersedia menyisipkan uji ringkas 3–4 menit pada [AI008](#ai008).
+
+Pendekatan awal yang berisiko adalah asumsi pribadi saya sebelum [U004](#u004) bahwa penolakan Dimas berarti ia meremehkan komunikasi—jika saya langsung berdebat secara teoritis tanpa bertanya di [U003](#u003), percakapan kemungkinan buntu. Selain itu, menawarkan tiga metrik sekaligus pada [U004](#u004) terbukti terlalu padat saat waktu menyusut menjadi 5 menit sehingga harus dipangkas menjadi dua indikator inti di [U007](#u007).
+
+Untuk transfer ke situasi lain, strategi *time-boxed* dengan metrik objektif dan *hard stop* dapat diterapkan pada sesi *code review*, latihan *pitch* proyek teknis, atau kolaborasi dengan rekan analitis yang menghargai efisiensi waktu. Namun, batas penerapannya jelas: pendekatan berbasis angka dan efisiensi ketat ini **tidak cukup**—bahkan berisiko terasa dingin—jika diterapkan pada sahabat atau anggota keluarga yang sedang tertekan secara emosional dan membutuhkan ruang didengarkan tanpa diukur, atau pada audiens publik awam yang lebih membutuhkan narasi kontekstual daripada parameter teknis.
+
+Saya juga memisahkan secara jujur bahwa komitmen dan adaptasi pada [AI006](#ai006) dan [AI008](#ai008) baru merupakan hasil simulasi berbasis teks; kemampuan berbicara nyata saya (stabilitas suara, tempo napas, kontak mata, dan pengendalian gugup di depan kelas) masih harus dibuktikan di dunia nyata.
+
+### AI010 — Fasilitator — Konfirmasi Ringkasan Akhir dan Batas Bukti {#ai010}
+
+Apakah Anda mengonfirmasi bahwa seluruh transkrip [U001](#u001)–[U008](#u008), ringkasan evaluasi, serta batas bukti bahwa sesi ini adalah simulasi teks tanpa pengujian prosodi vokal nyata sudah akurat untuk disusun dalam laporan?
+
+### U009 — Mahasiswa — Konfirmasi Formal Akhir {#u009}
+
+Saya, Fakhri Athallah Dwi Andeo (18225029), mengonfirmasi bahwa seluruh transkrip percakapan, koreksi dugaan, adaptasi uji ulang, dan refleksi di atas sudah akurat. Saya memahami dan mengakui batas bukti bahwa sesi ini merupakan simulasi berbasis teks sehingga penilaian prosodi suara, gestur, serta konsistensi latihan mandiri di luar sesi masih memerlukan pembuktian lapangan secara terpisah.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
+Tujuan sesi tercapai dalam ruang lingkup simulasi teks: dialog internal yang realistis tersusun ([U002](#u002)), hambatan A/K/S pembanding tervalidasi melalui *discovery* ([U003](#u003), [AI004](#ai004)), kesepakatan eksperimen terbatas tercapai ([U005](#u005), [AI006](#ai006)), dan adaptasi pada uji ulang hambatan waktu berjalan dengan respons positif aktual ([U007](#u007), [AI008](#ai008)). Pencapaian ini merupakan **kesepakatan dan demonstrasi komunikasi tertulis dalam simulasi**, bukan bukti bahwa kecemasan berbicara di kelas nyata sudah hilang.
+
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
-|---------------|---------------|---------------|---------------|---------------|
-| Kesimpulan SWOT | Memandang gugup sebagai ancaman (*Threat*) kegagalan performa. | Memandang gugup sebagai respon alami yang dapat dikelola dengan pembatasan waktu dan metrik objektif (*Opportunity*). | U002, U004, U005 | Demonstrasi reframing dan eksekusi terukur |
-| Attitude | Defensif dan cemas terhadap pandangan audiens; ragu menghadapi kritik. | Asertif, tenang, adaptif terhadap kendala waktu, serta menghargai otonomi rekan kerja. | U003, U005 | Terlihat dari respon tidak memaksakan kehendak |
-| Knowledge | Fokus sempit pada 'penghindaran rasa malu'. | Memahami parameter kuantitatif komunikasi (*filler words*, retensi audiens, pembagian slot waktu). | U004 | Penerapan konsep metrik komunikasi |
-| Skill | Terjebak dalam monolog kepanikan internal. | Mendemonstrasikan keterampilan negosiasi ringkas, penetapan parameter latihan, dan fleksibilitas saat situasi mendesak. | U004, U005 | Teruji dalam simulasi dan uji ulang |
+|---|---|---|---|---|
+| Kesimpulan SWOT | Memandang gugup sebagai ancaman kegagalan dan mengira rekan analitis menolak latihan karena tidak peduli komunikasi. | Memandang gugup sebagai sinyal fisiologis yang dapat diarahkan dan melihat kejelasan metrik + batas waktu sebagai peluang kolaborasi. | [U002](#u002), [U004](#u004), [AI006](#ai006) | Laporan diri dan respons simulasi; efektivitas jangka panjang belum teruji |
+| Attitude | Cemas terhadap penilaian audiens; sempat berasumsi defensif soal penolakan rekan. | Lebih tenang, jujur mengakui batas bukti, dan konsisten menghormati otonomi serta prioritas kerja rekan. | [U002](#u002), [U003](#u003), [U007](#u007) | Teramati dalam teks simulasi; perlu verifikasi di interaksi tatap muka |
+| Knowledge | Belum memiliki metrik latihan berbicara yang ringkas dan belum tahu akar keberatan Dimas. | Memahami 3 metrik observasional (*filler words*, durasi, uji satu kalimat inti) serta akar keberatan pengalaman 45 menit tanpa ukuran. | [U004](#u004), [AI004](#ai004), [U006](#u006) | Klarifikasi eksplisit dalam transkrip |
+| Skill | Artikulasi spontan di bawah tekanan belum terlatih; rencana awal masih umum. | Mampu mempraktikkan *discovery*, koreksi asumsi, kontrak eksperimen berbatas waktu, dan penyederhanaan format di bawah tekanan waktu. | [U005](#u005), [U007](#u007), [AI008](#ai008) | Demonstrasi pada uji ulang teks; *skill* vokal nyata belum teruji |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
-|------------|------------|------------|------------|------------|------------|
-| E1 (U003 / AI002) | Dimas skeptis terhadap esensi latihan komunikasi (A-Skeptis, K-Rasional). | Menjelaskan relasi kausal antara artikulasi verbal dan ketepatan adopsi pesan teknis. | Dimas menantang bentuk format dan parameter keberhasilan. | Membuka dimensi Knowledge target tanpa memicu defensivitas. | Menghindari argumen emosional, beralih ke perancangan skema terukur. |
-| E2 (U004 / AI003) | Dimas membutuhkan kontrol otonomi dan kejelasan durasi. | Menawarkan eksperimen 10 menit dengan 3 metrik objektif dan pembagian peran setara. | Dimas menerima usulan dan menyepakati waktu uji coba. | Hambatan A dan S teratasi melalui kepastian batasan. | Menetapkan parameter kuantitatif konkrit. |
-| E3 (U005 / AI005) | Dimas mengalami kendala waktu mendadak (bug kritis). | Memangkas durasi menjadi 5 menit fokus tinggi tanpa membatalkan agenda. | Dimas langsung menyetujui dan memulai sesi. | Kesiapan adaptasi (*Action*) tercapai di bawah tekanan waktu. | Reduksi parameter menjadi dua metrik paling krusial. |
+|---|---|---|---|---|---|
+| E1 ([AI003](#ai003), [U003](#u003), [AI004](#ai004)) | Dimas skeptis dan menguji dasar bukti ("Apa bukti pendekatan ini lebih baik?"). | Mengakui batas bukti, tidak memaksa, lalu bertanya pengalaman buruk sebelumnya dan kendala waktu. | Dimas membuka pengalaman sesi 45 menit tanpa ukuran dan kepadatan jadwal kodingan. | Defensivitas turun; hambatan A, K, dan S terungkap utuh. | Mengoreksi dugaan awal sebelum mengajukan usulan. |
+| E2 ([U004](#u004), [AI005](#ai005)) | Dimas membutuhkan ukuran peningkatan yang objektif (K). | Mengakui koreksi dugaan, menawarkan 3 metrik terhitung, dan meminta validasi relevansinya. | Dimas menilai metrik masuk akal dan menanyakan batas waktu serta pembagian peran. | Hambatan K terjawab; fokus bergeser ke kelayakan eksperimen (S). | Menyusun kontrak eksperimen satu kali tanpa komitmen panjang. |
+| E3 ([U005](#u005), [AI006](#ai006)) | Dimas memerlukan eksperimen terbatas yang aman bagi waktunya (S). | Menawarkan sesi 10 menit *hard stop*, pilihan peran fleksibel, dan batas berhenti jelas. | Dimas menyetujui percobaan satu putaran besok pukul 13.00. | Syarat *Action* terpenuhi secara terukur. | Mencatat pemisahan fakta vs asumsi belum terbukti di [U006](#u006). |
+| E4 ([AI007](#ai007), [U007](#u007), [AI008](#ai008)) | Uji ulang: *bug* kritis memangkas waktu menjadi 5 menit dan Dimas tidak sempat menyiapkan bahan. | Menghormati hak menunda terlebih dahulu, lalu menawarkan format ringkas 3–4 menit tanpa beban persiapan bagi Dimas. | Dimas memilih menjalankan sesi ringkas 12.50–12.54 lalu kembali ke *bug*. | Kesiapan adaptasi teruji di bawah tekanan tanpa merusak relasi. | Memangkas jumlah metrik dari 3 menjadi 2 sesuai kapasitas waktu. |
+
+*Perbandingan dugaan awal dengan profil tokoh:* Dugaan awal bahwa Dimas meremehkan komunikasi terbukti meleset; dari [AI004](#ai004) terungkap keberatannya berakar pada pengalaman latihan tanpa ukuran dan keterbatasan waktu. Hal ini selaras dengan parameter fiktif tokoh pembanding yang menekankan logika ringkas, otonomi, dan eksperimen terbatas (bukan diagnosis klinis).
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
-|---------------|---------------|---------------|---------------|---------------|
-| U004 | Menawarkan timbal balik di mana mahasiswa juga mengevaluasi kebutuhan Dimas secara adil. | Dimas melunakkan nada bicara dan menyebut tawaran tersebut 'adil'. | Kepercayaan meningkat dari tingkat Rendah ke Sedang. | Menunjukkan kepedulian fungsional tanpa basa-basi manipulatif. |
-| U005 | Menghormati beban kerja kritis rekan ("Waktumu tetap aman"). | Dimas langsung menyepakati tanpa penolakan lanjutan. | Rasa aman berada pada tingkat Tinggi; otonomi dihargai penuh. | Menguatkan relasi kemitraan profesional jangka panjang. |
+|---|---|---|---|---|
+| [U003](#u003) → [AI004](#ai004) | Menghargai pertanyaan kritis dan jujur mengakui belum memiliki bukti empiris umum. | Dimas mengurangi sikap defensif dan menceritakan pengalaman 45 menit semester lalu. | Rasa aman: Rendah → Sedang; keterbukaan: Rendah → Sedang. | Penghormatan atas nalar kritis membuka informasi kebutuhan tanpa basa-basi afektif. |
+| [U004](#u004), [U005](#u005) → [AI006](#ai006) | Mengoreksi asumsi diri secara terbuka, transparan atas slot waktu sendiri, dan memberi pilihan peran (5 atau 10 menit). | Dimas menyebut formatnya adil dan menyetujui satu putaran uji coba. | Kepercayaan: Sedang → Tinggi (dalam lingkup percobaan terbatas). | Kepedulian fungsional menjaga otonomi; tidak otomatis berarti komitmen jangka panjang. |
+| [U007](#u007) → [AI008](#ai008) | Memprioritaskan *bug* kritis Dimas dan menegaskan hak untuk membatalkan/menunda secara tulus. | Dimas tetap bersedia menyisipkan waktu 3–4 menit dengan batas selesai yang jelas. | Rasa dipedulikan dan kepercayaan: bertahan pada kategori Tinggi. | Konsistensi penghormatan pilihan memperkuat relasi; indikator perilaku teks tidak mengukur motif batin. |
 
 ## Uji ulang dan pembelajaran
 
-Pada tahap uji ulang, Dimas menghadirkan kendala keterbatasan waktu ekstrem (5 menit akibat bug mendadak). Mahasiswa tidak memaksakan rencana awal 10 menit atau membatalkan sesi secara reaktif, melainkan melakukan restrukturisasi parameter latihan secara proporsional. Indikator perbaikan tampak pada kemampuan memprioritaskan metrik paling vital dalam batasan konteks nyata.
+Pada tahap uji ulang ([AI007](#ai007)), muncul kendala baru yang langsung menguji hambatan S (kebutuhan eksperimen terbatas): waktu menyempit dari 10 menit menjadi maksimal 5 menit akibat *bug* kritis dan Dimas tidak memiliki bahan presentasi. Dibandingkan rencana awal pada [U005](#u005) (10 menit, 3 metrik, tukar peran), mahasiswa beradaptasi di [U007](#u007) dengan (1) menempatkan hak menunda di baris pertama, (2) menghapus beban persiapan Dimas, dan (3) meringkas format menjadi 3–4 menit dengan 2 indikator inti. Respons aktual di [AI008](#ai008) menunjukkan adaptasi diterima karena langsung melindungi prioritas kerja lawan bicara. Keterbatasannya, efektivitas sesi 2 menit terhadap peningkatan nyata *public speaking* masih memerlukan latihan berulang di luar simulasi.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
-|------------------|------------------|------------------|------------------|
-| Tujuan dan konteks | 4 | U001, U004, U005 | Tujuan dirumuskan spesifik, kontekstual, dan dipertahankan secara realistis. |
-| Persepsi dan validasi profil/status | 4 | U003, U004 | Mengidentifikasi secara tepat kebutuhan profil analitis akan metrik dan batas waktu. |
-| Pemilihan dan urutan repertoar | 4 | U002 -\> U003 -\> U004 | Urutan bergerak dari penataan dialog diri, klarifikasi nilai, hingga proposal eksperimen kuantitatif. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U004, U005 | Kalimat ringkas, lugas, konsisten menghargai beban kerja target, dan tidak bertele-tele. |
-| Evaluasi dan adaptasi | 4 | U005 | Adaptasi instan saat target menghadapi kendala waktu mendadak tanpa merusak sasaran inti. |
-| Refleksi dan lesson learned | 4 | Refleksi akhir | Mampu menguraikan perubahan kognitif diri dan memisahkan fakta dari asumsi emosional. |
+|---|---|---|---|
+| Tujuan dan konteks | BT | [U001](#u001), [U005](#u005), [U007](#u007) | Menunggu moderasi dosen. Bukti menunjukkan pengelolaan tujuan bertentangan dan indikator operasional terukur. |
+| Persepsi dan validasi profil/status | BT | [U003](#u003), [U004](#u004), [U006](#u006) | Menunggu moderasi dosen. Bukti menunjukkan *discovery* terbuka, koreksi dugaan keliru, dan pemisahan fakta vs asumsi. |
+| Pemilihan dan urutan repertoar | BT | [U002](#u002) → [U003](#u003) → [U004](#u004) → [U005](#u005) → [U007](#u007) | Menunggu moderasi dosen. Urutan bergerak runtut dari regulasi diri, *discovery*, klarifikasi ukuran, kontrak terbatas, hingga adaptasi darurat. |
+| Eksekusi jelas, peduli dan konsisten | BT | [U003](#u003), [U005](#u005), [U007](#u007) | Menunggu moderasi dosen. Eksekusi verbatim bebas *overclaim*, transparan soal kapasitas sendiri, dan menghormati hak menolak/menunda. |
+| Evaluasi dan adaptasi | BT | [U006](#u006), [AI007](#ai007), [U007](#u007), [AI008](#ai008) | Menunggu moderasi dosen. Memuat evaluasi sementara dan uji ulang hambatan S beserta pemeriksaan respons aktual. |
+| Refleksi dan lesson learned | BT | [U008](#u008), [U009](#u009) | Menunggu moderasi dosen. Merujuk ID giliran spesifik, mengevaluasi strategi efektif/berisiko, membahas transfer & batas penerapan, serta memuat konfirmasi batas bukti. |
 
-**Nilai sesi:** 100 (Jumlah skor: 24 / 24 × 100). Usulan skor AI memerlukan moderasi dosen.
+*Catatan penilaian:* Seluruh skor dimensi ditulis **BT** (Belum Ditetapkan) menunggu penilaian dan moderasi dosen. Nilai sesi hanya dihitung apabila keenam skor sah telah ditetapkan.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya saya mengira rasa gugup harus dihilangkan sepenuhnya sebelum bisa berbicara baik. Faktanya, gugup adalah energi fisiologis alami yang cukup diarahkan dengan struktur materi yang jelas dan parameter terukur. Terhadap rekan yang analitis, dorongan emosional tidak efektif; mereka memerlukan kejelasan parameter dan kepastian alokasi waktu.
-- **Stimulus efektif/tidak efektif:** Stimulus yang tidak efektif adalah alasan klise seperti "agar tidak malu". Stimulus yang sangat efektif adalah penawaran eksperimen berbatas waktu (*time-boxed*) dengan instrumen evaluasi kuantitatif.
-- **Pertumbuhan PASK/ASK diri:** Persepsi saya bergeser dari fokus pada ancaman evaluasi audiens menjadi fokus pada nilai kebermanfaatan pesan. Sikap saya menjadi lebih tenang dan fleksibel dalam menegosiasikan batasan teknis.
-- **Relasi:** Penghormatan terhadap beban kerja rekan dan kesediaan membagi peran setara terbukti membangun kepercayaan profesional yang kokoh.
-- **Pelajaran untuk situasi berikutnya:** Saat menghadapi situasi komunikasi di bawah tekanan, terapkan strategi *pause-refocus*, tentukan tujuan minimal, dan gunakan metrik objektif untuk mengukur kemajuan.
+- **Dugaan yang dikoreksi:** Pada [U004](#u004), saya mengoreksi asumsi awal bahwa sikap skeptis Dimas di [AI003](#ai003) berarti ia meremehkan komunikasi; temuan [AI004](#ai004) membuktikan ia hanya menolak sesi panjang tanpa ukuran. Pada diri sendiri ([U002](#u002)), saya mengoreksi dugaan bahwa gugup harus hilang total sebelum bisa berbicara baik.
+- **Stimulus efektif dan pendekatan yang berisiko:** Stimulus yang efektif adalah *discovery* terbuka ([U003](#u003)), metrik objektif yang disepakati bersama ([U004](#u004)), serta penegasan hak menunda saat krisis ([U007](#u007)). Pendekatan yang berisiko adalah langsung berargumen secara konseptual sebelum menggali pengalaman rekan, atau mempertahankan terlalu banyak metrik (3 metrik) ketika waktu menyempit di bawah 5 menit.
+- **Perubahan ASK diri dan relasi:** Persepsi bergeser dari takut dinilai menuju fokus pada keterpahaman pesan; kepedulian diwujudkan melalui transparansi batas waktu dan penghormatan otonomi, bukan paksaan atau basa-basi.
+- **Transfer dan batas penerapan:** Pola eksperimen *time-boxed* berindikator jelas efektif ditransfer ke diskusi teknis dan *peer review* proyek, tetapi **tidak memadai** untuk percakapan empatik pada relasi personal yang sedang berduka/tertekan atau forum publik non-teknis yang membutuhkan pendekatan naratif.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|------------|------------|------------|------------|------------|------------|
-| Latihan presentasi mandiri 3 menit | Mahasiswa | Setiap Selasa & Kamis | Perekam suara / video smartphone | Pengurangan filler words \< 3 per menit | Rencana berjalan |
-| Simulasi peer-review teknis | Mahasiswa & rekan studi | 1 minggu sebelum presentasi proyek | Rubrik evaluasi ringkas | Umpan balik ketepatan durasi | Terjadwal |
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator dan cara evaluasi | Status |
+|---|---|---|---|---|---|
+| Latihan presentasi mandiri 2–3 menit dengan rekaman suara | Mahasiswa (Fakhri) | Selasa & Kamis, pukul 19.00 WIB (2 minggu) | Perekam suara ponsel & lembar 3 metrik | Mencatat tren *filler words*/menit dan ketepatan durasi 2–3 menit | Rencana (belum terlaksana) |
+| Uji coba presentasi singkat 5 menit dengan rekan nyata sebelum presentasi kelas | Mahasiswa & rekan kelompok | H-5 sebelum presentasi kuliah | Timer dan pertanyaan uji 1 kalimat inti | Rekan mampu merangkum pesan inti teknis dalam 1 kalimat akurat | Rencana (belum terlaksana) |
 
-*Batas bukti:* Interaksi dilakukan melalui simulasi berbasis teks; performa prosodi vokal, kontak mata, dan dinamika gestur tubuh nyata memerlukan pengujian langsung di ruang kelas.
+*Batas bukti:* Seluruh interaksi pada Bagian C berlangsung dalam simulasi teks dengan tokoh pembanding fiktif. Teks tidak menilai prosodi vokal, intonasi, kontak mata, maupun gestur fisik, dan keberhasilan kesepakatan simulasi belum membuktikan perubahan perilaku jangka panjang di luar sesi.
 
 ## Bobot dan nilai akhir UTS
 
-| Komponen                      |    Bobot | Nilai komponen               |
-|-------------------------------|---------:|------------------------------|
-| Makalah pra-UTS (`paper.qmd`) |      10% | Nilai dosen pada skala 0–100 |
-| Sesi 1                        |      18% | Belum Dinilai |
-| Sesi 2a                       |      18% | Belum dilaksanakan           |
-| Sesi 2b                       |      18% | Belum dilaksanakan           |
-| Sesi 3a                       |      18% | Belum dilaksanakan           |
-| Sesi 3b                       |      18% | Belum dilaksanakan           |
-| **Total**                     | **100%** | **Belum dihitung**           |
+| Komponen | Bobot | Nilai komponen |
+|---|---:|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Menunggu nilai dosen (skala 0–100) |
+| Sesi 1 | 18% | BT |
+| Sesi 2a | 18% | BT |
+| Sesi 2b | 18% | BT |
+| Sesi 3a | 18% | BT |
+| Sesi 3b | 18% | BT |
+| **Total** | **100%** | **Belum dihitung** |
 
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**. Nilai akhir ditulis **Belum dihitung** sampai seluruh sesi dan makalah dinilai secara lengkap.
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. BT berarti belum dapat ditetapkan (bukan nol) dan bobot tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia serta selesai dimoderasi dosen.

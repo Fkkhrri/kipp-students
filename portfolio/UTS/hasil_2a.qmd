@@ -2,6 +2,7 @@
 title: "Laporan UTS KIPP 2026 — Versi 2.0"
 subtitle: "Sesi 2a — Kasus 2: Persahabatan dan Profesionalitas"
 author: "Fakhri Athallah Dwi Andeo"
+date: 2026-10-14
 lang: id
 format:
   html:
@@ -18,166 +19,249 @@ execute:
 | NIM | 18225029 |
 | Kelas dan tanggal | K-01; 14 Oktober 2026 |
 | Nomor/judul kasus | Sesi 2a; Kasus 2: Persahabatan dan Profesionalitas |
-| Nama dan ID target | Dimas (K2-04) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Nama dan ID target | Dimas (K2-04) — dimulai dari keadaan baru tanpa mewarisi kepercayaan sesi lain |
+| Sumber penugasan | `kasus_2a_18225029.zip` (`PENUGASAN.md`, `profil_komunikan.md`) |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks |
-| Kasus nyata/fiktif | Skenario tugas kelompok akademik fiktif terstandardisasi |
-| Kelengkapan transkrip | Lengkap (seluruh rangkaian identifikasi, negosiasi, uji ulang, evaluasi, hingga refleksi) |
-| Nama laporan menurut paket | hasil_2a_18225029.qmd |
-| Konfirmasi identitas/ringkasan | Terkonfirmasi pada sesi UTS |
+| Kasus nyata/fiktif | Skenario tugas kelompok akademik fiktif terstandardisasi (tenggat 48 jam) |
+| Kelengkapan transkrip | Lengkap (identifikasi, rencana, simulasi awal, evaluasi sementara, uji ulang, refleksi, dan konfirmasi formal) |
+| Nama laporan menurut paket | `hasil_2a_18225029.qmd` |
+| Konfirmasi identitas/ringkasan | Terkonfirmasi pada [U001](#u001) dan konfirmasi akhir pada [U009](#u009) (konfirmasi bukan verifikasi identitas formal) |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Brief Kasus 2 menetapkan situasi mendesak di mana tenggat pengumpulan tugas besar kelompok tersisa 48 jam lagi. Dimas (rekan satu kelompok sekaligus teman dekat) belum mengirimkan bagian pekerjaannya dan merasa pembagian tugas tidak adil. 
+Kasus 2 menempatkan mahasiswa pada situasi tugas besar kelompok dengan tenggat tersisa **48 jam**. Dimas (K2-04), teman dekat sekaligus rekan satu kelompok, belum mengirimkan bagian modul pemrosesan data analitis dan merasa pembagian tugas tidak adil. Sesi ini dimulai sepenuhnya baru tanpa membawa asumsi atau kepercayaan dari sesi sebelumnya.
 
-Tujuan tindakan:
-1. Membuka komunikasi dua arah tanpa menghakimi guna menjaga hubungan persahabatan dan mereduksi rasa tertekan/defensif rekan kerja.
-2. Memvalidasi keluhan terkait persepsi ketidakadilan pembagian tugas dan mengurai hambatan dependensi teknis.
-3. Menata ulang antarmuka (*interface*) kerja dan batasan modul agar Dimas memperoleh otonomi kerja mandiri yang jelas tanpa saling menunggu.
-4. Menyepakati linimasa pengumpulan parsial sebelum tenggat 48 jam berakhir secara realistis.
+**Pengelolaan tujuan yang saling bertentangan:**
+1. Menyeimbangkan tuntutan profesional menyelesaikan integrasi tugas besar sebelum tenggat 48 jam dengan komitmen menjaga hubungan persahabatan, keadilan beban kerja, dan otonomi rekan tanpa sikap mendesak.
+2. Menyeimbangkan kebutuhan tim mendapatkan kepastian jadwal serah terima dengan hak Dimas menolak pembagian yang tidak proporsional atau menuntut kejelasan antarmuka terlebih dahulu.
 
-Indikator keberhasilan:
-- Dimas secara terbuka menguraikan kendala teknis spesifik yang menghambatnya.
-- Terciptanya kesepakatan restrukturisasi batas tugas (*scope*) dengan dependensi input-output yang terdokumentasi rapi.
-- Tercapainya komitmen waktu penyerahan draf modul pertama dalam 24 jam ke depan.
+**Tujuan tindakan dan indikator operasional:**
+- **Tujuan 1 (Discovery tanpa menghakimi):** Menggali keberatan Dimas terkait dasar pembagian tugas, dependensi yang menghambat, dan kebutuhan ruang kerja sebelum mengusulkan perubahan ([U002](#u002), [U003](#u003)). *Indikator:* hambatan A (kompetensi/keadilan), K (dependensi), dan S (ruang kerja mandiri & *interface*) terungkap dari penuturan Dimas sendiri.
+- **Tujuan 2 (Kontrak antarmuka dan penyeimbangan beban):** Mengunci kontrak skema input–output (*interface contract*), menyediakan data tiruan (*mock data*), dan meredistribusi porsi berlebih secara proporsional ([U004](#u004)). *Indikator:* skema baku disepakati dengan PIC dan batas waktu penyediaan *mock data* dalam 1 jam.
+- **Tujuan 3 (Kesepakatan tenggat bertahap dan batas eskalasi):** Menetapkan jadwal *checkpoint* sebelum H-48 berakhir, kanal klarifikasi, dan aturan penyesuaian bila ditemukan ketidaksesuaian teknis ([U005](#u005), [U007](#u007)). *Indikator:* jadwal serah terima parsial, penanggung jawab masing-masing sub-modul, dan batas waktu eskalasi tercatat jelas.
 
 ## Profil awal komunikator
 
-| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
+| Unsur | Laporan/dugaan awal | Bukti giliran | Kepastian dan batas |
 |---|---|---|---|
-| SWOT subjektif | Kekuatan: pemahaman menyeluruh terhadap arsitektur tugas kelompok. Keterbatasan: kecenderungan ingin menyelesaikan masalah secara cepat sehingga berisiko terkesan mendesak. Peluang: relasi pertemanan yang sudah ada. Ancaman: friksi personal jika rekan merasa disalahkan atas keterlambatan. | Refleksi diri | Terkonfirmasi |
-| Attitude | Menjunjung tinggi tanggung jawab bersama dan profesionalitas tim, dengan tetap mengedepankan empati terhadap beban rekan. | U001, U002 | Terkonfirmasi |
-| Knowledge | Menguasai spesifikasi teknis proyek, namun awalnya belum mengetahui secara mendalam hambatan spesifik yang dialami Dimas. | U001 | Awal sementara |
-| Skill | Mampu menguraikan modul sistem, melakukan restrukturisasi antarmuka kerja, dan mempraktikkan komunikasi asertif yang suportif. | U003, U004 | Teruji dalam simulasi |
-| Preferensi/MBTI jika dilaporkan | INTJ/INTP (logis, terstruktur, menghargai sistem kerja yang efisien dan independen). | Laporan diri | Hipotesis kerja |
-| Karakter, peran, kultur/ko-kultur | Koordinator integrasi teknis kelompok; terbiasa dengan kultur kolaborasi yang mengedepankan logika fungsional dan keterbukaan masalah. | Peran tim | Faktual |
+| SWOT subjektif | Kekuatan: memahami arsitektur integrasi tugas kelompok. Keterbatasan: mudah terdorong langsung mencari solusi teknis saat tenggat mepet sehingga berisiko terkesan mendesak. Peluang: relasi pertemanan awal untuk berdialog jujur. Ancaman: konflik personal jika rekan merasa disalahkan atas keterlambatan. | [U001](#u001) | Laporan diri aktual |
+| Attitude | Menjunjung tanggung jawab bersama dan keadilan beban, sekaligus ingin menjaga persahabatan tanpa manipulasi. | [U001](#u001), [U003](#u003) | Laporan diri dan simulasi |
+| Knowledge | Mengetahui batas tenggat 48 jam dan arsitektur umum tugas, tetapi pada awal sesi belum mengetahui akar hambatan dependensi yang dialami Dimas. | [U001](#u001), [U002](#u002) | Awal sementara |
+| Skill | Mampu merancang kontrak skema data, *mock data*, dan restrukturisasi ruang lingkup tugas; perlu melatih kesabaran menggali keluhan sebelum mengusulkan solusi. | [U004](#u004), [U007](#u007) | Teruji dalam simulasi teks |
+| Preferensi/MBTI jika dilaporkan | Kecenderungan analitis-terstruktur yang mengutamakan kejelasan sistem (laporan diri sementara, bukan diagnosis). | [U001](#u001) | Hipotesis kerja sementara |
+| Karakter, peran, kultur/ko-kultur | Rekan kelompok yang membantu koordinasi integrasi teknis; berinteraksi dalam kultur akademik yang menghargai argumentasi objektif dan pembagian kerja adil. | [U001](#u001) | Faktual |
 
 ## Dugaan awal profil target dan rencana
 
+*Catatan:* Dugaan awal dicatat sebelum pengungkapan profil lengkap Dimas (K2-04) dan belum pasti kebenarannya sebelum dikonfirmasi lewat respons aktual.
+
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Membangun kesepakatan teknis dengan Dimas agar modulnya selesai tepat waktu tanpa merusak persahabatan. | Mengidentifikasi persepsi ketidakadilan (A), ketidakjelasan dependensi (K), dan kebutuhan ruang mandiri (S). | Pendekatan empati non-judgmental, klarifikasi matriks tugas, dan isolasi modul kerja (*modular decoupling*). | Dimas bersedia mengirimkan progres modul. |
-| Attention | Tertutup dan defensif; merasa disudutkan oleh tenggat 48 jam. | Menurunkan persepsi ancaman (*Threat*) dengan menegaskan kepentingan pertemanan di awal percakapan. | Sapaan santai personal dan pertanyaan eksplorasi beban kerja. | Dimas merespons dan mengutarakan pandangannya. |
-| Interest | Menganggap sistem pembagian tugas kelompok timpang dan merugikan dirinya. | Mendengarkan aktif (*active listening*) dan membedah struktur pembagian tugas secara objektif bersama-sama. | Permintaan masukan jujur mengenai bagian mana yang dirasa berat. | Dimas memaparkan ketidakjelasan batas modulnya. |
-| Desire | Menginginkan otonomi kerja penuh tanpa terganggu oleh keterlambatan atau dependensi dari anggota tim lain. | Mengonfirmasi restrukturisasi kontrak antarmuka (*interface contract/mock data*). | Penawaran pembuatan dummy data/stub antarmuka bersama. | Dimas menyatakan format tersebut masuk akal. |
-| Action | Menahan pengiriman draf pekerjaan. | Menyepakati tenggat bertahap (checkpoint 24 jam) dan saluran pembaruan progres yang santai. | Jadwal serah terima modul dan kanal komunikasi pembaruan ringkas. | Dimas berkomitmen mengirimkan draf modul sesuai jadwal baru. |
+| Target | Menyepakati penataan ulang pembagian kerja dan jadwal serah terima yang adil dalam sisa 48 jam sambil menjaga relasi persahabatan. | Menggali persepsi ketidakadilan (A), memetakan dependensi (K), dan menyiapkan ruang kerja mandiri + *interface* (S). | Pembuka non-judgmental, *discovery* fakta, koreksi dugaan, dan opsi kontrak antarmuka. | Dimas bersedia menjelaskan hambatan dan menyepakati jadwal realistis. |
+| Attention | Dugaan awal Dimas bersikap waspada atau menunda karena tertekan tenggat 48 jam. | Menurunkan rasa disudutkan dengan memisahkan masalah koordinasi dari penilaian pribadi. | Menghargai sikap kritis dan menanyakan langsung dasar keberatannya. | Dimas membuka alasan ketidakadilan yang dirasakannya. |
+| Interest | Meragukan apakah pembagian tugas sesuai kompetensi dan dependensinya jelas. | Mengakui kekurangan koordinasi awal tim dan mengklarifikasi dependensi input–output secara faktual. | Pengakuan jujur atas celah tim + pertanyaan klarifikasi dependensi. | Dimas merinci dependensi skema yang menghambat pengerjaannya. |
+| Desire | Membutuhkan kepastian ruang kerja mandiri tanpa terblokir keterlambatan anggota lain. | Menawarkan kontrak skema baku, *mock data*, dan redistribusi beban dengan hak penuh untuk mengoreksi atau menolak. | Proposal *interface decoupling* dengan PIC dan batas waktu konkret. | Dimas menilai opsi tersebut rasional dan proporsional. |
+| Action | Belum mengirimkan bagian tugas karena batas kerja belum terkunci. | Menetapkan jadwal *checkpoint*, PIC perbaikan skema, dan prosedur eskalasi bila ada kendala teknis. | Kesepakatan jadwal tertulis dan penyesuaian cepat saat uji ulang. | Komitmen waktu serah terima yang realistis. |
 
 # C) Skrip Percakapan
 
-### U001 - Mahasiswa - Pembuka & Validasi Relasional
-Hai Dimas, santai sejenak ya. Saya perhatikan waktu kita sisa 48 jam menuju deadline tugas besar, tapi saya menghubungi kamu bukan buat mendesak atau menuntut. Sebagai teman satu tim, saya ingin mengecek kabarmu dulu. Apakah ada bagian dari pembagian tugas kemarin yang dirasa kurang pas atau ada kendala teknis yang bikin pengerjaannya terhambat?
+### AI001 — Fasilitator — Identifikasi dan Konfirmasi Sesi Baru {#ai001}
 
-### AI001 - Dimas (K2-04) - Pengungkapan Awal & Skeptisisme
-Dimas menghela napas, nada bicaranya agak dingin namun defensivitasnya mulai melunak:
-"Jujur saja, pembagian kemarin itu tidak adil. Saya diberi bagian modul pemrosesan data analitis yang dependensinya tidak jelas. Saya harus menunggu output skema database dari anak lain yang sampai sekarang belum beres, tapi kalau proyek ini telat, seolah-olah saya yang jadi penyebabnya karena belum submit kode. Buat apa saya kerja keras kalau dependensi sistemnya saja berantakan?"
+Selamat datang pada Sesi 2a (Kasus 2: Persahabatan dan Profesionalitas, tenggat 48 jam). Sesi ini dimulai baru dengan tokoh Dimas (K2-04). Mohon konfirmasi identitas, tujuan yang ingin Anda jaga, serta indikator keberhasilan awal Anda.
 
-### U002 - Mahasiswa - Klarifikasi Masalah & Pengakuan Beban
-Kamu benar sekali, Dimas. Itu kritik yang sangat valid. Tidak adil kalau kamu dituntut menyelesaikan algoritma analitis sementara skema input yang kamu butuhkan belum dikunci oleh anggota tim lain. Saya minta maaf karena integrasi awal kita kurang memperhatikan dependensi ini. Wajar sekali kamu merasa terhambat kalau posisinya seperti itu.
+### U001 — Mahasiswa — Identifikasi, Konflik Tujuan, dan Indikator Operasional {#u001}
 
-### AI002 - Dimas (K2-04) - Penurunan Defensivitas & Penjelasan Kebutuhan
-Raut muka Dimas terlihat lebih tenang mendengar pengakuan tersebut:
-"Syukurlah kalau kamu paham. Masalahnya saya tidak bisa kerja kalau tiap sebentar format datanya berubah-ubah. Saya butuh ruang kerja yang mandiri. Kalau memang mau modul ini selesai, saya butuh kepastian bentuk interface input-nya sekarang juga, biar saya tidak perlu menunggu modul lain selesai dulu."
+Saya Fakhri Athallah Dwi Andeo, NIM 18225029. Pada Sesi 2a ini saya menghadapi tenggat tugas kelompok tersisa 48 jam, sementara rekan sekaligus teman dekat saya, Dimas, belum mengirimkan bagiannya dan merasa pembagian tugas tidak adil.
 
-### U003 - Mahasiswa - Solusi Teknis & Kontrak Antarmuka (Decoupling)
-Bagaimana kalau solusinya begini:
-1. Dalam 1 jam ke depan, saya dan kamu tetapkan satu kontrak JSON/data schema yang baku untuk input dan output modulmu.
-2. Saya akan buatkan data dummy (mock data) sesuai schema itu sekarang juga, jadi kamu bisa langsung fokus koding dan testing modul analitismu secara 100% mandiri di environment lokalmu tanpa perlu menunggu modul lain beres.
-3. Untuk porsi tugas yang terlalu berat, sub-modul visualisasi laporannya biar saya atau rekan lain yang ambil alih, jadi kamu cukup fokus pada *core logic* algoritmanya saja.
-Apakah solusi ini memberikan ruang kerja mandiri yang kamu butuhkan?
+Dua tujuan yang harus saya kelola bersamaan adalah menyelesaikan integrasi tugas tepat waktu sebelum 48 jam tanpa mengorbankan hubungan persahabatan dan prinsip keadilan beban. Saya sadar kelemahan saya saat tenggat mepet adalah ingin langsung menyodorkan solusi teknis. Karena itu, saya akan menggali fakta dari Dimas lebih dulu. Indikator operasional saya: akar ketidakadilan dan hambatan teknis teridentifikasi jelas, kontrak pembagian dan antarmuka disepakati dengan PIC serta *checkpoint* H-24, dan tersedia batas eskalasi jika muncul kendala baru.
 
-### AI003 - Dimas (K2-04) - Penerimaan & Kesepakatan
-Dimas mengangguk setuju, sikap skeptisnya berganti menjadi fokus pemecahan masalah:
-"Nah, kalau pakai mock data dan interface yang dikunci dari awal, itu masuk akal dan rasional. Saya tidak perlu pusing memikirkan keterlambatan modul lain. Kalau sub-modul visualisasi diambil alih, beban saya jadi proporsional. Saya bisa selesaikan core logic analitisnya dalam 24 jam ke depan, besok jam 20.00 saya push ke branch saya."
+### AI002 — Dimas (K2-04) — Pembuka Tokoh {#ai002}
 
-### U004 - Mahasiswa - Konfirmasi Jadwal & Dukungan Berkelanjutan
-Kesepakatan yang mantap, Dimas. Besok jam 20.00 kita review bareng hasil push kodinganmu ya. Kalau di tengah pengerjaan malam ini ada struktur data yang perlu disesuaikan, kabari saja di grup atau chat pribadi saya langsung, nanti saya bantu sinkronkan. Terima kasih banyak atas masukannya yang bikin pembagian tugas kita jauh lebih rapi.
+Dimas menatap daftar pembagian tugas di layarnya dengan nada datar dan kritis:
 
-### AI004 - Fasilitator - Uji Ulang (Kendala Teknis Baru)
-Keesokan harinya pukul 15.00 (5 jam sebelum checkpoint yang disepakati), Dimas mengirim pesan singkat:
-"Fakhri, mock data yang kamu kirim kemarin ternyata ada inkonsistensi tipe data di field timestamp dan null-handling pada array transaksi. Modul saya jadi crash saat stress test. Kalau ini belum jelas standarnya, pengerjaan saya bakal molor melewati jam 20.00."
+"Apa bukti pendekatan ini lebih baik?"
 
-### U005 - Mahasiswa - Respons Cepat Uji Ulang
-Terima kasih infonya, Dimas. Bagus kamu temukan inkonsistensi ini lebih awal sebelum final build. Standar perbaikannya langsung saya tetapkan sekarang:
-1. Field timestamp kita kunci format baku ISO-8601 (UTC).
-2. Field array transaksi wajib mengembalikan array kosong `[]` jika tidak ada transaksi, bukan `null`.
-File mock data versi revisi sudah saya update di repo 5 menit yang lalu. Untuk kompensasi waktu debugging barusan, kamu tidak perlu terburu-buru mengejar jam 20.00; draf kode bisa kamu push maksimal jam 22.00 malam ini agar kamu tetap punya waktu istirahat yang cukup.
+### U002 — Mahasiswa — Validasi Sikap Kritis dan Discovery Hambatan A {#u002}
 
-### AI005 - Dimas (K2-04) - Resolusi Final & Komitmen
-"Sip, konfirmasinya cepat dan jelas. Format ISO-8601 dan empty array sudah saya terapkan di skrip parsing saya. Jam 21.30 draf kode final sudah siap di-push. Masalah selesai."
+Pertanyaan yang masuk akal, Dimas, dan saya tidak datang untuk menyuruhmu langsung menyetujui pembagian kemarin atau menuntut bagianmu detik ini juga. Saya ingin menjaga pertemanan sekaligus memastikan kerja kita adil buat semua orang. Sebelum kita bahas perubahan apa pun, boleh kamu tunjukkan dulu bagian mana dari pembagian kemarin yang menurutmu tidak sesuai kompetensi atau tidak proporsional?
+
+### AI003 — Dimas (K2-04) — Pengungkapan Hambatan A dan K {#ai003}
+
+Nada suara Dimas sedikit melunak meski tetap lugas:
+
+"Saya diberi modul pemrosesan data analitis sekaligus sub-modul visualisasi laporan. Secara kompetensi saya bisa mengerjakan logika analitisnya, tapi kemarin pembagian dibuat tanpa mengecek dependensi. Skema basis data dari anggota lain sampai hari ini masih berubah-ubah. Jadi bukan saja porsi saya terlalu berat dibanding yang lain, saya juga tidak punya dasar input yang pasti. Kalau proyek ini terlambat, nanti kesannya saya yang menghambat."
+
+### U003 — Mahasiswa — Koreksi Dugaan Awal dan Discovery Hambatan S {#u003}
+
+Terima kasih sudah bicara terus terang, Dimas. Saya perlu mengakui dan mengoreksi dugaan awal saya: sebelum bicara denganmu, saya sempat menduga keterlambatan terjadi karena kamu menunda pengerjaan di tengah tenggat 48 jam. Ternyata persoalannya ada pada cacat koordinasi awal tim kita—bebanmu memang digabungkan dua sub-modul sekaligus, dan skema input dari hulu belum dikunci sehingga kamu terblokir.
+
+Supaya perbaikan yang kita buat nanti benar-benar menjawab kendalamu dan bukan tebakan saya sendiri, bentuk kejelasan antarmuka dan ruang kerja seperti apa yang kamu perlukan agar kamu bisa bekerja efektif dalam sisa waktu yang ada?
+
+### AI004 — Dimas (K2-04) — Pengungkapan Hambatan S {#ai004}
+
+"Saya tidak masalah fokus pada logika analitisnya, asalkan dua hal jelas: pertama, ada kontrak format input–output yang dikunci sekarang juga supaya saya bisa bekerja mandiri tanpa menunggu modul lain selesai; kedua, porsi tugasnya sebanding dengan waktu 48 jam yang tersisa, jadi saya tidak ikut dibebani sub-modul visualisasi yang sifatnya di hilir."
+
+### U004 — Mahasiswa — Opsi Kontrak Antarmuka, Redistribusi Beban, dan Hak Memilih {#u004}
+
+Permintaanmu rasional dan adil, Dimas. Ini opsi penataan ulang yang bisa saya tawarkan—kamu bebas mengoreksi atau menolak bagian yang menurutmu belum pas:
+
+1. **Redistribusi Beban (PIC Jelas):** Sub-modul visualisasi laporan saya ambil alih bersama rekan lain agar fokusmu cukup pada *core logic* analitis saja. Saya sudah mengecek jadwal saya sendiri: saya punya slot kosong malam ini 3 jam dan besok siang 2 jam untuk menggarap integrasi dan visualisasi tersebut.
+2. **Kontrak Antarmuka & *Mock Data*:** Dalam 1 jam ke depan (maksimal pukul 19.00 WIB hari ini), kita kunci bersama satu skema JSON input–output tertulis, lalu saya buatkan *mock data* sesuai skema itu agar kamu dapat mengerjakan dan menguji modul analitis secara mandiri di lingkungan lokalmu tanpa harus menunggu modul basis data selesai. Tentu ini tidak menjamin nol kesalahan integrasi di akhir, tetapi menghilangkan hambatan saling tunggu saat ini.
+3. **Batas Perubahan:** Setelah skema dikunci pukul 19.00 WIB, perubahan format dari modul lain harus melalui persetujuanmu terlebih dahulu.
+
+Menurutmu, apakah pembagian ruang lingkup dan kontrak skema ini sudah menjawab kebutuhan ruang kerja mandirimu, atau ada syarat lain yang perlu ditambahkan?
+
+### AI005 — Dimas (K2-04) — Tanggapan Positif dan Permintaan Kejelasan Jadwal {#ai005}
+
+Dimas memperhatikan rincian tersebut lalu mengangguk:
+
+"Kalau visualisasi diambil alih dan skema JSON plus *mock data* tersedia jam 19.00 malam ini, bebannya jadi proporsional dan masuk akal. Saya bisa mengerjakan *core logic* analitisnya secara mandiri. Tinggal satu hal: kapan *checkpoint* pengumpulannya, dan apa mekanismenya kalau di tengah jalan ternyata ada bagian skema atau *mock data* yang bermasalah?"
+
+### U005 — Mahasiswa — Kesepakatan PIC, Checkpoint, dan Batas Eskalasi (Action) {#u005}
+
+Ini rincian jadwal dan jalur eskalasinya supaya sama-sama pegang kepastian:
+
+- **Hari ini, pukul 19.00 WIB (PIC: Fakhri):** Mengunggah dokumen kontrak skema JSON dan berkas *mock data* ke repositori tim, lalu mengirim ringkasan ke chat untuk kamu cek 10 menit.
+- **Besok, pukul 15.00 WIB (*Checkpoint* Awal):** Jika ada ketidaksesuaian tipe data atau kendala skema, kamu cukup kirim pesan singkat ke saya (batas waktu respons saya maksimal 30 menit pada rentang pukul 08.00–21.00 WIB) agar segera kita selaraskan sebelum menumpuk.
+- **Besok, pukul 20.00 WIB (PIC: Dimas — H-24):** Mengunggah draf *core logic* analitis ke *branch* milikmu untuk uji integrasi awal. Jika muncul hambatan tak terduga dari sisi skema tim, jadwal ini akan kita sesuaikan secara adil, bukan dibebankan sepihak kepadamu.
+
+Apakah jadwal dan jalur eskalasi ini sesuai dengan rencanamu?
+
+### AI006 — Dimas (K2-04) — Konfirmasi Kesepakatan Awal {#ai006}
+
+"Jelas dan terukur. Saya tunggu kontrak skema dan *mock data* jam 19.00 malam ini. Kalau skemanya sudah sesuai, besok jam 20.00 draf *core logic* saya unggah ke *branch* saya."
+
+### AI007 — Fasilitator — Evaluasi Sementara {#ai007}
+
+Sebelum masuk ke tahap uji ulang, silakan lakukan evaluasi sementara: pisahkan fakta yang telah terkonfirmasi dari respons Dimas dan asumsi yang masih belum terbukti.
+
+### U006 — Mahasiswa — Evaluasi Sementara (Fakta vs Asumsi Belum Terbukti) {#u006}
+
+Fakta yang sudah terkonfirmasi: (1) akar keberatan Dimas adalah beban ganda (analitis + visualisasi) dan ketiadaan kontrak skema yang stabil ([AI003](#ai003)); (2) Dimas bersedia menangani *core logic* analitis dengan tenggat besok pukul 20.00 WIB apabila skema JSON + *mock data* dikunci pukul 19.00 WIB dan visualisasi dialihkan ([AI004](#ai004), [AI006](#ai006)).
+
+Asumsi yang **belum terbukti**: (1) *mock data* yang saya buat belum tentu bebas dari cacat format saat dipakai dalam pengujian nyata; (2) kesediaan anggota tim lain mematuhi skema yang dikunci pukul 19.00 WIB masih perlu dipastikan di luar percakapan berdua ini.
+
+### AI008 — Fasilitator — Uji Ulang (Hambatan Baru Terkait Interface & Ruang Kerja Mandiri / S) {#ai008}
+
+Keesokan harinya pukul 15.00 WIB (5 jam sebelum *checkpoint* pukul 20.00), Dimas mengirim pesan singkat dengan nada tegas:
+
+"Fakhri, *mock data* yang kamu unggah semalam ternyata punya inkonsistensi tipe data pada kolom `timestamp` dan masih menghasilkan `null` di beberapa array transaksi, sehingga skrip *parsing* saya gagal saat diuji. Kalau kontrak tipe datanya belum dikunci rapi, ruang kerja saya terganggu lagi dan saya tidak mungkin mengejar jam 20.00."
+
+### U007 — Mahasiswa — Adaptasi Uji Ulang, Akuntabilitas Kesalahan, dan Penyesuaian Tenggat {#u007}
+
+Terima kasih sudah langsung melaporkan temuannya di *checkpoint* pukul 15.00, Dimas. Itu murni kelalaian verifikasi saya saat membuat *mock data* semalam, jadi wajar kalau pengerjaanmu terhambat dan saya tidak akan memaksakan tenggat jam 20.00.
+
+Langkah perbaikan konkret yang langsung saya kerjakan sekarang:
+1. **Kunci Standar Tipe Data (PIC: Fakhri, selesai maksimal pukul 15.30 WIB):** Kolom `timestamp` kita kunci ke format baku ISO-8601 UTC (`YYYY-MM-DDTHH:MM:SSZ`), dan kolom array transaksi wajib mengembalikan array kosong `[]` (bukan `null`) bila tidak ada transaksi. Saya jalankan skrip pengecekan skema sederhana terlebih dahulu sebelum mengunggah revisi agar inkonsistensi serupa tidak terulang.
+2. **Penyesuaian Tenggat yang Adil:** Sebagai kompensasi waktu *debugging* yang terbuang akibat kesalahan *mock data* saya, tenggat unggah draf kita geser dari pukul 20.00 menjadi **maksimal pukul 22.00 WIB malam ini**—atau jika kamu merasa masih butuh penyesuaian lain setelah mencoba berkas revisi pukul 15.30, kabari saya supaya kita atur ulang jadwal integrasi tanpa mengorbankan waktu istirahatmu.
+
+Apakah standar perbaikan dan pergeseran jadwal ke pukul 22.00 ini cukup memulihkan ruang kerja mandirimu?
+
+### AI009 — Dimas (K2-04) — Pemeriksaan Respons Aktual Pasca-Adaptasi {#ai009}
+
+"Baik, karena kamu langsung mengakui sumber kesalahannya, mengunci standar ISO-8601 dan `[]`, serta menggeser tenggat secara realistis tanpa memaksa jam 20.00, saya bisa lanjut kerja dengan tenang. Begitu revisi *mock data* masuk jam 15.30 dan lolos uji *parsing*, saya targetkan unggah draf antara jam 21.30 sampai 22.00 malam ini."
+
+### AI010 — Fasilitator — Pertanyaan Refleksi Relasional {#ai010}
+
+Simulasi dan uji ulang selesai. Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, apa bukti responsnya, strategi mana yang efektif atau berisiko, serta bagaimana transfer dan batas penerapannya?
+
+### U008 — Mahasiswa — Refleksi Kritis dan Lesson Learned {#u008}
+
+Pesan yang paling membantu rasa dipercaya dan dipedulikan adalah pengakuan terbuka atas koreksi dugaan awal di [U003](#u003), transparansi jadwal kerja saya sendiri saat mengambil alih sub-modul visualisasi di [U004](#u004), serta pengakuan jujur atas kelalaian *mock data* disertai pergeseran tenggat yang manusiawi di [U007](#u007). Buktinya terlihat dari respons Dimas yang beralih dari skeptis di [AI002](#ai002) menjadi terbuka menguraikan akar hambatan di [AI003](#ai003), menyepakati jadwal di [AI006](#ai006), dan tetap kooperatif meski sempat terhambat cacat *mock data* pada [AI009](#ai009).
+
+Pendekatan yang berisiko dalam kasus ini adalah kecenderungan saya sebelumnya mengira keterlambatan berarti menunda pekerjaan ([U003](#u003)), serta kurangnya pemeriksaan validasi skema saat menyiapkan *mock data* pertama hingga memicu kendala di [AI008](#ai008). Jika di [U007](#u007) saya bersikap defensif atau tetap memaksakan tenggat 20.00 WIB, kepercayaan relasional kemungkinan langsung runtuh.
+
+Strategi *interface decoupling*, redistribusi beban transparan, dan penyesuaian tenggat berbasis akuntabilitas ini dapat ditransfer pada proyek perangkat lunak tim maupun kerja lintas divisi yang memiliki ketergantungan hulu–hilir. Namun batas penerapannya jelas: pemisahan antarmuka teknis saja **tidak cukup** apabila hambatan rekan ternyata berasal dari ketidaktahuan prosedur langkah demi langkah (yang lebih membutuhkan panduan tertulis dan contoh konkret) atau krisis pribadi/emosional yang memerlukan dukungan personal terlebih dahulu.
+
+Saya juga membedakan secara tegas bahwa kesepakatan pada [AI006](#ai006) dan [AI009](#ai009) baru merupakan komitmen dalam simulasi teks; kelulusan uji integrasi nyata lintas seluruh anggota tim tetap memerlukan pembuktian di repositori proyek sebenarnya.
+
+### AI011 — Fasilitator — Konfirmasi Ringkasan Akhir dan Batas Bukti {#ai011}
+
+Apakah Anda mengonfirmasi bahwa seluruh transkrip [U001](#u001)–[U008](#u008), evaluasi, dan batas bukti simulasi teks pada Sesi 2a ini sudah akurat?
+
+### U009 — Mahasiswa — Konfirmasi Formal Akhir {#u009}
+
+Saya, Fakhri Athallah Dwi Andeo (18225029), mengonfirmasi bahwa seluruh transkrip, koreksi dugaan, adaptasi uji ulang, dan refleksi Sesi 2a di atas sudah akurat. Saya mengakui batas bukti bahwa sesi ini adalah simulasi teks tanpa observasi nonverbal dan tanpa pelaksanaan integrasi kode nyata di luar percakapan.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
+Tujuan sesi tercapai dalam ruang lingkup simulasi teks: akar keluhan ketidakadilan dan dependensi terungkap tanpa eskalasi konflik ([U002](#u002), [AI003](#ai003)), beban kerja diseimbangkan disertai kontrak skema JSON dan *mock data* ([U004](#u004), [AI006](#ai006)), serta gangguan *interface* pada uji ulang terselesaikan dengan respons kooperatif aktual ([U007](#u007), [AI009](#ai009)). Hasil ini tetap dibedakan dari pelaksanaan penggabungan kode nyata di luar simulasi.
+
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Memandang keterlambatan Dimas sebagai ancaman (*Threat*) kegagalan deadline tim; Dimas memandang pembagian kerja sebagai eksploitasi tidak adil. | Diubah menjadi peluang (*Opportunity*) perbaikan arsitektur modular tim melalui isolasi kontrak dependensi data (*mocking*). | U002, U003, U005 | Terbukti dari hilangnya resistensi dan terciptanya kerja sama konkret |
-| Attitude | Dimas bersikap dingin, skeptis terhadap janji tim, dan defensif. Komunikator cemas akan tenggat 48 jam. | Terbentuk sikap saling menghargai otonomi profesional, transparansi teknis, dan komunikasi terbuka yang bersahabat. | U001, U004, AI003 | Perubahan sikap nyata dari nada percakapan target |
-| Knowledge | Dimas dan tim terhambat oleh ketidakjelasan dependensi skema data antar-modul. | Tercipta kejelasan parameter (*interface schema*, tipe data timestamp, dan penanganan null). | U003, U005 | Dokumentasi spesifikasi teknis disepakati bersama |
-| Skill | Terjebak dalam kebuntuan koordinasi kerja linear yang saling memblokir (*blocking dependency*). | Mendemonstrasikan keterampilan de-eskalasi konflik, pemisahan dependensi sistem (*decoupling*), serta manajemen krisis waktu. | U003, U005 | Eksekusi nyata dalam memecahkan kendala uji ulang |
+| Kesimpulan SWOT | Komunikator melihat keterlambatan sebagai ancaman tenggat; Dimas melihat pembagian awal sebagai beban tidak adil tanpa kepastian input. | Kedua pihak melihat kontrak antarmuka dan redistribusi tugas sebagai peluang penyelesaian tepat waktu yang adil. | [U003](#u003), [U004](#u004), [AI006](#ai006) | Respons dalam simulasi teks; hasil integrasi nyata belum terjadi |
+| Attitude | Dimas skeptis terhadap dasar pembagian tugas; komunikator sempat berasumsi rekan menunda kerja. | Saling menghargai otonomi dan akuntabilitas, termasuk saat muncul kesalahan *mock data*. | [AI002](#ai002) → [AI005](#ai005), [U007](#u007) → [AI009](#ai009) | Teramati dari perubahan nada respons teks |
+| Knowledge | Dependensi input–output belum jelas dan standar tipe data belum dikunci. | Kontrak JSON, format `timestamp` ISO-8601 UTC, dan aturan array kosong `[]` terdefinisi eksplisit. | [U004](#u004), [U007](#u007) | Klarifikasi teknis tertulis dalam dialog |
+| Skill | Kerja tim tersendat oleh ketergantungan linear antar-modul. | Mendemonstrasikan *discovery*, *interface decoupling*, akuntabilitas perbaikan, dan negosiasi ulang jadwal di bawah tekanan. | [U004](#u004), [U005](#u005), [U007](#u007) | Teruji dalam simulasi dan uji ulang; eksekusi *coding* riil di luar sesi |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| E1 (U001 / AI001) | Dimas defensif karena merasa akan disalahkan atas keterlambatan (A-Skeptis). | Membuka percakapan dengan nada peduli, menanyakan kabar, dan meminta umpan balik tanpa tuduhan. | Dimas meluapkan unek-unek mengenai dependensi yang berantakan dan rasa ketidakadilan. | Rasa aman psikologis target meningkat; hambatan A mulai terbuka. | Tidak membela diri, melainkan memfokuskan perhatian pada substansi keluhan target. |
-| E2 (U002, U003 / AI002, AI003) | Dimas membutuhkan kepastian otonomi dan kejelasan antarmuka (K-Dependensi, S-Otonomi). | Memvalidasi kebenaran keluhan target, menawarkan mock data untuk kerja mandiri, dan meredistribusi porsi tugas visualisasi. | Dimas langsung menyetujui, menyebut pendekatan tersebut rasional, dan memberi komitmen waktu 24 jam. | Hambatan K dan S teratasi melalui solusi teknis konkret; kesepakatan Action tercapai. | Menyusun kontrak input-output independen agar tidak ada ketergantungan antar-anggota. |
-| E3 (U005 / AI004, AI005) | Kendala baru pada uji ulang: bug inkonsistensi tipe data pada mock data. | Merespons secara presisi tanpa menyalahkan, menetapkan standar teknis seketika, dan memperpanjang batas waktu secara fleksibel. | Dimas puas, menerapkan perbaikan, dan memajukan estimasi penyelesaian ke jam 21.30. | Kematangan integrasi teknis dan kepercayaan relasional teruji di bawah tekanan waktu. | Memberikan kelonggaran tenggat 2 jam untuk menjaga kualitas kerja dan ketenangan rekan. |
+| E1 ([AI002](#ai002), [U002](#u002), [AI003](#ai003)) | Dimas skeptis terhadap keadilan pembagian ("Apa bukti pendekatan ini lebih baik?"). | Menghargai pertanyaan kritis, menegaskan tidak menuntut seketika, dan bertanya letak ketidakadilan. | Dimas mengungkap beban ganda (analitis + visualisasi) dan skema hulu yang berubah-ubah. | Defensivitas turun; hambatan A dan K teridentifikasi. | Mengakui dan mengoreksi asumsi awal diri sendiri di [U003](#u003). |
+| E2 ([U003](#u003), [AI004](#ai004)) | Dimas memerlukan kejelasan ruang kerja mandiri dan antarmuka (S). | Mengoreksi dugaan awal, mengakui celah koordinasi tim, dan menanyakan syarat antarmuka yang dibutuhkan. | Dimas menyebut dua syarat: kontrak input–output terkunci dan penghapusan beban visualisasi. | Hambatan S terungkap spesifik dan operasional. | Menyusun proposal *decoupling* + redistribusi beban proporsional. |
+| E3 ([U004](#u004), [U005](#u005), [AI005](#ai005), [AI006](#ai006)) | Dimas siap bekerja jika *mock data*, jadwal, dan jalur eskalasi jelas. | Mengambil alih visualisasi secara transparan, mengunci jadwal 19.00 WIB + *checkpoint* 15.00 + draf 20.00, serta memberi hak koreksi. | Dimas menyetujui skema dan jadwal pengerjaan. | Syarat *Action* terpenuhi secara terukur. | Melakukan evaluasi sementara fakta vs asumsi di [U006](#u006). |
+| E4 ([AI008](#ai008), [U007](#u007), [AI009](#ai009)) | Uji ulang: *mock data* memiliki cacat `timestamp` dan `null` sehingga mengancam ruang kerja mandiri dan jadwal 20.00. | Mengakui kesalahan verifikasi sendiri, mengunci standar ISO-8601 & `[]` maksimal 15.30 WIB, dan menggeser tenggat secara adil ke 22.00 WIB. | Dimas tenang kembali dan menargetkan unggah draf pukul 21.30–22.00 setelah uji *parsing* lolos. | Kepercayaan relasional dan kejelasan antarmuka pulih di bawah tekanan. | Menambahkan pengecekan skema sebelum mengunggah revisi *mock data*. |
+
+*Perbandingan dugaan awal dengan profil tokoh:* Dugaan awal bahwa Dimas menunda karena tekanan tenggat terbukti keliru; fakta di [AI003](#ai003) dan [AI004](#ai004) menunjukkan hambatannya bersumber pada beban ganda, dependensi tak terkunci, dan kebutuhan ruang kerja mandiri—selaras dengan konfigurasi fiktif K2-04 yang menekankan kompetensi, otonomi, dan alasan kritis.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U001 | Memisahkan urgensi tugas dari nilai pertemanan ("mengecek kabarmu dulu, bukan menuntut"). | Dimas melunakkan kekakuan dan bersedia menceritakan akar masalahnya secara jujur. | Rasa aman meningkat dari Rendah ke Sedang. | Menghilangkan kecurigaan bahwa komunikasi hanya bertujuan mencari kambing hitam. |
-| U002 | Mengakui kelemahan koordinasi tim secara jujur ("Kamu benar sekali... saya minta maaf"). | Dimas berhenti menggunakan nada sinis dan mulai memaparkan kebutuhan operasionalnya. | Kepercayaan meningkat ke tingkat Tinggi. | Validasi atas persepsi keadilan mengembalikan motivasi kerja target. |
-| U005 | Memberikan toleransi waktu istirahat dan penyesuaian deadline yang manusiawi. | Dimas berkomitmen menyelesaikan lebih cepat dari batas toleransi baru (jam 21.30). | Hubungan persahabatan dan respek profesional terjaga utuh. | Bukti bahwa kepedulian tulus memicu tanggung jawab mandiri yang lebih tinggi. |
+| [U002](#u002), [U003](#u003) → [AI003](#ai003), [AI004](#ai004) | Memisahkan masalah koordinasi dari penilaian pribadi dan jujur mengoreksi asumsi diri. | Dimas melunakkan nada dan memaparkan syarat kerja mandirinya secara rinci. | Rasa aman: Rendah → Sedang; keterbukaan: Rendah → Tinggi. | Menghormati keadilan dan nalar kritis menurunkan defensivitas tanpa basa-basi. |
+| [U004](#u004), [U005](#u005) → [AI006](#ai006) | Bantuan konkret mengambil alih sub-modul visualisasi disertai transparansi slot waktu sendiri dan hak menolak. | Dimas menerima pembagian baru dan menetapkan komitmen unggah pukul 20.00. | Kepercayaan: Sedang → Tinggi (berbasis tindakan konkret). | Dukungan nyata mengubah persepsi ketidakadilan menjadi peluang kolaborasi. |
+| [U007](#u007) → [AI009](#ai009) | Mengakui kelalaian *mock data* tanpa membela diri dan memberi kelonggaran tenggat demi menjaga istirahat rekan. | Dimas kembali tenang dan berkomitmen menyelesaikan antara 21.30–22.00 WIB. | Rasa dipedulikan & kepercayaan: bertahan Tinggi meski sempat terjadi gangguan teknis. | Konsistensi akuntabilitas menjaga persahabatan; bukti teks tidak menyimpulkan motif batin. |
 
 ## Uji ulang dan pembelajaran
 
-Pada tahap uji ulang, simulator memunculkan kendala teknis realistis: kegagalan parsing pada mock data akibat perbedaan tipe data *timestamp* dan nilai *null*. Pembelajaran utama yang diperoleh adalah bahwa kesepakatan konseptual awal belum menjamin kelancaran teknis tanpa adanya spesifikasi detail. Penanganan mahasiswa yang tanggap, tidak defensif, dan segera memperbarui berkas acuan dalam hitungan menit membuktikan bahwa kombinasi pemecahan masalah teknis yang lugas dengan dukungan relasional yang suportif mampu mencegah eskalasi konflik di masa-masa kritis.
+Pada uji ulang ([AI008](#ai008)), muncul hambatan baru yang langsung menyentuh hambatan S (ruang kerja mandiri dan *interface* jelas): *mock data* yang disiapkan ternyata tidak konsisten pada kolom `timestamp` dan menghasilkan `null` sehingga *parsing* gagal. Alih-alih menyalahkan atau mempertahankan tenggat lama, mahasiswa pada [U007](#u007) langsung mengambil tanggung jawab, menetapkan standar teknis pasti (ISO-8601 UTC dan `[]`) dengan tenggat perbaikan 30 menit, menambahkan langkah validasi skema sebelum unggah ulang, serta menggeser tenggat Dimas ke pukul 22.00 WIB. Respons aktual di [AI009](#ai009) membuktikan bahwa akuntabilitas cepat dan penyesuaian tenggat yang adil menjaga stabilitas relasi. Keterbatasannya, kesepakatan ini masih memerlukan sinkronisasi dengan anggota tim penyusun basis data di luar sesi.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U003, U004 | Menyeimbangkan tenggat krisis 48 jam dengan pemulihan relasi persahabatan secara konsisten. |
-| Persepsi dan validasi profil/status | 4 | U002, U003 | Mengenali secara akurat kebutuhan profil analitis akan kejelasan antarmuka dan pembagian beban yang adil. |
-| Pemilihan dan urutan repertoar | 4 | U001 -> U002 -> U003 -> U005 | Bergerak teratur dari penenangan emosi, pengakuan fakta, perancangan solusi struktural, hingga asistensi teknis. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U001, U003, U005 | Komunikasi lugas, solutif, menghormati otonomi rekan, serta menunjukkan kepedulian nyata tanpa kepalsuan. |
-| Evaluasi dan adaptasi | 4 | U005 | Menyesuaikan batas waktu dan menyelesaikan ambiguitas tipe data secara instan saat uji ulang terjadi. |
-| Refleksi dan lesson learned | 4 | Refleksi akhir | Sintesis mendalam mengenai pemisahan relasi persahabatan dan profesionalitas dalam manajemen proyek. |
+| Tujuan dan konteks | BT | [U001](#u001), [U004](#u004), [U005](#u005) | Menunggu moderasi dosen. Mengelola konflik tenggat 48 jam vs keadilan/persahabatan dengan indikator operasional jelas. |
+| Persepsi dan validasi profil/status | BT | [U002](#u002), [U003](#u003), [U006](#u006) | Menunggu moderasi dosen. Menggali fakta sebelum solusi, mengoreksi dugaan keliru, dan memisahkan fakta vs asumsi. |
+| Pemilihan dan urutan repertoar | BT | [U002](#u002) → [U003](#u003) → [U004](#u004) → [U005](#u005) → [U007](#u007) | Menunggu moderasi dosen. Bergerak terstruktur dari *discovery*, koreksi dugaan, *decoupling*, kesepakatan jadwal, hingga pemulihan krisis. |
+| Eksekusi jelas, peduli dan konsisten | BT | [U004](#u004), [U007](#u007) | Menunggu moderasi dosen. Verbatim lugas, transparan soal kapasitas dan kesalahan sendiri, bebas *overclaim*, dan menghormati pilihan rekan. |
+| Evaluasi dan adaptasi | BT | [U006](#u006), [AI008](#ai008), [U007](#u007), [AI009](#ai009) | Menunggu moderasi dosen. Menyertakan evaluasi sementara dan adaptasi konkret uji ulang hambatan S disertai pemeriksaan respons aktual. |
+| Refleksi dan lesson learned | BT | [U008](#u008), [U009](#u009) | Menunggu moderasi dosen. Merujuk ID giliran spesifik, mengevaluasi kelemahan proses sendiri, membahas transfer & batas penerapan, serta konfirmasi batas bukti. |
 
-**Nilai sesi:** 100 (Jumlah skor: 24 / 24 × 100). Usulan skor AI memerlukan moderasi dosen.
+*Catatan penilaian:* Seluruh skor dimensi ditulis **BT** (Belum Ditetapkan) menunggu penilaian dan moderasi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya ada kekhawatiran bahwa membicarakan keterlambatan tugas kepada teman dekat akan merusak suasana pertemanan atau memicu pertengkaran. Namun terbukti bahwa bersikap transparan, tidak menghakimi, dan berfokus pada perbaikan sistem justru diapresiasi oleh rekan kerja.
-- **Stimulus efektif/tidak efektif:** Stimulus yang tidak efektif adalah menyodorkan aturan kelompok atau menuntut komitmen tanpa mengecek akar masalah. Stimulus yang sangat efektif adalah pengakuan jujur terhadap kendala yang dialami rekan dan penyediaan solusi isolasi kerja (*mock data/interface decoupling*).
-- **Pertumbuhan PASK/ASK diri:** Persepsi saya berkembang dalam melihat konflik bukan sebagai ancaman kegagalan melainkan indikasi perlunya perbaikan arsitektur koordinasi. Sikap saya menjadi lebih sabar mendengar keluhan, dan keterampilan negosiasi teknis saya semakin terasah.
-- **Relasi:** Mempertahankan rasa percaya membutuhkan tindakan nyata (seperti langsung memperbaiki data dan meringankan beban tugas), bukan sekadar kata-kata motivasi kosong.
-- **Pelajaran untuk situasi berikutnya:** Dalam setiap proyek kolaboratif, selalu tetapkan kontrak antarmuka (*interface contract*) di awal agar setiap anggota memiliki ruang kerja mandiri yang independen dari keterlambatan anggota lain.
+- **Dugaan yang dikoreksi:** Pada [U003](#u003), saya mengoreksi dugaan bahwa keterlambatan Dimas disebabkan penundaan personal; fakta [AI003](#ai003) menunjukkan persoalan utamanya adalah beban ganda dan dependensi skema yang belum terkunci.
+- **Stimulus efektif dan pendekatan berisiko:** Stimulus yang efektif adalah *discovery* non-judgmental ([U002](#u002)), kontrak antarmuka + pengambilalihan beban visualisasi ([U004](#u004)), serta pengakuan jujur atas kelalaian *mock data* diikuti penyesuaian tenggat ([U007](#u007)). Pendekatan yang berisiko adalah mengunggah *mock data* tanpa uji validasi skema terlebih dahulu ([AI008](#ai008)) atau memaksakan tenggat 20.00 saat gangguan bersumber dari pihak saya sendiri.
+- **Perubahan ASK diri dan relasi:** Kepedulian dalam relasi pertemanan-profesional terbukti paling kuat ketika diwujudkan melalui keadilan beban, kejujuran mengakui kesalahan, dan perlindungan waktu istirahat rekan.
+- **Transfer dan batas penerapan:** Pola *interface contract* dan *checkpoint* bertahap sangat berguna untuk proyek tim lintas modul, namun **tidak memadai** bila rekan menghadapi kebingungan prosedural mendasar yang butuh contoh kerja langkah demi langkah, atau tekanan emosional yang perlu pendekatan mendengarkan terlebih dahulu.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator dan cara evaluasi | Status |
 |---|---|---|---|---|---|
-| Integrasi modul analitis dan visualisasi | Mahasiswa & Dimas | H-24 sebelum deadline | Git repository / Pull Request | Seluruh unit test lolos tanpa error integrasi | Terjadwal |
-| Final review dan kompilasi laporan tugas besar | Seluruh tim | H-6 sebelum deadline | Google Docs / Quarto workspace | Dokumen laporan lengkap siap submit | Terjadwal |
+| Unggah revisi *mock data* tervalidasi (ISO-8601 & `[]`) | Mahasiswa (Fakhri) | Hari ke-2, pukul 15.30 WIB | Skrip cek skema JSON | Berkas lolos uji *parsing* tanpa galat tipe data | Rencana dalam simulasi |
+| Pengumpulan draf *core logic* analitis ke *branch* tim | Dimas | Hari ke-2, pukul 21.30–22.00 WIB | Kontrak skema JSON & *mock data* revisi | Draf modul lolos uji lokal terhadap skema baku | Rencana (belum terlaksana nyata) |
+| Integrasi lintas modul dan pengecekan anggota basis data | Seluruh tim | H-12 sebelum tenggat akhir | Repositori Git tim | Skema modul basis data sesuai kontrak JSON yang dikunci | Rencana (belum terlaksana nyata) |
 
-*Batas bukti:* Interaksi berlangsung melalui platform simulasi teks. Aspek bahasa tubuh, intonasi suara nyata, dan dinamika pertemuan tatap muka belum teramati dalam sesi ini.
+*Batas bukti:* Interaksi dilakukan sepenuhnya dalam simulasi teks dengan tokoh fiktif; dinamika nonverbal, kepatuhan anggota tim lain di luar percakapan berdua, serta keberhasilan integrasi kode nyata belum terverifikasi.
 
 ## Bobot dan nilai akhir UTS
 
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | Belum Dinilai |
-| Sesi 2a | 18% | Belum Dinilai |
-| Sesi 2b | 18% | Belum dilaksanakan |
-| Sesi 3a | 18% | Belum dilaksanakan |
-| Sesi 3b | 18% | Belum dilaksanakan |
+| Makalah pra-UTS (`paper.qmd`) | 10% | Menunggu nilai dosen (skala 0–100) |
+| Sesi 1 | 18% | BT |
+| Sesi 2a | 18% | BT |
+| Sesi 2b | 18% | BT |
+| Sesi 3a | 18% | BT |
+| Sesi 3b | 18% | BT |
 | **Total** | **100%** | **Belum dihitung** |
 
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**. Nilai akhir ditulis **Belum dihitung** sampai seluruh sesi dan makalah dinilai secara lengkap.
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. BT berarti belum dapat ditetapkan (bukan nol) dan bobot tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia serta selesai dimoderasi dosen.

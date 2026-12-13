@@ -2,6 +2,7 @@
 title: "Laporan UTS KIPP 2026 — Versi 2.0"
 subtitle: "Sesi 3b — Kasus 3: Menawarkan Solusi TI dan AI"
 author: "Fakhri Athallah Dwi Andeo"
+date: 2026-10-14
 lang: id
 format:
   html:
@@ -18,200 +19,271 @@ execute:
 | NIM | 18225029 |
 | Kelas dan tanggal | K-01; 14 Oktober 2026 |
 | Nomor/judul kasus | Sesi 3b; Kasus 3: Menawarkan Solusi TI dan AI |
-| Nama dan ID target | Budi (K3-02) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Nama dan ID target | Budi (K3-02) — dimulai dari keadaan baru tanpa mewarisi kepercayaan sesi lain |
+| Sumber penugasan | `kasus_3b_18225029.zip` (`PENUGASAN.md`, `profil_komunikan.md`) |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks |
-| Kasus nyata/fiktif | Skenario konsultasi solusi TI/AI pelanggan fiktif terstandardisasi |
-| Kelengkapan transkrip | Lengkap (seluruh rangkaian identifikasi, eksplorasi prosedur, analisis biaya & alur, uji ulang, evaluasi, hingga refleksi) |
-| Nama laporan menurut paket | hasil_3b_18225029.qmd |
-| Konfirmasi identitas/ringkasan | Terkonfirmasi pada sesi UTS |
+| Kasus nyata/fiktif | Skenario konsultasi solusi TI/AI pelanggan usaha fiktif terstandardisasi |
+| Kelengkapan transkrip | Lengkap (identifikasi, rencana, simulasi awal, evaluasi sementara, uji ulang, refleksi, dan konfirmasi formal) |
+| Nama laporan menurut paket | `hasil_3b_18225029.qmd` |
+| Konfirmasi identitas/ringkasan | Terkonfirmasi pada [U001](#u001) dan konfirmasi akhir pada [U009](#u009) (konfirmasi bukan verifikasi identitas formal) |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Brief Kasus 3 menempatkan mahasiswa berhadapan dengan Budi (K3-02), seorang pengelola usaha yang menghadapi masalah pertanyaan pelanggan berulang dan pesanan tercecer akibat keterbatasan tenaga. Berbeda dengan target sebelumnya (Fajar/ESTP yang mengejar kecepatan), Budi berkarakter sangat hati-hati (ISTJ), mengutamakan kepastian prosedur, merasa mampu dengan cara pencatatan lama, serta mengkhawatirkan biaya tambahan dan gangguan terhadap ketertiban alur kerja yang sudah berjalan.
+Kasus 3 menempatkan mahasiswa berhadapan dengan Budi (K3-02), pengelola usaha yang menghadapi pertanyaan pelanggan berulang dan pesanan tercecer akibat keterbatasan tenaga. Sesi ini dimulai dari keadaan baru tanpa mewarisi kepercayaan dari sesi sebelumnya.
 
-Tujuan tindakan:
-1. Menghargai komitmen dan ketertiban operasional cara lama yang telah dijalankan Budi tanpa memaksakan perubahan drastis atau mengumbar janji berlebihan.
-2. Mengidentifikasi kekhawatiran spesifik terkait biaya tersembunyi dan potensi gangguan terhadap prosedur pencatatan eksisting.
-3. Menyajikan perbandingan alur kerja lama vs alternatif baru secara tertulis dan terperinci, lengkap dengan rincian asumsi biaya yang transparan (solusi berbasis sistem katalog/formulir terstruktur dan FAQ terstandar yang hemat biaya).
-4. Merancang pelaksanaan uji coba terbatas (*pilot project*) yang berjalan paralel dengan prosedur cadangan (*backup procedure* buku kasir lama) agar operasional tetap 100% aman.
+**Pengelolaan tujuan yang saling bertentangan:**
+1. Menyeimbangkan tujuan membantu penataan pertanyaan berulang dan pencatatan pesanan agar lebih tertib dengan kebutuhan Budi menjaga stabilitas prosedur buku log lama, kepastian anggaran, dan keamanan operasional staf.
+2. Menyeimbangkan tawaran perubahan sistem dengan prinsip kejujuran teknis—tidak menjanjikan peralihan instan bebas risiko atau angka biaya tanpa sumber resmi.
 
-Indikator keberhasilan:
-- Budi bersedia membuka rincian alur pencatatan lamanya dan mengungkapkan kekhawatiran biaya serta gangguan prosedur.
-- Tersusunnya tabel perbandingan alur kerja (lama vs baru) beserta rincian asumsi biaya tetap tanpa biaya tersembunyi.
-- Disepakatinya *pilot project* bertahap selama 5 hari dengan protokol prosedur cadangan (*dual-recording/backup*) yang tertulis jelas.
+**Tujuan tindakan dan indikator operasional:**
+- **Tujuan 1 (Apresiasi cara lama & *discovery* fakta):** Menghormati ketertiban prosedur eksisting Budi lalu menggali titik macet aktual, jumlah staf, dan kekhawatiran biaya/gangguan sebelum menawarkan alternatif ([U002](#u002)). *Indikator:* alur kerja lama, beban staf, dan kekhawatiran biaya serta gangguan prosedur terkonfirmasi dari penuturan Budi.
+- **Tujuan 2 (Perbandingan alur & transparansi asumsi biaya):** Menyajikan perbandingan langkah kerja lama vs alternatif baru secara tertulis berdampingan serta membuka asumsi biaya secara jujur tanpa mengarang tarif ([U003](#u003)). *Indikator:* tabel perbandingan 4 langkah dan batas uji coba Rp0 dipahami serta dikritisi langsung oleh Budi.
+- **Tujuan 3 (Pilot terbatas dengan prosedur cadangan dan rekonsiliasi realistis):** Menyepakati pilot 5 hari paralel bersama buku log fisik, protokol *fallback* manual berdurasi realistis (2–5 menit) beserta langkah rekonsiliasi 4 tahap, PIC, jadwal cek harian, dan hak berhenti ([U004](#u004), [U005](#u005), [U007](#u007)). *Indikator:* SOP tertulis, jadwal pemeriksaan 12.00 & 16.30, serta langkah rekonsiliasi disetujui dan diuji pada kendala baru.
 
 ## Profil awal komunikator
 
-| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
+| Unsur | Laporan/dugaan awal | Bukti giliran | Kepastian dan batas |
 |---|---|---|---|
-| SWOT subjektif | Kekuatan: mampu menyusun arsitektur prosedur, perhitungan efisiensi biaya, dan SOP tertulis secara sistematis. Keterbatasan: perlu menahan dorongan menawarkan teknologi baru sebelum mengapresiasi kemapanan prosedur lama klien. Peluang: Budi sangat menghargai kejelasan urutan dan bukti tertulis. Ancaman: penolakan total jika solusi disajikan tanpa perhitungan biaya dan prosedur cadangan yang pasti. | Refleksi diri | Terkonfirmasi |
-| Attitude | Menghormati kehati-hatian pelanggan, transparan mengenai biaya dan batasan sistem, serta menepati komitmen pendampingan. | U001, U003 | Terkonfirmasi |
-| Knowledge | Memahami perbandingan biaya antara sistem AI penuh vs automasi aturan sederhana (*rule-based FAQ & structured form*), serta prosedur *backup* operasional. | U002, U003 | Terkonfirmasi |
-| Skill | Mampu memetakan alur pembanding berdampingan (*side-by-side workflow*), merinci struktur biaya eksplisit, dan menyusun SOP prosedur cadangan. | U002, U003, U005 | Teruji dalam simulasi |
-| Preferensi/MBTI jika dilaporkan | INTJ/INTP (analitis-terstruktur; selaras dengan kebutuhan detail, kepastian urutan, dan bukti faktual dari profil ISTJ). | Laporan diri | Hipotesis kerja |
-| Karakter, peran, kultur/ko-kultur | Konsultan solusi TI yang mengutamakan kehati-hatian tata kelola (*governance*), transparansi anggaran, dan mitigasi risiko operasional. | Peran simulasi | Faktual |
+| SWOT subjektif | Kekuatan: mampu menyusun perbandingan alur tertulis, SOP bertahap, dan prosedur *backup* operasional. Keterbatasan: berisiko terlalu optimistis terhadap kelancaran teknis sistem jika tidak secara sadar memetakan jeda peralihan dan risiko *offline*. Peluang: pelanggan menghargai keteraturan dan kejelasan langkah tertulis. Ancaman: hilangnya kepercayaan jika muncul klaim absolut atau biaya tersembunyi. | [U001](#u001), [U004](#u004) | Laporan diri aktual |
+| Attitude | Menghormati ketertiban cara lama pelanggan, jujur membuka keterbatasan sistem dan risiko jeda transisi, serta menepati komitmen pemeriksaan tertulis. | [U002](#u002), [U004](#u004), [U007](#u007) | Laporan diri dan simulasi |
+| Knowledge | Memahami perbandingan solusi non-AI terstruktur (menu FAQ baku + lembar rekap) vs AI generatif, serta prosedur *dual-log backup* dan rekonsiliasi manual. | [U003](#u003), [U004](#u004) | Terkonfirmasi |
+| Skill | Mampu menyusun perbandingan alur berdampingan, SOP 1 halaman, serta adendum prosedur tertulis saat muncul anomali lapangan. | [U003](#u003), [U004](#u004), [U007](#u007) | Teruji dalam simulasi teks |
+| Preferensi/MBTI jika dilaporkan | Kecenderungan analitis-terstruktur yang selaras dengan ketelitian prosedur tertulis (laporan diri sementara, bukan diagnosis). | [U001](#u001) | Hipotesis kerja sementara |
+| Karakter, peran, kultur/ko-kultur | Konsultan solusi TI mahasiswa yang mengutamakan kehati-hatian tata kelola, kejujuran biaya/risiko, dan perlindungan operasional pelanggan. | [U001](#u001) | Faktual |
 
 ## Dugaan awal profil target dan rencana
 
+*Catatan:* Dugaan awal dicatat sebelum pengungkapan profil lengkap Budi (K3-02) dan diuji melalui pertanyaan terbuka.
+
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati pilot project penataan pesanan dan FAQ terstruktur dengan prosedur cadangan tertulis bersama Budi. | Mengatasi ketakutan biaya dan gangguan prosedur (A), menyediakan perbandingan alur dan asumsi biaya (K), serta menyiapkan pilot dengan prosedur cadangan (S). | Apresiasi cara lama, tabel komparasi alur & biaya eksplisit, serta protokol backup paralel. | Budi menyetujui pelaksanaan pilot project dengan prosedur cadangan tertulis. |
-| Attention | Defensif dan mempertahankan cara lama; memandang perubahan teknologi sebagai ancaman ketertiban. | Menghargai ketertiban cara lama dan menegaskan bahwa tujuan diskusi adalah melindungi pencatatan agar tidak ada yang tercecer di jam sibuk. | Pertanyaan terbuka mengenai bagaimana cara lama menjaga ketertiban dan kapan beban mulai menumpuk. | Budi menjelaskan prosedur lamanya dan kekhawatirannya terhadap perubahan. |
-| Interest | Khawatir perubahan sistem justru mengacaukan urutan kerja staf dan menimbulkan biaya membengkak. | Menyajikan perbandingan urutan langkah kerja (cara lama vs alternatif baru) dan rincian asumsi biaya Rp0/tetap secara transparan. | Penyajian matriks perbandingan 4 langkah alur kerja dan tabel simulasi biaya. | Budi memeriksa perbandingan alur dan menanyakan jaminan keamanan jika sistem baru bermasalah. |
-| Desire | Membutuhkan jaminan bahwa operasional tidak akan lumpuh jika adaptasi baru mengalami kendala. | Merancang skema *pilot project* bertahap yang dilengkapi prosedur cadangan (*backup* pencatatan paralel dan ekspor CSV harian). | Penawaran SOP Pilot + Prosedur Cadangan (buku/rekap lama tetap berjalan berdampingan di minggu pertama). | Budi menilai prosedur cadangan tersebut aman dan tertib. |
-| Action | Belum bersedia beralih tanpa jadwal pemeriksaan dan batas tanggung jawab tertulis. | Menetapkan langkah pertama, jadwal pemeriksaan harian, penanggung jawab, serta indikator keberhasilan tertulis. | Kontrak jadwal pilot 5 hari kerja dengan titik evaluasi harian pukul 17.00 WIB. | Budi menyepakati jadwal pilot dan prosedur cadangannya. |
+| Target | Menyepakati pilot 5 hari penataan tanya-jawab & rekap pesanan lengkap dengan prosedur cadangan paralel dan rekonsiliasi tertulis. | Menghormati ketertiban cara lama dan kekhawatiran biaya (A), menyediakan perbandingan alur + asumsi biaya jujur (K), dan menyiapkan pilot + *backup* tertulis (S). | Apresiasi cara lama, *discovery* fakta, komparasi alur, SOP paralel, dan *fallback* realistis. | Budi bersedia menguji pilot 5 hari dengan *dual-log backup*. |
+| Attention | Dugaan awal Budi menolak teknologi baru karena enggan meninggalkan kebiasaan pencatatan manual. | Menghargai prosedur baku Budi dan menegaskan tidak ada paksaan mengganti buku log atau memasang AI mahal. | Pertanyaan terbuka mengenai cara lama menjaga ketertiban dan kapan beban mulai menumpuk. | Budi menjelaskan prosedur lama dan titik rawannya. |
+| Interest | Khawatir biaya membengkak dan urutan kerja staf menjadi kacau. | Membandingkan 4 langkah alur lama vs baru serta menyatakan batas biaya uji coba Rp0 dan pengecekan tarif resmi sebelum lanjut. | Matriks alur pembanding + penjelasan asumsi biaya transparan. | Budi menilai alur masuk akal dan menanyakan keamanan bila sistem terganggu. |
+| Desire | Membutuhkan jaminan perlindungan prosedur jika sistem macet atau staf bingung. | Merancang pilot 5 hari paralel bersama buku log fisik + *fallback* realistis 2–5 menit + prosedur rekonsiliasi 4 langkah tanpa janji absolut. | Penawaran SOP 1 halaman dengan *dual-log backup* dan rekonsiliasi tertulis. | Budi menilai risiko terkendali dan tertib. |
+| Action | Belum bersedia mencoba tanpa jadwal pemeriksaan, pembagian PIC, dan batas berhenti tertulis. | Menetapkan jadwal *setup*, cek harian 12.00 & 16.30, indikator evaluasi, serta hak menghentikan pilot kapan saja. | Kontrak pilot tertulis 5 hari + adaptasi SOP Versi 1.1 saat uji ulang. | Budi menyepakati jadwal dan prosedur cadangannya. |
 
 # C) Skrip Percakapan
 
-### AI001 - Budi (K3-02) - Pembuka
+### AI001 — Fasilitator — Identifikasi dan Konfirmasi Sesi Baru {#ai001}
+
+Selamat datang pada Sesi 3b (Kasus 3: Menawarkan Solusi TI dan AI). Sesi ini dimulai baru dengan pelanggan usaha Budi (K3-02). Mohon konfirmasi identitas, konflik tujuan yang Anda kelola, serta indikator keberhasilan awal Anda.
+
+### U001 — Mahasiswa — Identifikasi, Konflik Tujuan, dan Indikator Operasional {#u001}
+
+Saya Fakhri Athallah Dwi Andeo, NIM 18225029. Pada Sesi 3b ini saya mendampingi pengelola usaha, Pak Budi, terkait masalah pertanyaan pelanggan berulang dan pesanan tercecer.
+
+Dua tujuan yang harus saya jaga secara seimbang adalah membantu mengurangi penundaan pencatatan pesanan tanpa mengganggu ketertiban prosedur buku log lama, tanpa mengumbar janji teknis berlebihan, dan tanpa membebani biaya yang tidak transparan. Indikator operasional saya: alur lama dan kekhawatiran biaya/gangguan teridentifikasi lewat *discovery*, tersedia perbandingan alur dan asumsi biaya secara tertulis, serta disepakati pilot terbatas 5 hari yang berjalan paralel dengan buku log fisik, jadwal pemeriksaan harian, prosedur *fallback* realistis beserta rekonsiliasi, dan hak berhenti kapan saja.
+
+### AI002 — Budi (K3-02) — Pembuka Tokoh {#ai002}
+
 Budi duduk rapi di balik meja kerjanya bersama buku log pesanan dan berkata dengan nada serius:
-"Cara sekarang sudah jelas. Mengapa harus berubah? Selama ini staf saya mencatat pesanan di buku log dan membalas pesan satu per satu sesuai urutan masuk. Memang kadang ramai, tapi aturannya sudah baku. Saya tidak ingin coba-coba sistem AI yang belum jelas biayanya dan malah merusak prosedur kerja yang sudah tertib."
 
-### U001 - Mahasiswa - Menghargai Prosedur Lama & Menggali Hambatan A
-Saya sangat menghormati ketertiban prosedur yang Bapak bangun, Pak Budi. Memiliki urutan kerja dan buku log yang baku adalah fondasi operasional yang sangat kuat, dan saya sama sekali tidak menyarankan Bapak membongkar cara yang sudah berjalan baik tersebut atau memaksakan pemakaian AI yang mahal. 
-Tujuan kita berdiskusi hari ini murni untuk melihat bagian mana dari prosedur pencatatan saat ini yang paling berisiko mengalami selisih ketika pesan pelanggan masuk bersamaan di jam ramai. Boleh Bapak ceritakan, pada kondisi seperti apa biasanya pesanan mulai berisiko tercecer atau menguras waktu staf Bapak?
+"Cara sekarang sudah jelas. Mengapa harus berubah?"
 
-### AI002 - Budi (K3-02) - Pengungkapan Hambatan A (Biaya & Gangguan Prosedur)
-Budi melihat buku catatannya, sikapnya sedikit lebih terbuka karena prosedurnya dihargai:
-"Begini, prosedur kami itu terganggu kalau di pagi hari ada 30 sampai 40 pelanggan menanyakan hal yang sama—seperti daftar harga grosir, ketersediaan ukuran, dan jadwal pengiriman—sementara di sela-sela itu ada 10 pelanggan yang mengirim bukti bayar pesanan. Staf saya cuma dua orang; karena harus mengetik balasan pertanyaan itu satu-satu secara tertib, pencatatan pesanan ke buku log jadi tertunda 1–2 jam dan kadang ada satu-dua pesanan yang terlewat belum disalin. Tapi jujur saja, saya takut kalau memasang sistem baru, biayanya mahal terus-menerus dan prosedur pencatatan staf saya malah jadi kacau karena harus belajar dari nol."
+### U002 — Mahasiswa — Apresiasi Prosedur Lama dan Discovery Hambatan A {#u002}
 
-### U002 - Mahasiswa - Klarifikasi Fakta, Perbandingan Alur, & Asumsi Biaya Transparan (Hambatan K)
-Terima kasih atas penjelasan detailnya, Pak Budi. Masalahnya sangat spesifik: antrean pertanyaan berulang menghambat kecepatan penyalinan pesanan ke buku log. Untuk mengatasi ini, kita **tidak perlu menggunakan AI generatif berbayar mahal**, melainkan cukup menambahkan **Saringan Katalog FAQ Terstruktur & Formulir Kode Pesanan Baku** di depan prosedur lama Bapak.
-Berikut perbandingan alur dan asumsi biayanya secara tertulis:
+Saya sangat menghargai ketertiban prosedur yang sudah Bapak bangun, Pak Budi. Memiliki aturan pencatatan yang baku adalah kekuatan operasional yang besar, dan saya sama sekali tidak datang untuk membongkar buku log Bapak atau memaksakan sistem AI yang rumit dan mahal.
+
+Sebelum membahas alternatif apa pun, boleh saya pelajari dulu cara kerja yang Bapak jalankan sekarang? Ada berapa staf yang menangani chat dan buku log, pada kondisi seperti apa pesanan mulai terasa menumpuk, dan risiko biaya atau gangguan prosedur apa yang paling Bapak khawatirkan?
+
+### AI003 — Budi (K3-02) — Pengungkapan Hambatan A dan K {#ai003}
+
+Budi melihat buku catatannya, sikapnya sedikit lebih terbuka karena prosedurnya dihormati:
+
+"Staf saya dua orang, dan mereka mencatat pesanan satu per satu ke buku log sesuai urutan masuk. Prosedur kami biasanya keteteran di pagi hari saat ada 30 sampai 40 pelanggan menanyakan hal yang sama—daftar harga grosir, ketersediaan ukuran, dan jadwal kirim—sementara di sela-selanya ada sekitar 10 pelanggan mengirim bukti bayar pesanan. Karena staf harus mengetik balasan pertanyaan itu satu-satu, penyalinan pesanan ke buku log sering tertunda 1 sampai 2 jam dan kadang satu-dua pesanan terlewat belum disalin. Tapi jujur saja, saya takut biaya sistem baru tidak jelas dan prosedur staf saya malah berantakan karena harus belajar dari nol."
+
+### U003 — Mahasiswa — Koreksi Dugaan Awal, Perbandingan Alur, dan Transparansi Asumsi Biaya (Hambatan K) {#u003}
+
+Terima kasih atas penjelasan rincinya, Pak Budi. Saya perlu mengoreksi dugaan awal saya: tadi saya sempat mengira Bapak sekadar tidak ingin mengganti kebiasaan manual, padahal Bapak justru menjaga disiplin kerja 2 staf agar pencatatan tetap tertib dan menghindari risiko biaya serta kekacauan prosedur.
+
+Untuk menyaring 30–40 pertanyaan rutin tanpa mengubah buku log Bapak, kita **tidak perlu memakai AI generatif berbayar**. Alternatif yang lebih terkendali adalah **Menu FAQ Terstruktur berbasis aturan + Formulir Kode Pesanan Baku** di depan prosedur lama Bapak. Berikut perbandingan alurnya secara tertulis:
+
 1. **Perbandingan Alur Kerja (4 Langkah):**
-   - *Alur Lama:* (1) Chat masuk bercampur -> (2) Staf ketik jawaban FAQ manual -> (3) Staf cari chat pesanan yang tertumpuk -> (4) Salin manual ke buku log (waktu: 10–15 menit/pesanan saat ramai).
-   - *Alur Pembanding (Baru):* (1) Chat masuk disambut menu angka `[1] Info Harga/Jadwal` atau `[2] Format Pesanan` -> (2) Pertanyaan `[1]` dijawab otomatis persis sesuai teks resmi Bapak -> (3) Pesanan `[2]` otomatis diberi Nomor Urut Baku & masuk ke lembar rekap -> (4) Staf Bapak tinggal menyalin/memverifikasi dari lembar rekap yang sudah urut ke buku log (waktu: 1 menit/pesanan).
-2. **Transparansi Biaya (Asumsi Simulasi Konsisten):**
-   - Menggunakan fitur *Auto-Reply Terstruktur & Google Sheets/Form* terintegrasi dengan biaya langganan alat bantu sebesar **Rp150.000/bulan tetap** (tanpa biaya per pesan, tanpa biaya tambahan AI), dan selama masa uji coba 1 minggu biayanya **Rp0 (gratis)**.
-Dari perbandingan urutan alur dan angka biaya tetap ini, bagian mana yang menurut Bapak perlu kita perjelas lagi?
+   - *Alur Lama:* (1) Chat pertanyaan & pesanan masuk bercampur → (2) Staf mengetik jawaban FAQ satu per satu → (3) Staf menyisir ulang chat untuk mencari bukti bayar yang tertumpuk → (4) Staf menyalin ke buku log (sering tertunda 1–2 jam saat pagi ramai).
+   - *Alur Pembanding (Baru):* (1) Chat disambut menu angka `[1] Info Harga/Ukuran/Jadwal` atau `[2] Format Pesanan` → (2) Pilihan `[1]` dijawab otomatis persis memakai teks resmi yang Bapak setujui → (3) Pilihan `[2]` diberi nomor urut baku dan masuk ke tabel rekap → (4) Staf tinggal memeriksa tabel rekap yang sudah terpisah untuk disalin ke buku log.
+2. **Transparansi Biaya dan Asumsi:**
+   - Selama masa uji coba 5 hari, kita gunakan fitur bawaan/gratis (**Rp0**) sehingga tidak ada komitmen biaya apa pun.
+   - Jika setelah uji coba Bapak tertarik melanjutkan ke layanan berbayar, saya **tidak akan mengarang angka harga sekarang**; kita akan mengecek bersama daftar tarif resmi penyedia alat sesuai volume chat Bapak dan membandingkannya dengan batas anggaran yang Bapak tetapkan sebelum ada keputusan.
 
-### AI003 - Budi (K3-02) - Respons atas Alur Pembanding & Pengungkapan Hambatan S
-Budi mengamati rincian alur 4 langkah dan angka biaya tersebut dengan saksama:
-"Kalau alurnya masih mempertahankan penomoran urut dan staf saya tetap bisa memverifikasi ke buku log seperti biasa, itu masuk akal. Biaya Rp150.000 per bulan juga terukur dan jelas asumsinya. Tapi saya orangnya tidak mau ambil risiko buta. Bagaimana kalau waktu dicoba nanti sistem otomatisnya macet atau staf saya bingung mengoperasikannya, lalu pesanan hari itu berantakan? Saya butuh uji coba yang ada prosedur cadangannya dan panduannya tertulis jelas."
+Dari perbandingan 4 langkah dan batas asumsi biaya ini, bagian mana yang menurut Bapak masih perlu diperjelas atau masih mengkhawatirkan?
 
-### U003 - Mahasiswa - Rencana Pilot Bertahap & Prosedur Cadangan Tertulis (Hambatan S)
-Kekhawatiran Bapak sangat tepat; setiap perubahan operasional wajib memiliki prosedur cadangan (*backup*). Oleh karena itu, saya merancang **Pilot Project 5 Hari Kerja** dengan **Prosedur Cadangan Berlapis (Paralel)** yang tertulis dalam SOP 1 halaman:
-1. **Cakupan Pilot Terbatas:** Hanya mengaktifkan menu jawaban otomatis untuk 5 pertanyaan paling sering (Harga, Stok, Ukuran, Ongkir, Jadwal Kirim) dan penomoran pesanan otomatis.
-2. **Prosedur Cadangan (Dual-Log Backup):**
-   - Selama 5 hari pilot, **Buku Log Fisik lama TIDAK dihapus**, melainkan tetap diisi berdampingan pada jam 12.00 dan 16.00 sebagai pencatatan pembanding.
-   - Setiap pukul 16.30 sore, sistem otomatis mengirimkan berkas rekap pesanan harian (format Excel/CSV siap cetak) ke email/WhatsApp Bapak sebagai arsip cadangan kedua.
-   - Tersedia **Prosedur Penghentian Darurat (1 Langkah):** Jika terjadi kendala teknis apa pun, Bapak atau staf cukup menggeser satu saklar *Nonaktifkan Menu Otomatis*, maka dalam 1 detik alur chat kembali 100% ke prosedur manual lama tanpa ada pesan pelanggan yang hilang.
-3. **Panduan Tertulis:** Saya sediakan lembar SOP berurutan (Langkah 1 s.d. 5) yang ditempel di meja staf Bapak.
-Apakah skema pilot paralel dengan buku log fisik dan saklar cadangan ini sudah cukup menjamin keamanan prosedur Bapak?
+### AI004 — Budi (K3-02) — Respons atas Alur Pembanding dan Pengungkapan Hambatan S {#ai004}
 
-### AI004 - Budi (K3-02) - Penerimaan & Permintaan Rincian Action
-Budi mengangguk mantap karena seluruh syarat keamanan prosedurnya terpenuhi:
-"Bagus. Karena buku log lama tetap dipakai berdampingan selama uji coba dan ada rekap cadangan sore hari, risiko gangguan prosedurnya hampir nol. Saya setuju menjalankan pilot 5 hari ini. Tolong tuliskan kesepakatan langkah pertama, jadwal waktu, pembagian tanggung jawab, dan indikator pemeriksaannya."
+Budi mengamati perbandingan 4 langkah tersebut dengan saksama:
 
-### U004 - Mahasiswa - Kesepakatan Tertulis Langkah Pertama & Indikator Evaluasi (Action)
-Berikut dokumen kesepakatan pelaksanaan Pilot Project 5 Hari (Senin–Jumat) kita, Pak Budi:
-- **Langkah Pertama & Waktu:** Hari Senin besok pukul 08.00–08.30 WIB (sebelum jam operasional buka), saya menyerahkan lembar SOP tertulis, memasukkan teks resmi 5 jawaban FAQ yang Bapak setujui, dan memandu staf Bapak selama 15 menit.
-- **Pembagian Tanggung Jawab & Dukungan:** Saya bertanggung jawab menyiapkan konfigurasi menu, tabel rekap otomatis, dan pemeriksaan teknis harian. Staf Bapak bertugas memverifikasi kesesuaian tabel rekap dengan buku log pada pukul 12.00 dan 16.00 WIB.
-- **Indikator Keberhasilan Terukur:**
-  1. 100% pesanan yang masuk tercatat di tabel rekap dan sesuai jumlahnya dengan buku log fisik (*zero discrepancy*).
-  2. Waktu tunda pencatatan pesanan ke buku log turun dari 1–2 jam menjadi di bawah 15 menit.
-  3. Tidak ada pembengkakan biaya di luar asumsi yang ditetapkan.
-- **Jadwal Pemeriksaan:** Setiap hari pukul 16.30 WIB kita lakukan pengecekan singkat 5 menit, dan evaluasi akhir dilakukan hari Jumat pukul 17.00 WIB.
-Apakah Bapak menyetujui rincian jadwal dan tanggung jawab tertulis ini?
+"Kalau buku log tetap dipakai dan penomoran urut tetap rapi, alurnya masuk akal. Menunda keputusan biaya sampai tarif resminya dicek bersama setelah uji coba gratis juga jauh lebih transparan daripada menebak angka. Tapi saya tidak mau ambil risiko buta. Bagaimana kalau saat dicoba sistemnya terganggu, koneksi bermasalah, atau staf saya bingung—lalu pesanan hari itu kacau? Saya butuh pilot yang ada prosedur cadangan tertulis dan panduan langkah yang jelas."
 
-### AI005 - Budi (K3-02) - Konfirmasi Kesepakatan
-"Sangat jelas dan tertib. Saya setuju dengan jadwal Senin jam 08.00 pagi dan indikator *zero discrepancy* antara rekap sistem dan buku log. Mari kita jalankan sesuai rencana tertulis ini."
+### U004 — Mahasiswa — Rencana Pilot Paralel, Fallback Realistis, dan Prosedur Rekonsiliasi (Hambatan S) {#u004}
 
-### AI006 - Fasilitator - Uji Ulang (Kendala Operasional Baru Terkait Prosedur Cadangan)
-Pada hari Rabu (hari ke-3 pilot), pukul 12.15 WIB saat staf sedang melakukan pencocokan siang hari, Budi menghubungi Anda dengan nada serius:
-"Fakhri, pada pemeriksaan jam 12.00 siang ini kami menemukan selisih 2 pesanan. Ada 2 pelanggan lama yang langsung mengirim foto nota tulisan tangan lewat chat tanpa menekan angka `[2] Format Pesanan`, sehingga pesanan mereka tidak masuk ke tabel rekap otomatis dan hanya tercatat di buku log manual staf saya. Selain itu, tadi pagi koneksi internet sempat putus 10 menit sehingga sinkronisasi tabel agak terlambat. Bagaimana penyesuaian prosedurnya agar pencatatan tetap satu pintu dan tertib?"
+Kekhawatiran Bapak sangat tepat; setiap perubahan operasional wajib memiliki prosedur cadangan tertulis dan pengakuan jujur atas batas risikonya. Saya merancang **Pilot 5 Hari Kerja** dengan **Prosedur Cadangan Paralel** yang dicetak dalam SOP 1 halaman:
 
-### U005 - Mahasiswa - Adaptasi Uji Ulang: Revisi SOP Tertulis & Prosedur Cadangan Offline
-Terima kasih atas ketelitian pemeriksaan siang hari ini, Pak Budi. Temuan selisih 2 pesanan ini justru membuktikan bahwa prosedur cadangan (pencocokan buku log jam 12.00) bekerja dengan sangat efektif menangkap kasus khusus. Untuk menutup celah tersebut secara permanen dan tertib, saya langsung terapkan dua pembaruan prosedur tertulis siang ini:
-1. **Prosedur Penanganan Pesanan Foto/Pelanggan Lama (Revisi SOP Poin 3B):**
-   - Bagi pelanggan lama yang mengirim foto nota tanpa format teks, staf tidak perlu mengetik ulang seluruh isi nota. Saya tambahkan satu baris kode singkat `/catat [Nama] [Total]` yang bisa diketik staf langsung di ruang chat dalam 5 detik agar pesanan foto tersebut otomatis ditarik masuk ke tabel rekap dan mendapat Nomor Urut Baku yang sama dengan buku log.
-2. **Prosedur Cadangan Gangguan Internet (Offline Fallback SOP Poin 4B):**
-   - Tabel rekap sudah saya aktifkan fitur *Mode Kerja Offline Lokal*. Jika internet terputus, pesan yang masuk tetap antre di perangkat dan staf cukup memberi tanda bintang (`*`) pada chat pelanggan selama internet mati, lalu mencatat di buku log. Begitu internet menyambung kembali, sistem otomatis menyinkronkan antrean dan staf tinggal mencocokkan tanda bintang dengan tabel pada pemeriksaan jam 16.00.
-Lembar revisi SOP (Versi 1.1) sudah saya kirimkan dalam format PDF siap cetak ke WhatsApp Bapak sekarang. Pada pemeriksaan pukul 16.30 sore nanti, saya akan mendampingi langsung untuk memastikan ke-2 pesanan foto tadi sudah masuk ke rekap dengan selisih 0 (*zero discrepancy*). Apakah revisi prosedur tertulis ini sudah sesuai standar ketertiban Bapak?
+1. **Cakupan Terbatas:** Hanya mengaktifkan jawaban otomatis untuk 5 pertanyaan rutin paling sering (Harga Grosir, Stok, Ukuran, Ongkir, Jadwal Kirim) dan format nomor pesanan baku.
+2. **Prosedur Cadangan Paralel (*Dual-Log Backup*):**
+   - Selama 5 hari pilot, **Buku Log Fisik lama tetap menjadi acuan utama** dan dicocokkan berdampingan dengan tabel rekap pada pukul **12.00 WIB** dan **16.00 WIB**.
+   - Setiap pukul **16.30 WIB**, rekap tabel harian diekspor ke berkas CSV/cetak sebagai arsip pembanding kedua.
+3. **Prosedur Penghentian Darurat (*Fallback* Realistis) & Rekonsiliasi 4 Langkah:**
+   - Jika terjadi kendala teknis, Bapak atau staf cukup menggeser saklar **Nonaktifkan Menu Otomatis**. Secara realistis, peralihan penuh ke cara manual membutuhkan waktu sekitar **2–5 menit** (mematikan menu otomatis, mengabari kedua staf, dan mengecek antrean chat terbaru).
+   - Saya harus jujur: **pesan yang masuk tepat di jendela peralihan atau saat gangguan jaringan tetap berisiko belum terekap otomatis** ke tabel. Karena itu, SOP mewajibkan **Rekonsiliasi 4 Langkah**: (a) catat *timestamp* saat saklar dimatikan, (b) sisir seluruh chat masuk sejak pengecekan terakhir (mis. pukul 12.00) dan cocokkan dengan buku log fisik serta bukti bayar, (c) beri penanda `[REKON-MANUAL]` untuk pesanan yang disalin susulan, dan (d) verifikasi bersama sebelum pukul 16.30 WIB.
+4. **Panduan Tertulis:** Lembar SOP 5 langkah berurutan dicetak dan diletakkan di meja 2 staf Bapak.
 
-### AI007 - Budi (K3-02) - Konfirmasi Final Uji Ulang
-"Penjelasannya sangat sistematis. Perintah singkat `/catat` untuk nota foto dan prosedur tanda bintang saat internet putus itu menutup celah tadi dengan rapi. PDF revisi SOP Versi 1.1 sudah saya terima dan sudah saya cetak untuk staf. Kita lanjutkan pilotnya dan kita periksa kembali pukul 16.30 sore nanti."
+Apakah skema pilot paralel dengan estimasi *fallback* 2–5 menit dan rekonsiliasi 4 langkah ini cukup memenuhi standar keamanan prosedur Bapak, atau ada bagian yang ingin Bapak ubah?
+
+### AI005 — Budi (K3-02) — Penerimaan Prosedur Cadangan dan Permintaan Rincian Action {#ai005}
+
+Budi mengangguk mantap setelah membaca rincian rekonsiliasi tersebut:
+
+"Saya menghargai karena kamu jujur menyebut butuh 2–5 menit untuk beralih dan tetap ada risiko pesan di tengah transisi, bukan menjanjikan nol masalah secara ajaib. Dengan buku log fisik tetap jalan, cek jam 12.00 dan 16.00, serta langkah rekonsiliasi 4 tahap, risikonya terukur dan bisa diawasi. Saya setuju mencoba pilot 5 hari. Tolong tuliskan langkah pertama, jadwal, pembagian tanggung jawab, dan indikator evaluasinya."
+
+### U005 — Mahasiswa — Kesepakatan Tertulis Pilot 5 Hari, PIC, Indikator, & Hak Berhenti (Action) {#u005}
+
+Berikut kesepakatan tertulis Pilot 5 Hari Kerja (Senin–Jumat), Pak Budi:
+
+- **Langkah Pertama & Waktu:** Senin pukul 08.00–08.30 WIB (sebelum jam ramai pagi), saya menyerahkan SOP Versi 1.0 cetak, memasukkan 5 teks jawaban FAQ resmi yang Bapak setujui, dan memandu 2 staf Bapak selama 15 menit.
+- **Pembagian Tanggung Jawab (PIC) & Slot Dukungan:** Saya (Fakhri) menyiapkan konfigurasi menu, tabel rekap, dan siap mendampingi via chat pada slot pukul 08.00–17.00 WIB serta pemeriksaan harian pukul 16.30 WIB. Kedua staf Bapak menjalankan pencocokan tabel vs buku log pada pukul 12.00 dan 16.00 WIB.
+- **Indikator Evaluasi Pilot (Target Uji, Bukan Jaminan Mutlak):**
+  1. Selisih pencatatan antara tabel rekap (termasuk entri `[REKON-MANUAL]`) dan buku log fisik terdeteksi dan diselesaikan setiap hari sebelum pukul 16.30 WIB.
+  2. Waktu tunda penyalinan pesanan ke buku log pagi hari berkurang nyata dibanding kondisi awal 1–2 jam.
+  3. Tidak ada biaya tak terduga selama pilot (tetap Rp0) dan staf dapat mengikuti SOP tanpa kebingungan berulang.
+- **Jadwal Evaluasi & Hak Berhenti:** Pengecekan singkat 5 menit setiap hari pukul 16.30 WIB, dan evaluasi menyeluruh Jumat pukul 17.00 WIB untuk memutuskan lanjut (dengan cek tarif resmi dulu) atau berhenti. Bapak berhak menghentikan pilot kapan saja melalui prosedur *fallback* 2–5 menit di atas jika dirasa mengganggu ketertiban.
+
+Apakah rincian jadwal, PIC, dan indikator tertulis ini dapat Bapak setujui?
+
+### AI006 — Budi (K3-02) — Konfirmasi Kesepakatan Pilot {#ai006}
+
+"Sangat tertib dan jelas batasnya. Saya setuju jadwal Senin pukul 08.00 WIB dan evaluasi harian pukul 16.30 WIB. Mari kita jalankan sesuai kesepakatan tertulis ini."
+
+### AI007 — Fasilitator — Evaluasi Sementara {#ai007}
+
+Sebelum masuk ke tahap uji ulang, mohon lakukan evaluasi sementara dengan memisahkan fakta yang telah terkonfirmasi dari respons Budi dan asumsi yang belum terbukti.
+
+### U006 — Mahasiswa — Evaluasi Sementara (Fakta vs Asumsi Belum Terbukti) {#u006}
+
+Fakta yang telah terkonfirmasi: (1) kendala utama Budi adalah 30–40 pertanyaan rutin pagi hari yang membuat penyalinan 10 pesanan ke buku log oleh 2 staf tertunda 1–2 jam ([AI003](#ai003)); (2) Budi menghargai transparansi asumsi biaya dan kejujuran batas *fallback* 2–5 menit + rekonsiliasi 4 langkah sehingga menyetujui pilot 5 hari ([AI004](#ai004), [AI005](#ai005), [AI006](#ai006)).
+
+Asumsi yang **belum terbukti**: (1) belum teruji apakah seluruh pelanggan Budi mau mengikuti menu angka `[1]`/`[2]`—terutama pelanggan lama yang terbiasa mengirim pesanan dengan gaya bebas; (2) belum teruji kelancaran prosedur rekonsiliasi saat terjadi gangguan jaringan nyata di jam operasional.
+
+### AI008 — Fasilitator — Uji Ulang (Hambatan Baru Terkait Pilot & Prosedur Cadangan / S) {#ai008}
+
+Pada hari Rabu (hari ke-3 pilot) pukul 12.15 WIB saat staf melakukan pencocokan siang, Budi menghubungi Anda dengan nada serius:
+
+"Fakhri, pada pengecekan jam 12.00 siang ini staf saya menemukan selisih 2 pesanan. Ada 2 pelanggan lama yang langsung mengirim foto nota tulisan tangan lewat chat tanpa menekan angka `[2] Format Pesanan`, jadi pesanan mereka tidak masuk ke tabel rekap otomatis dan hanya tercatat di buku log fisik. Selain itu, tadi pagi koneksi internet sempat putus 10 menit sehingga sinkronisasi tabel sempat tertunda. Bagaimana penyesuaian SOP tertulisnya agar pencatatan tetap satu pintu dan tertib?"
+
+### U007 — Mahasiswa — Adaptasi Uji Ulang: Revisi SOP Versi 1.1 untuk Nota Foto & Rekonsiliasi Offline {#u007}
+
+Terima kasih atas ketelitian pemeriksaan pukul 12.00 siang ini, Pak Budi. Temuan selisih 2 pesanan ini menunjukkan bahwa pencocokan buku log fisik kita bekerja dengan baik menangkap kasus nyata di luar format menu. Saya juga harus jujur: sistem otomatis memang tidak bisa diandalkan untuk membaca foto tulisan tangan secara akurat maupun melakukan sinkronisasi saat internet terputus, jadi solusinya harus melalui standarisasi prosedur manusia yang rapi.
+
+Saya langsung menyiapkan pembaruan **SOP Versi 1.1** tertulis (1 halaman) siang ini:
+1. **Prosedur Pesanan Foto Nota / Pelanggan Lama (SOP Poin 3B):** Staf tidak perlu meminta pelanggan lama mengetik ulang. Cukup beri tanda bintang (`*`) pada chat foto nota tersebut, catat di buku log fisik seperti biasa, lalu masukkan satu baris ringkas ke tabel rekap secara manual dengan label `[NOTA-FOTO]` dan nomor urut baku yang sama pada jeda senggang atau tepat sebelum pengecekan pukul 12.00 dan 16.00 (estimasi 20–30 detik per pesanan).
+2. **Prosedur Gangguan Internet (SOP Poin 4B — Rekonsiliasi Manual Terstruktur):** Begitu internet terputus, staf mencatat *timestamp* mulai dan selesai gangguan di pojok buku log, lalu **kembali mencatat penuh ke buku log fisik** sambil memberi tanda bintang (`*`) pada chat yang masuk selama gangguan. Setelah koneksi pulih, staf menjalankan **Rekonsiliasi 4 Langkah** (estimasi 5–10 menit untuk mencocokkan chat bertanda bintang dengan tabel rekap dan menandai entri susulan `[REKON-OFFLINE]`). Kita tidak mengandalkan sinkronisasi otomatis semata agar tidak ada data ganda atau tertinggal.
+
+Berkas PDF **SOP Versi 1.1** saya kirimkan sekarang agar bisa Bapak tinjau dan cetak. Pada pemeriksaan pukul 16.30 sore nanti, saya siap mendampingi verifikasi agar ke-2 pesanan nota foto tadi tercatat rapi dengan selisih 0 terhadap buku log. Apakah revisi SOP Versi 1.1 ini sesuai dengan standar ketertiban Bapak, atau ada langkah yang menurut Bapak masih perlu diperbaiki?
+
+### AI009 — Budi (K3-02) — Pemeriksaan Respons Aktual Pasca-Adaptasi {#ai009}
+
+"Penjelasannya realistis dan prosedurnya rapi. Mengakui bahwa foto nota dan gangguan internet memang harus ditangani lewat penanda `[NOTA-FOTO]` dan rekonsiliasi manual `[REKON-OFFLINE]` jauh lebih bisa saya percaya. PDF SOP Versi 1.1 sudah saya terima dan akan saya cetak untuk kedua staf. Kita lanjutkan pilotnya dan periksa kembali kecocokannya pukul 16.30 sore nanti."
+
+### AI010 — Fasilitator — Pertanyaan Refleksi Relasional {#ai010}
+
+Simulasi dan uji ulang selesai. Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, apa bukti responsnya, strategi mana yang efektif atau berisiko, serta bagaimana transfer dan batas penerapannya?
+
+### U008 — Mahasiswa — Refleksi Kritis dan Lesson Learned {#u008}
+
+Pesan yang paling membantu rasa dipercaya dan dipedulikan adalah penghormatan atas ketertiban buku log lama Budi di [U002](#u002), transparansi untuk tidak mengarang angka biaya sebelum cek tarif resmi di [U003](#u003), kejujuran mengenai jeda peralihan *fallback* 2–5 menit beserta risiko pesan di tengah transisi di [U004](#u004), serta penolakan terhadap klaim otomatis semu saat menangani nota foto dan gangguan internet pada [U007](#u007). Buktinya terlihat eksplisit pada [AI005](#ai005) (Budi mengapresiasi kejujuran estimasi 2–5 menit dan rekonsiliasi 4 tahap) serta [AI009](#ai009) (Budi menerima SOP Versi 1.1 dan melanjutkan pilot hingga pemeriksaan 16.30).
+
+Pendekatan yang sangat berisiko dalam kasus seperti ini adalah tergoda membuat janji absolut—misalnya mengklaim peralihan manual terjadi seketika tanpa jeda atau tanpa risiko pesan terlewat, atau menyebut angka biaya tanpa rujukan resmi. Bagi pelanggan yang teliti pada prosedur seperti Budi, satu klaim berlebihan yang tidak terbukti saat uji ulang ([AI008](#ai008)) akan langsung meruntuhkan kredibilitas seluruh solusi.
+
+Strategi *apresiasi prosedur lama → komparasi 4 langkah tertulis → pilot paralel (dual-log) → fallback realistis & rekonsiliasi 4 langkah → pembaruan SOP bernomor versi* sangat relevan ditransfer ke digitalisasi UMKM, layanan administrasi kampus, atau organisasi yang sangat menjaga kepatuhan audit dan ketertiban data. Namun batas penerapannya jelas: penyusunan dokumen komparasi rinci dan SOP berlapis ini **tidak cocok diterapkan mentah-mentah** pada klien lapangan yang sangat terburu-buru dan alergi terhadap dokumen panjang (yang lebih membutuhkan demo 30 detik dan *checklist* ultra-ringkas 3 poin) maupun pada konteks personal yang membutuhkan empati emosional.
+
+Saya juga memisahkan secara jujur bahwa seluruh persetujuan dan penanganan uji ulang pada [AI006](#ai006) dan [AI009](#ai009) berlangsung dalam simulasi teks; waktu aktual *fallback* 2–5 menit, kepatuhan staf mencetak SOP 1.1, serta efektivitas selama 5 hari penuh masih harus dibuktikan di operasional usaha yang sesungguhnya.
+
+### AI011 — Fasilitator — Konfirmasi Ringkasan Akhir dan Batas Bukti {#ai011}
+
+Apakah Anda mengonfirmasi bahwa seluruh transkrip [U001](#u001)–[U008](#u008), evaluasi, dan batas bukti simulasi teks pada Sesi 3b ini sudah akurat?
+
+### U009 — Mahasiswa — Konfirmasi Formal Akhir {#u009}
+
+Saya, Fakhri Athallah Dwi Andeo (18225029), mengonfirmasi bahwa seluruh transkrip percakapan, koreksi dugaan, prosedur *fallback* realistis, adaptasi uji ulang SOP Versi 1.1, dan refleksi Sesi 3b di atas sudah akurat. Saya mengakui batas bukti bahwa sesi ini merupakan simulasi berbasis teks tanpa pengujian perangkat lunak maupun operasional kasir nyata di lapangan.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
+Tujuan sesi tercapai dalam ruang lingkup simulasi teks: prosedur lama dihormati dan titik hambatan staf terungkap ([U002](#u002), [AI003](#ai003)), perbandingan alur 4 langkah dan batas asumsi biaya dipahami secara transparan ([U003](#u003), [AI004](#ai004)), pilot 5 hari dengan *dual-log backup*, *fallback* 2–5 menit, dan rekonsiliasi 4 langkah disepakati ([U004](#u004), [U005](#u005), [AI006](#ai006)), serta anomali nota foto dan gangguan internet 10 menit pada uji ulang teratasi melalui SOP Versi 1.1 ([U007](#u007), [AI009](#ai009)). Hasil ini tetap merupakan komitmen simulasi, bukan pengujian lapangan riil.
+
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Budi memandang adopsi sistem TI/AI sebagai ancaman (*Threat*) pembengkakan biaya dan kerusakan prosedur kerja yang sudah mapan. | Budi memandang sistem saringan FAQ & rekap terstruktur (didampingi prosedur cadangan buku log) sebagai peluang (*Opportunity*) menghilangkan keterlambatan catat dengan risiko yang terkendali penuh. | U002, U003, AI004 | Terbukti dari persetujuan pilot 5 hari dan keberhasilan mengatasi selisih pada uji ulang |
-| Attitude | Sangat berhati-hati, defensif terhadap perubahan, dan menolak segala bentuk coba-coba yang tidak memiliki kepastian aturan. | Terbuka, kooperatif, dan percaya penuh setelah melihat penghormatan terhadap prosedur lamanya serta ketepatan dokumentasi tertulis. | AI001 -> AI003 -> AI005 | Perubahan sikap teramati secara bertahap seiring terpenuhinya syarat kepastian |
-| Knowledge | Menguasai prosedur buku log manual, tetapi belum memahami alternatif solusi non-AI yang hemat biaya serta perbandingan alurnya. | Memahami perbandingan alur 4 langkah (lama vs baru), struktur biaya tetap Rp150.000/bulan, serta mekanisme sinkronisasi kasus khusus (nota foto & internet putus). | U002, U005, AI003 | Klarifikasi fakta biaya dan alur pembanding yang terkonfirmasi |
-| Skill | Operasional manual tertib, namun belum memiliki panduan adaptasi dan prosedur cadangan untuk transisi digital. | Mampu menjalankan pilot paralel (*dual-log verification*), mengeksekusi pemeriksaan berkala jam 12.00/16.00, serta menerapkan revisi SOP Versi 1.1 untuk nota foto dan gangguan internet. | U003, U004, U005, AI007 | Demonstrasi nyata dalam mendeteksi dan menyelesaikan kendala pada uji ulang |
+| Kesimpulan SWOT | Budi memandang perubahan teknologi sebagai ancaman biaya tak terduga dan kerusakan ketertiban buku log. | Memandang menu FAQ terstruktur + *dual-log backup* + rekonsiliasi 4 langkah sebagai peluang mengurangi keterlambatan catat dengan risiko terkendali. | [U003](#u003), [U004](#u004), [AI005](#ai005) | Respons dalam simulasi teks; belum teruji pada operasional 5 hari nyata |
+| Attitude | Sangat berhati-hati dan menolak uji coba tanpa kepastian aturan dan biaya. | Terbuka dan percaya setelah melihat kejujuran atas batas sistem, transparansi biaya, dan ketertiban dokumen tertulis. | [AI002](#ai002) → [AI005](#ai005), [AI009](#ai009) | Teramati dari perubahan respons teks |
+| Knowledge | Menguasai buku log manual, belum mengetahui alternatif non-AI terstruktur dan mekanisme rekonsiliasi gangguan. | Memahami perbandingan 4 langkah, uji coba Rp0 dengan cek tarif resmi sebelum lanjut, jeda *fallback* 2–5 menit, dan penanda `[NOTA-FOTO]`/`[REKON-OFFLINE]`. | [U003](#u003), [U004](#u004), [U007](#u007) | Klarifikasi faktual dalam transkrip |
+| Skill | Operasional manual tertib, belum memiliki SOP transisi dan prosedur cadangan digital. | Mampu menjalankan pencocokan *dual-log* 12.00/16.00 dan menerapkan SOP Versi 1.1 untuk nota foto serta gangguan internet. | [U004](#u004), [U007](#u007), [AI009](#ai009) | Kesiapan simulasi; eksekusi riil 2 staf di luar sesi |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| E1 (AI001 / U001) | Budi menolak perubahan karena merasa prosedur buku log lama sudah jelas dan khawatir biaya/kerusakan aturan (A-Hati-hati/ISTJ). | Mengapresiasi kekuatan buku log lama, menegaskan tidak akan membongkar paksa atau menjual AI mahal, dan menanyakan titik rawan saat jam sibuk. | Budi melunak dan menceritakan fakta bahwa 30–40 pertanyaan pagi hari membuat penyalinan buku log tertunda 1–2 jam. | Hambatan A mulai terurai karena cara lama dihormati dan tidak dihakimi. | Menggeser posisi dari 'mengganti prosedur lama' menjadi 'melindungi ketertiban buku log lama'. |
-| E2 (AI002 / U002) | Budi membutuhkan perbandingan alur yang jelas serta kepastian biaya (K-Biaya & alur pembanding). | Menyajikan perbandingan alur 4 langkah secara berdampingan dan menyatakan asumsi biaya tetap Rp150.000/bulan (uji coba Rp0) tanpa AI mahal. | Budi menerima logika efisiensi waktu (15 menit ke 1 menit) dan kejelasan biaya, lalu menanyakan jaminan jika sistem macet. | Hambatan K terjawab tuntas; fokus bergeser ke kesiapan pelaksanaan dan keamanan (S). | Memilih solusi tepat guna (*structured auto-reply + sheet*) alih-alih memaksakan AI kompleks. |
-| E3 (AI003 / U003, U004) | Budi membutuhkan pilot bertahap yang dilengkapi prosedur cadangan dan SOP tertulis (S). | Merancang Pilot 5 Hari dengan *Dual-Log Backup* (buku fisik tetap jalan paralel), ekspor CSV harian, saklar kembali manual, serta jadwal cek jam 12.00 & 16.00. | Budi sangat setuju karena risiko gangguan prosedurnya mendekati nol dan langsung menyepakati jadwal Senin pukul 08.00. | Hambatan S teratasi; seluruh syarat Action terpenuhi secara spesifik dan tertulis. | Mempertahankan buku log fisik selama masa transisi untuk memberi rasa aman maksimal. |
-| E4 (AI006 / U005, AI007) | Uji ulang: ditemukan selisih 2 pesanan akibat pelanggan kirim foto nota & internet sempat putus 10 menit. | Mengapresiasi ketelitian temuan Budi, menambahkan perintah `/catat` (SOP 3B) untuk nota foto, dan prosedur tanda bintang/offline (SOP 4B) dalam PDF SOP Versi 1.1. | Budi menerima revisi SOP, mencetaknya untuk staf, dan melanjutkan pilot hingga tuntas. | Kepercayaan dan ketertiban prosedur tetap terjaga kokoh saat menghadapi anomali operasional. | Menjawab anomali lapangan dengan pembaruan nomor versi SOP tertulis yang baku. |
+| E1 ([AI002](#ai002), [U002](#u002), [AI003](#ai003)) | Budi mempertahankan cara lama ("Cara sekarang sudah jelas. Mengapa harus berubah?"). | Menghargai kekuatan buku log baku, tidak memaksakan AI mahal, lalu menggali jumlah staf, titik macet, dan kekhawatiran biaya. | Budi membuka fakta 2 staf, 30–40 pertanyaan pagi, keterlambatan catat 1–2 jam, dan ketakutan biaya/kekacauan prosedur. | Defensivitas turun; hambatan A dan K terungkap spesifik. | Mengoreksi dugaan awal sebelum menawarkan solusi di [U003](#u003). |
+| E2 ([U003](#u003), [AI004](#ai004)) | Budi membutuhkan perbandingan alur dan kejelasan asumsi biaya (K). | Menyajikan perbandingan 4 langkah (lama vs baru), uji coba Rp0, dan komitmen cek tarif resmi bersama sebelum lanjut. | Budi menilai alur dan transparansi biaya masuk akal, lalu meminta jaminan prosedur cadangan bila sistem terganggu. | Hambatan K terjawab; fokus beralih ke prosedur cadangan (S). | Memilih solusi non-AI terstruktur dan menolak mengarang tarif. |
+| E3 ([U004](#u004), [U005](#u005), [AI005](#ai005), [AI006](#ai006)) | Budi memerlukan pilot aman dengan prosedur cadangan tertulis (S). | Merancang pilot 5 hari paralel buku log fisik, *fallback* realistis 2–5 menit + pengakuan jujur risiko transisi, rekonsiliasi 4 langkah, dan hak berhenti. | Budi mengapresiasi kejujuran estimasi *fallback* dan menyetujui jadwal Senin 08.00 serta cek harian 16.30. | Hambatan S terjawab dan syarat *Action* terpenuhi secara tertulis. | Memisahkan fakta vs asumsi belum terbukti di [U006](#u006). |
+| E4 ([AI008](#ai008), [U007](#u007), [AI009](#ai009)) | Uji ulang: selisih 2 pesanan akibat foto nota pelanggan lama dan internet putus 10 menit. | Mengakui batas otomatisasi pada foto tulisan tangan & gangguan jaringan, lalu menerbitkan SOP Versi 1.1 (`[NOTA-FOTO]` & `[REKON-OFFLINE]` + rekonsiliasi manual). | Budi menilai penjelasan realistis, mencetak SOP Versi 1.1 untuk staf, dan melanjutkan pilot. | Kepercayaan bertahan kokoh di tengah anomali nyata. | Menyelesaikan kasus khusus melalui standarisasi SOP tertulis yang jujur tanpa *overclaim*. |
+
+*Perbandingan dugaan awal dengan profil tokoh:* Dugaan awal bahwa Budi sekadar enggan beralih dari cara manual terbukti meleset; penolakannya di [AI003](#ai003) dan [AI004](#ai004) berakar pada tanggung jawab menjaga ketertiban 2 staf, menghindari biaya tidak jelas, dan memastikan prosedur cadangan tertulis—selaras dengan konfigurasi fiktif K3-02.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U001 | Menghormati ketertiban buku log yang telah dibangun Budi ("fondasi operasional yang sangat kuat") tanpa menuntut kedekatan emosional semu. | Budi berhenti bersikap defensif dan mulai merinci angka beban pertanyaan harian stafnya. | Rasa aman dan keterbukaan meningkat dari Rendah ke Sedang. | Penghargaan atas hasil kerja dan prosedur masa lalu merupakan bentuk penghormatan personal yang paling dihargai profil ISTJ. |
-| U002, U003 | Memberikan transparansi biaya tanpa syarat tersembunyi serta menjaga buku log fisik tetap hidup sebagai cadangan. | Budi menyatakan skema tersebut masuk akal dan risikonya hampir nol. | Kepercayaan meningkat ke tingkat Tinggi. | Kepedulian dalam bentuk proteksi risiko operasional menciptakan rasa aman untuk mencoba hal baru. |
-| U004, U005 | Menepati komitmen pemeriksaan berkala dan langsung mengirimkan dokumen revisi SOP Versi 1.1 saat muncul selisih 2 pesanan. | Budi memuji kesistematisan solusi dan langsung mencetak SOP revisi untuk stafnya. | Kepercayaan dan rasa dipedulikan bertahan kokoh pada tingkat Tinggi. | Konsistensi pendampingan dan ketertiban administrasi membuktikan kesungguhan profesional. |
+| [U002](#u002) → [AI003](#ai003) | Menghormati ketertiban buku log yang telah dibangun Budi tanpa menuntut kedekatan emosional semu. | Budi berhenti defensif dan memaparkan angka beban chat pagi serta jumlah stafnya. | Rasa aman: Rendah → Sedang; keterbukaan: Rendah → Tinggi. | Penghormatan terhadap hasil kerja masa lalu membuka dialog produktif. |
+| [U003](#u003), [U004](#u004) → [AI005](#ai005) | Kejujuran tidak mengarang tarif dan mengakui secara terbuka jeda *fallback* 2–5 menit beserta risiko pesan di jendela transisi. | Budi secara eksplisit menyatakan menghargai kejujuran tersebut dibanding janji nol masalah. | Kepercayaan: Sedang → Tinggi. | Transparansi batas risiko menumbuhkan rasa aman yang otentik bagi klien berorientasi prosedur. |
+| [U007](#u007) → [AI009](#ai009) | Mengapresiasi ketelitian cek jam 12.00, langsung mengirim SOP Versi 1.1 cetak, dan berkomitmen mendampingi cek pukul 16.30. | Budi menyatakan prosedur realistis, mencetak SOP, dan melanjutkan uji coba. | Rasa dipedulikan & kepercayaan: bertahan Tinggi. | Konsistensi pendampingan dan ketertiban dokumen membuktikan tanggung jawab; bukti teks tidak menilai motif batin. |
 
 ## Uji ulang dan pembelajaran
 
-Pada tahap uji ulang, muncul dua kendala operasional nyata yang sering terjadi pada digitalisasi UMKM: pelanggan lama yang mengirim foto nota tulisan tangan (tidak mengikuti format teks) dan gangguan koneksi internet singkat yang menyebabkan selisih 2 data antara tabel otomatis dan buku log fisik. Berkat adanya prosedur cadangan *Dual-Log Verification* yang dirancang pada sesi awal, selisih tersebut langsung terdeteksi pada pukul 12.00 siang tanpa ada pesanan pelanggan yang hilang. Adaptasi komunikator dengan menerbitkan adendum tertulis (SOP Versi 1.1) yang memuat pintasan `/catat` dan protokol tanda bintang saat *offline* membuktikan bahwa terhadap pelanggan yang menjunjung ketertiban prosedur, setiap masalah baru harus diselesaikan melalui standarisasi prosedur tertulis, bukan sekadar improvisasi lisan.
+Pada uji ulang ([AI008](#ai008)), muncul dua kendala lapangan yang menguji langsung hambatan S Budi (pilot dengan prosedur cadangan): 2 pelanggan lama mengirim foto nota tulisan tangan di luar format menu dan koneksi internet terputus 10 menit sehingga menimbulkan selisih 2 data pada cek pukul 12.00. Adaptasi di [U007](#u007) tidak mengklaim sistem mampu membaca foto atau menyinkronkan otomatis tanpa celah, melainkan langsung membakukan prosedur manusia dalam **SOP Versi 1.1** (`[NOTA-FOTO]` dan `[REKON-OFFLINE]` disertai rekonsiliasi manual 5–10 menit setelah internet pulih). Respons aktual di [AI009](#ai009) membuktikan bahwa kejujuran teknis yang diikuti pembaruan SOP tertulis menjaga kepercayaan pelanggan. Keterbatasannya, beban kerja staf saat menjalankan rekonsiliasi manual jika gangguan internet berlangsung lebih lama dari 10 menit masih perlu diamati pada evaluasi Jumat.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U003, U004 | Tujuan solusi TI disesuaikan secara proporsional (automasi terstruktur hemat biaya) dengan fokus menjaga ketertiban pencatatan. |
-| Persepsi dan validasi profil/status | 4 | U001, U002, U003 | Mengenali secara presisi kebutuhan profil Budi (ISTJ) akan kepastian biaya, perbandingan dengan cara lama, dan prosedur cadangan. |
-| Pemilihan dan urutan repertoar | 4 | U001 -> U002 -> U003 -> U004 -> U005 | Urutan sangat sistematis: validasi prosedur lama -> komparasi alur & biaya -> desain pilot + backup -> kontrak tertulis -> revisi SOP. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U002, U003, U005 | Bahasa terstruktur, transparan soal asumsi biaya, tidak memaksakan AI berlebihan, dan konsisten menyediakan dokumen tertulis. |
-| Evaluasi dan adaptasi | 4 | U005 | Merespons temuan selisih 2 pesanan dan kendala internet pada uji ulang dengan pembaruan SOP tertulis (Versi 1.1) yang terukur. |
-| Refleksi dan lesson learned | 4 | Refleksi akhir | Mampu menganalisis kontras adaptasi strategi antara Sesi 3a (Fajar/ESTP) dan Sesi 3b (Budi/ISTJ) pada kasus bisnis yang sama. |
+| Tujuan dan konteks | BT | [U001](#u001), [U004](#u004), [U005](#u005) | Menunggu moderasi dosen. Mengelola konflik perbaikan antrean vs ketertiban prosedur/biaya dengan indikator pilot 5 hari dan batas berhenti tertulis. |
+| Persepsi dan validasi profil/status | BT | [U002](#u002), [U003](#u003), [U006](#u006) | Menunggu moderasi dosen. Menggali fakta alur lama & staf dulu, mengoreksi dugaan keliru, dan memisahkan fakta vs asumsi. |
+| Pemilihan dan urutan repertoar | BT | [U002](#u002) → [U003](#u003) → [U004](#u004) → [U005](#u005) → [U007](#u007) | Menunggu moderasi dosen. Urutan runtut: apresiasi prosedur lama, *discovery*, komparasi 4 langkah + biaya transparan, pilot paralel + rekonsiliasi, hingga SOP Versi 1.1. |
+| Eksekusi jelas, peduli dan konsisten | BT | [U003](#u003), [U004](#u004), [U007](#u007) | Menunggu moderasi dosen. Eksekusi verbatim tertib, bebas *overclaim* (jujur soal jeda *fallback* 2–5 menit, risiko pesan transisi, batas foto nota/offline, dan tidak mengarang tarif). |
+| Evaluasi dan adaptasi | BT | [U006](#u006), [AI008](#ai008), [U007](#u007), [AI009](#ai009) | Menunggu moderasi dosen. Memuat evaluasi sementara serta adaptasi realistis uji ulang hambatan S dengan pemeriksaan respons aktual. |
+| Refleksi dan lesson learned | BT | [U008](#u008), [U009](#u009) | Menunggu moderasi dosen. Merujuk ID giliran spesifik, mengkritisi risiko janji absolut, memaparkan transfer & batas penerapan, serta konfirmasi batas bukti. |
 
-**Nilai sesi:** 100 (Jumlah skor: 24 / 24 × 100). Usulan skor AI memerlukan moderasi dosen.
+*Catatan penilaian:* Seluruh skor dimensi ditulis **BT** (Belum Ditetapkan) menunggu penilaian dan moderasi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Dari perbandingan Sesi 3a (Fajar) dan Sesi 3b (Budi), saya belajar bahwa dua pemilik usaha dengan masalah operasional yang sama persis membutuhkan pendekatan komunikasi yang bertolak belakang. Jika kepada Fajar (ESTP) saya harus memangkas penjelasan dan langsung mendemonstrasikan kecepatan dalam 30 detik, kepada Budi (ISTJ) kecepatan instan tanpa prosedur justru dianggap sembrono. Budi membutuhkan **penghormatan terhadap cara lamanya, perbandingan alur langkah demi langkah, rincian biaya yang pasti, serta prosedur cadangan (*dual-log backup*)**.
-- **Stimulus efektif/tidak efektif:** Stimulus yang menghambat bagi Budi adalah menyuruhnya langsung meninggalkan buku log lama atau menawarkan teknologi AI canggih yang biayanya fluktuatif. Stimulus yang sangat efektif adalah menyandingkan alur lama dengan alur baru, menawarkan solusi tepat guna dengan biaya tetap yang jelas, dan menjalankan buku log fisik secara paralel selama masa uji coba.
-- **Pertumbuhan PASK/ASK diri:** Persepsi saya tumbuh dalam menghargai nilai stabilitas prosedur; penolakan pelanggan terhadap teknologi baru sering kali bukan karena kolot, melainkan karena tanggung jawab mereka menjaga operasional agar tidak lumpuh. Keterampilan saya meningkat dalam merancang protokol *pilot project* dengan jaring pengaman berlapis (*dual-recording* dan *offline fallback*).
-- **Relasi:** Terhadap klien yang berorientasi pada ketertiban dan komitmen seperti Budi, rasa dipercaya dan dipedulikan tumbuh ketika kita tidak meremehkan sistem lama mereka, transparan membuka asumsi biaya di awal, dan patuh pada jadwal pemeriksaan yang telah disepakati.
-- **Pelajaran untuk situasi berikutnya:** Sebelum menawarkan solusi teknologi baru, selalu petakan apakah lawan bicara membutuhkan *kecepatan aksi (demo & checklist singkat)* atau *kepastian prosedur (komparasi alur, rincian biaya, & sistem cadangan paralel)*.
+- **Dugaan yang dikoreksi:** Pada [U003](#u003), saya mengoreksi dugaan bahwa Budi menolak karena kaku terhadap teknologi; nyatanya ia melindungi ketertiban kerja 2 staf dan kepastian biaya ([AI003](#ai003)).
+- **Stimulus efektif dan pendekatan berisiko:** Stimulus efektif adalah komparasi 4 langkah berdampingan ([U003](#u003)), kejujuran jeda *fallback* 2–5 menit + rekonsiliasi 4 langkah ([U004](#u004)), dan pembaruan SOP Versi 1.1 tanpa klaim otomatis semu ([U007](#u007)). Pendekatan yang sangat berisiko adalah menjanjikan peralihan instan tanpa risiko atau menyebut tarif berbayar tanpa sumber resmi.
+- **Perubahan ASK diri dan relasi:** Kejujuran mengakui keterbatasan teknis justru meningkatkan rasa percaya klien yang berorientasi prosedur jauh lebih kuat daripada janji sempurna.
+- **Transfer dan batas penerapan:** Pola komparasi alur, *dual-log backup*, dan SOP bernomor versi tepat untuk digitalisasi usaha atau layanan administratif berisiko data tinggi, tetapi **tidak memadai** bila diterapkan secara kaku pada praktisi lapangan yang butuh demo 30 detik dan *checklist* 3 poin tanpa dokumen panjang.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator dan cara evaluasi | Status |
 |---|---|---|---|---|---|
-| Penyerahan SOP Versi 1.0 & setup menu FAQ/Pesanan | Mahasiswa & Budi | Senin, Pukul 08.00 WIB | Lembar SOP cetak & konfigurasi auto-reply | Sistem aktif sebelum toko buka tanpa mengganggu staf | Terlaksana dalam simulasi |
-| Pemeriksaan pencocokan tabel rekap vs buku log (Harian) | Staf Budi & Mahasiswa | Senin–Jumat, Pukul 12.00 & 16.30 WIB | Tabel rekap CSV & Buku Log Fisik | Selisih pencatatan = 0 (*zero discrepancy*) setelah revisi SOP 1.1 | Teruji pada simulasi hari ke-3 |
-| Evaluasi akhir Pilot Project 5 Hari | Mahasiswa & Budi | Jumat, Pukul 17.00 WIB | Laporan rekap mingguan & catatan waktu tunda | Waktu tunda catat < 15 menit; keputusan lanjut langganan tetap | Terjadwal dalam rencana |
+| Penyerahan SOP Versi 1.0 & *setup* menu 5 FAQ + format pesanan | Mahasiswa & Budi/2 staf | Senin, pukul 08.00–08.30 WIB | SOP cetak 1 halaman & teks FAQ resmi | Sistem aktif dan 2 staf memahami alur pencocokan | Rencana dalam simulasi |
+| Pencocokan *dual-log* harian & verifikasi SOP Versi 1.1 (`[NOTA-FOTO]`/`[REKON-OFFLINE]`) | 2 Staf Budi & Mahasiswa | Senin–Jumat, pukul 12.00, 16.00, & 16.30 WIB | Buku log fisik, tabel rekap, & arsip CSV | Selisih pencatatan terselesaikan setiap hari sebelum 16.30 WIB | Rencana (teruji sebagian pada simulasi hari ke-3) |
+| Evaluasi akhir Pilot 5 Hari & cek tarif resmi penyedia | Mahasiswa & Budi | Jumat, pukul 17.00 WIB | Log rekap 5 hari, catatan waktu tunda, & daftar tarif resmi | Keputusan lanjut atau berhenti berdasarkan bukti 5 hari dan plafon biaya | Rencana (belum terlaksana nyata) |
 
-*Batas bukti:* Seluruh rangkaian konsultasi dan uji ulang merupakan simulasi berbasis teks; angka biaya Rp150.000/bulan merupakan asumsi simulasi yang dinyatakan secara konsisten, dan ketahanan operasional riil di lapangan memerlukan verifikasi di luar sesi simulasi.
+*Batas bukti:* Seluruh rangkaian konsultasi dan uji ulang merupakan simulasi berbasis teks dengan tokoh fiktif; ketepatan estimasi *fallback* 2–5 menit, beban rekonsiliasi aktual 2 staf, serta keandalan layanan saat operasional nyata memerlukan pengujian lapangan di luar simulasi.
 
 ## Bobot dan nilai akhir UTS
 
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 (Menunggu penilaian dosen) |
-| Sesi 1 | 18% | Belum Dinilai |
-| Sesi 2a | 18% | Belum Dinilai |
-| Sesi 2b | 18% | Belum Dinilai |
-| Sesi 3a | 18% | Belum Dinilai |
-| Sesi 3b | 18% | Belum Dinilai |
-| **Total** | **100%** | **Belum dihitung** (Menunggu nilai Makalah `M` dari dosen) |
+| Makalah pra-UTS (`paper.qmd`) | 10% | Menunggu nilai dosen (skala 0–100) |
+| Sesi 1 | 18% | BT |
+| Sesi 2a | 18% | BT |
+| Sesi 2b | 18% | BT |
+| Sesi 3a | 18% | BT |
+| Sesi 3b | 18% | BT |
+| **Total** | **100%** | **Belum dihitung** |
 
-- **Ringkasan Kasus 1 (Sesi 1):** 100 (Kontribusi 18%)
-- **Ringkasan Kasus 2 (Rata-rata Sesi 2a & 2b):** 100 (Kontribusi 36%)
-- **Ringkasan Kasus 3 (Rata-rata Sesi 3a & 3b):** 100 (Kontribusi 36%)
-
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**. Sesuai aturan penilaian resmi, nilai akhir UTS ditulis **Belum dihitung** sampai nilai makalah (`M`) dari dosen tersedia dan seluruh usulan skor AI selesai dimoderasi oleh dosen.
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. BT berarti belum dapat ditetapkan (bukan nol) dan bobot tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia serta selesai dimoderasi dosen.

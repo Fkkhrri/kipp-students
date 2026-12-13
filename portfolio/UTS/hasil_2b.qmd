@@ -2,6 +2,7 @@
 title: "Laporan UTS KIPP 2026 — Versi 2.0"
 subtitle: "Sesi 2b — Kasus 2: Persahabatan dan Profesionalitas"
 author: "Fakhri Athallah Dwi Andeo"
+date: 2026-10-14
 lang: id
 format:
   html:
@@ -18,170 +19,250 @@ execute:
 | NIM | 18225029 |
 | Kelas dan tanggal | K-01; 14 Oktober 2026 |
 | Nomor/judul kasus | Sesi 2b; Kasus 2: Persahabatan dan Profesionalitas |
-| Nama dan ID target | Budi (K2-02) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Nama dan ID target | Budi (K2-02) — dimulai dari keadaan baru tanpa mewarisi kepercayaan sesi lain |
+| Sumber penugasan | `kasus_2b_18225029.zip` (`PENUGASAN.md`, `profil_komunikan.md`) |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks |
-| Kasus nyata/fiktif | Skenario tugas kelompok akademik fiktif terstandardisasi |
-| Kelengkapan transkrip | Lengkap (seluruh rangkaian identifikasi, negosiasi, uji ulang, evaluasi, hingga refleksi) |
-| Nama laporan menurut paket | hasil_2b_18225029.qmd |
-| Konfirmasi identitas/ringkasan | Terkonfirmasi pada sesi UTS |
+| Kasus nyata/fiktif | Skenario tugas kelompok akademik fiktif terstandardisasi (tenggat 48 jam) |
+| Kelengkapan transkrip | Lengkap (identifikasi, rencana, simulasi awal, evaluasi sementara, uji ulang, refleksi, dan konfirmasi formal) |
+| Nama laporan menurut paket | `hasil_2b_18225029.qmd` |
+| Konfirmasi identitas/ringkasan | Terkonfirmasi pada [U001](#u001) dan konfirmasi akhir pada [U009](#u009) (konfirmasi bukan verifikasi identitas formal) |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Brief Kasus 2 menetapkan situasi mendesak di mana tenggat pengumpulan tugas kelompok tersisa 48 jam lagi. Budi (rekan satu kelompok sekaligus teman dekat) belum mengirimkan bagian pekerjaannya dan merasa pembagian tugas tidak adil serta tidak terukur dibanding prosedur kerja sebelumnya.
+Kasus 2 menempatkan mahasiswa pada situasi tugas kelompok dengan tenggat tersisa **48 jam**. Budi (K2-02), teman dekat sekaligus rekan satu kelompok, belum mengirimkan bagian pekerjaannya dan merasa pembagian tugas tidak adil. Sesi ini dimulai dari keadaan baru tanpa mewarisi kepercayaan atau riwayat sesi sebelumnya.
 
-Tujuan tindakan:
-1. Menghargai komitmen dan ketertiban kerja Budi sambil menjaga relasi pertemanan tanpa menuntut cerita emosional berlebihan.
-2. Membandingkan bobot pekerjaan secara terukur antara metode lama dan pembagian saat ini untuk menjawab keraguan Budi.
-3. Menyusun panduan adaptasi, rincian pembagian tugas tertulis, dan tenggat pemeriksaan bertahap yang jelas.
-4. Menyepakati pengiriman bagian tugas sebelum tenggat 48 jam dengan beban kerja yang adil dan terdokumentasi.
+**Pengelolaan tujuan yang saling bertentangan:**
+1. Menyeimbangkan tuntutan menyelesaikan tugas kelompok sesuai format rubrik baru dalam 48 jam dengan kebutuhan menjaga hubungan pertemanan, ketertiban prosedur, dan rasa keadilan rekan.
+2. Menyeimbangkan perubahan alur pembagian kerja per modul dengan kebutuhan Budi atas kepastian ukuran bobot, panduan langkah kerja tertulis, dan jadwal yang tidak berubah-ubah secara sepihak.
 
-Indikator keberhasilan:
-- Budi mengutarakan keberatan spesifiknya terkait ketidakjelasan ukuran bobot kerja dan perubahan prosedur.
-- Tersusunnya tabel perbandingan beban kerja serta SOP/panduan langkah kerja tertulis yang disetujui bersama.
-- Budi menyepakati jadwal pengiriman bertahap yang tertulis secara eksplisit.
+**Tujuan tindakan dan indikator operasional:**
+- **Tujuan 1 (Discovery tanpa menghakimi):** Menggali keberatan Budi terhadap perubahan prosedur dan ketidakjelasan ukuran bobot sebelum mengajukan penyesuaian ([U002](#u002), [U003](#u003)). *Indikator:* hambatan A (pembagian terasa tidak terukur), K (bobot belum dibandingkan), dan S (kebutuhan panduan & tenggat tertulis) terungkap dari penuturan Budi.
+- **Tujuan 2 (Perbandingan bobot dan panduan tertulis):** Menyajikan perbandingan kuantitatif bobot kerja lama vs baru, menyeimbangkan porsi secara adil, dan menyediakan panduan 4 langkah tertulis lengkap dengan contoh ([U004](#u004)). *Indikator:* jumlah tabel/porsi setara dengan rata-rata anggota lain dan panduan acuan terunggah sebelum pengerjaan dimulai.
+- **Tujuan 3 (Kesepakatan tenggat bertahap dan protokol perubahan):** Menetapkan tenggat tertulis dua tahap (H-36 dan H-27), PIC pemeriksaan, serta aturan penyesuaian tertulis bila ada perubahan syarat di tengah jalan ([U005](#u005), [U007](#u007)). *Indikator:* jadwal tertulis disetujui bersama dan dipatuhi tanpa membongkar komitmen tahap pertama.
 
 ## Profil awal komunikator
 
-| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
+| Unsur | Laporan/dugaan awal | Bukti giliran | Kepastian dan batas |
 |---|---|---|---|
-| SWOT subjektif | Kekuatan: mampu menyusun struktur tugas dan dokumentasi teknis secara rapi. Keterbatasan: terkadang langsung mengubah alur kerja tanpa sosialisasi prosedur bertahap. Peluang: Budi memiliki etos kerja operasional yang tertib bila panduan jelas. Ancaman: penolakan jika perubahan dirasa mendadak dan tidak terukur. | Refleksi diri | Terkonfirmasi |
-| Attitude | Menghormati ketertiban prosedur, menghargai tanggung jawab rekan, dan memegang janji secara konsisten. | U001, U003 | Terkonfirmasi |
-| Knowledge | Memahami alasan efisiensi alur kerja baru, namun perlu memetakan perbandingannya dengan prosedur lama yang dikuasai Budi. | U002 | Awal sementara |
-| Skill | Mampu menyusun matriks perbandingan beban kerja tertulis, merinci SOP langkah demi langkah, dan menetapkan checkpoint terukur. | U003, U005 | Teruji dalam simulasi |
-| Preferensi/MBTI jika dilaporkan | INTJ/INTP (analitis dan terstruktur; mampu beradaptasi dengan kebutuhan detail sekuensial rekan kerja). | Laporan diri | Hipotesis kerja |
-| Karakter, peran, kultur/ko-kultur | Rekan kelompok yang menjunjung kepastian jadwal, ketertiban dokumentasi, dan keadilan distribusi beban kerja. | Peran tim | Faktual |
+| SWOT subjektif | Kekuatan: mampu merapikan struktur dokumentasi dan tabel pembagian kerja. Keterbatasan: terkadang mengubah format kerja tim tanpa menyertakan perbandingan bobot dan panduan bertahap sejak awal. Peluang: relasi pertemanan dan rekam jejak kerja tertib Budi. Ancaman: resistensi kuat jika perubahan terasa mendadak dan tidak terukur. | [U001](#u001), [U003](#u003) | Laporan diri aktual |
+| Attitude | Menghargai tanggung jawab rekan, konsisten memegang janji jadwal, dan menjaga relasi pertemanan tanpa menuntut cerita pribadi berlebihan. | [U001](#u001), [U005](#u005) | Laporan diri dan simulasi |
+| Knowledge | Mengetahui tuntutan rubrik baru per modul, tetapi pada awal sesi belum menghitung ulang perbandingan jumlah tabel Budi dibanding prosedur lama. | [U001](#u001), [U003](#u003) | Awal sementara |
+| Skill | Mampu menyusun matriks perbandingan bobot, dokumen panduan 4 langkah, dan revisi jadwal tertulis saat terjadi perubahan eksternal. | [U004](#u004), [U007](#u007) | Teruji dalam simulasi teks |
+| Preferensi/MBTI jika dilaporkan | Kecenderungan analitis-terstruktur; beradaptasi dengan kebutuhan rincian sekuensial dan kepastian tertulis (laporan diri sementara, bukan diagnosis). | [U001](#u001) | Hipotesis kerja sementara |
+| Karakter, peran, kultur/ko-kultur | Rekan satu kelompok kuliah yang menjaga keadilan distribusi beban kerja dan ketepatan dokumentasi tertulis. | [U001](#u001) | Faktual |
 
 ## Dugaan awal profil target dan rencana
 
+*Catatan:* Dugaan awal dicatat sebelum pengungkapan profil lengkap Budi (K2-02) dan diuji melalui pertanyaan terbuka.
+
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati pembagian kerja dan tenggat tertulis dengan Budi agar tugas selesai dalam 48 jam. | Mengatasi keraguan atas ukuran pembagian (A), membandingkan bobot kerja lama vs baru (K), dan menyediakan panduan serta tenggat tertulis (S). | Pendekatan sopan dan terukur, tabel komparasi bobot tugas, dan checklist kerja tertulis. | Budi menerima rincian tugas tertulis dan mulai mengirim progres. |
-| Attention | Waspada dan bertahan pada cara lama; memandang perubahan sebagai ancaman ketertiban. | Mengapresiasi kedisiplinan Budi selama ini dan menghindari janji kosong. | Pembuka yang menghormati tanggung jawab dan menanyakan kendala ukuran kerja. | Budi bersedia menjelaskan letak ketidakadilan yang dirasakannya. |
-| Interest | Merasa pembagian saat ini tidak terukur dan belum dibandingkan bobotnya secara adil. | Menyajikan perbandingan faktual antara prosedur lama dan pembagian saat ini (jumlah halaman/sub-bagian dan estimasi jam kerja). | Pembuatan tabel rincian bobot tugas per anggota secara transparan. | Budi memeriksa perbandingan bobot dan memberi tanggapan objektif. |
-| Desire | Membutuhkan panduan adaptasi yang jelas serta rincian pembagian dan tenggat tertulis. | Menyusun panduan langkah demi langkah dan membagi ulang sub-tugas yang melampaui porsi wajar. | Penawaran dokumen checklist prosedur dan penyesuaian porsi kerja. | Budi menyetujui prosedur kerja yang sudah dirinci. |
-| Action | Menunda pengiriman tugas karena prosedur belum pasti. | Menetapkan jadwal pemeriksaan bertahap tertulis beserta penanggung jawabnya. | Kesepakatan jadwal serah terima tertulis pada H-24 dan H-12. | Budi menyepakati tenggat tertulis dan mulai mengeksekusi bagiannya. |
+| Target | Menyepakati pembagian beban terukur, panduan tertulis, dan jadwal serah terima dalam 48 jam sambil menjaga pertemanan. | Mengakui keberatan ketidakjelasan ukuran (A), membandingkan bobot lama vs baru (K), dan menyusun panduan serta tenggat tertulis (S). | Apresiasi ketertiban kerja, *discovery* fakta, koreksi dugaan, dan dokumen tertulis. | Budi menerima rincian pembagian tertulis dan menyepakati jadwal. |
+| Attention | Dugaan awal Budi bertahan pada cara lama karena enggan beradaptasi dengan format baru. | Menghormati rekam jejak tanggung jawab Budi dan tidak memaksakan perubahan sepihak. | Pertanyaan terbuka mengenai bagian pembagian yang terasa kurang terukur. | Budi menjelaskan alasan keberatannya terhadap alur baru. |
+| Interest | Merasa perubahan ke modul fungsional tidak dibandingkan bobotnya secara objektif. | Menjelaskan alasan rubrik baru sambil memeriksa langsung perbandingan kuantitatif beban kerja. | Klarifikasi fakta dan permintaan data beban nyata yang dirasakan Budi. | Budi memaparkan ketimpangan jumlah tabel dibanding anggota lain. |
+| Desire | Membutuhkan kesetaraan bobot, panduan urutan langkah, dan kepastian jadwal tertulis. | Menyeimbangkan porsi kerja, menyediakan panduan 4 langkah + 1 contoh, serta memberi ruang koreksi/penolakan. | Proposal penyeimbangan bobot dan dokumen panduan tertulis. | Budi menilai beban dan panduan baru jelas serta adil. |
+| Action | Belum mengirim bagian kerja karena aturan dan jadwal belum tertulis baku. | Menetapkan jadwal bertahap tertulis, PIC pemeriksaan tepat waktu, dan mekanisme revisi resmi bila aturan berubah. | Kontrak jadwal tertulis H-36 dan H-27 + penyesuaian tertulis saat uji ulang. | Komitmen jadwal tertulis yang dijalankan tertib. |
 
 # C) Skrip Percakapan
 
-### U001 - Mahasiswa - Pembuka & Penghormatan Tanggung Jawab
-Halo Budi, mengingat tenggat tugas kelompok kita tinggal 48 jam lagi, saya ingin berdiskusi sebentar. Saya tahu kamu orang yang selalu tertib dan bertanggung jawab memegang komitmen kerja selama ini. Saat melihat bagian tugasmu belum masuk, saya menduga ada hal pada pembagian tugas atau alur kerja kali ini yang menurutmu kurang terukur. Boleh kita periksa bersama bagian mana yang terasa kurang tepat?
+### AI001 — Fasilitator — Identifikasi dan Konfirmasi Sesi Baru {#ai001}
 
-### AI001 - Budi (K2-02) - Pembuka & Keberatan terhadap Perubahan
-Budi menjawab dengan nada serius dan terukur:
-"Cara sekarang sudah jelas. Mengapa harus berubah? Pada tugas-tugas sebelumnya, kita selalu membagi berdasarkan bab laporan yang urut dan porsinya sama rata. Sekarang tiba-tiba alurnya diubah per modul fungsional tanpa ada ukuran bobot yang jelas. Saya merasa pembagian kali ini tidak terukur, dan saya tidak suka bekerja dengan aturan yang berubah-ubah tanpa kepastian."
+Selamat datang pada Sesi 2b (Kasus 2: Persahabatan dan Profesionalitas, tenggat 48 jam). Sesi ini dimulai baru dengan tokoh Budi (K2-02). Mohon konfirmasi identitas, konflik tujuan, serta indikator keberhasilan awal Anda.
 
-### U002 - Mahasiswa - Klarifikasi Fakta & Perbandingan Prosedur Lama vs Baru
-Terima kasih sudah menyampaikan langsung poin keberatannya, Budi. Saya menghargai ketelitianmu menjaga standar kerja kelompok kita. Benar bahwa cara lama membagi per bab terasa lebih pasti. Alasan kita beralih ke pembagian per modul kali ini adalah karena rubrik penilaian dosen menuntut integrasi tabel uji kasus di setiap modul. Namun, saya akui kesalahan kita karena belum membandingkan bobot pekerjaan baru ini secara tertulis dibanding cara lama. Mari kita lihat datanya: di bagian mana beban modulmu saat ini terasa lebih berat dibandingkan anggota lain?
+### U001 — Mahasiswa — Identifikasi, Konflik Tujuan, dan Indikator Operasional {#u001}
 
-### AI002 - Budi (K2-02) - Pengungkapan Hambatan K & S
-Budi melihat catatannya dan menjawab lebih terbuka:
-"Kalau dibandingkan dengan cara lama, dulu satu orang rata-rata mengerjakan 4 halaman analisis. Di pembagian baru ini, bagian saya mencakup penyusunan prosedur pengujian sekaligus rekapitulasi tabel verifikasi yang totalnya hampir 9 tabel, sedangkan teman lain hanya mengerjakan 4 tabel. Selain bobotnya belum dibandingkan secara adil, format baru ini juga belum ada panduan urutannya. Saya butuh pembagian beban yang setara, panduan format yang pasti, dan tenggat tertulis yang jelas untuk tiap tahapannya."
+Saya Fakhri Athallah Dwi Andeo, NIM 18225029. Pada Sesi 2b ini tenggat tugas kelompok tersisa 48 jam, sedangkan teman dekat sekaligus rekan kelompok saya, Budi, belum mengirimkan bagiannya dan merasa pembagian tugas tidak adil.
 
-### U003 - Mahasiswa - Solusi Perbandingan Terukur, Panduan, dan Tenggat Tertulis
-Poinmu sangat faktual dan adil, Budi. Sembilan tabel jelas tidak proporsional dibanding empat tabel milik anggota lain. Mari kita perbaiki dan tuliskan kesepakatannya secara resmi sekarang:
-1. Penyeimbangan Bobot Terukur: Dari 9 tabel verifikasi di bagianmu, 4 tabel bagian hilir saya ambil alih, sehingga porsi kerjamu menjadi tepat 5 tabel (setara dengan rata-rata jam kerja prosedur lama kita).
-2. Panduan Urutan Prosedur: Saya sudah menuliskan dokumen acuan 4 langkah baku pengisian tabel (mulai dari definisi input, langkah uji, hasil aktual, hingga status verifikasi) lengkap dengan 1 contoh tabel yang sudah terisi penuh sebagai acuan.
-3. Tenggat Tertulis Bertahap:
-   - Tahap 1 (Besok pukul 12.00 WIB): Pengiriman 2 tabel pertama untuk pemeriksaan kesesuaian format bersama saya.
-   - Tahap 2 (Besok pukul 21.00 WIB): Pengiriman 3 tabel sisanya yang sudah final.
-Semua poin ini saya catat di tabel pembagian kerja resmi kelompok kita. Apakah rincian bobot, panduan, dan jadwal tertulis ini sudah cukup jelas dan adil menurutmu?
+Dua tujuan yang saling menuntut keseimbangan adalah memastikan tugas selesai tepat waktu sesuai rubrik baru sekaligus menjaga pertemanan, ketertiban kerja, dan keadilan beban tanpa sikap memaksa. Indikator operasional saya: keberatan Budi terkait ukuran beban dan prosedur terungkap jelas lewat *discovery*, tersedia perbandingan bobot tertulis antara cara lama dan cara baru, serta disepakati pembagian porsi, panduan kerja, PIC pemeriksaan, dan tenggat bertahap tertulis yang realistis.
 
-### AI003 - Budi (K2-02) - Penerimaan & Komitmen Kerja
-Budi membaca rincian tersebut dengan saksama lalu mengangguk:
-"Kalau bobotnya sudah dibandingkan secara terukur menjadi 5 tabel dan ada contoh acuan 4 langkah yang tertulis seperti ini, semuanya jadi jelas bagi saya. Pembagian dan tenggat tertulisnya juga masuk akal. Saya pegang jadwal ini: besok jam 12.00 siang saya kirim 2 tabel pertama, dan jam 21.00 malam selesai seluruhnya."
+### AI002 — Budi (K2-02) — Pembuka Tokoh {#ai002}
 
-### U004 - Mahasiswa - Konfirmasi & Konsistensi Dukungan
-Terima kasih banyak atas komitmennya, Budi. Dokumen kesepakatan pembagian kerja dan contoh acuannya sudah saya unggah ke folder bersama kita. Besok tepat pukul 12.00 siang saya akan siap memeriksa 2 tabel pertamamu agar tidak ada keterlambatan antrean.
+Budi menatap berkas pembagian tugas dengan nada serius dan terukur:
 
-### AI004 - Fasilitator - Uji Ulang (Kendala Baru Terkait Struktur Tertulis)
-Keesokan harinya pukul 11.30 WIB, muncul kendala baru: koordinator kelas mengumumkan bahwa dosen menambahkan satu kolom wajib baru pada tabel verifikasi, yaitu kolom 'Kode Referensi Kebutuhan (Req-ID)'. Budi menghubungi Anda:
-"Fakhri, ini ada pengumuman tambahan kolom Req-ID dari kelas. Di panduan tertulis kita kemarin kolom ini belum ada aturannya dan penomorannya belum dibagi siapa yang menyusun. Kalau aturannya berubah lagi di tengah jalan tanpa pedoman tertulis yang jelas, jadwal jam 12.00 dan jam 21.00 kita bisa kacau."
+"Cara sekarang sudah jelas. Mengapa harus berubah?"
 
-### U005 - Mahasiswa - Adaptasi Uji Ulang dengan Kepastian Prosedur Tertulis
-Tenang Budi, kita pastikan prosedurnya tetap tertib dan tidak merusak jadwal kerjamu. Saya sudah siapkan pembaruan terukurnya:
-1. Daftar pemetaan kode `Req-ID` (`REQ-01` s.d. `REQ-15`) sudah saya buatkan daftar referensinya di halaman pertama dokumen bersama kita, jadi kamu tidak perlu menyusun kode baru dari nol—cukup menyalin kode yang sesuai ke kolom baru.
-2. Untuk 2 tabel tahap pertama yang tenggatnya jam 12.00 siang ini, kamu kirimkan saja sesuai format kemarin tanpa kolom `Req-ID` terlebih dahulu agar jadwalmu tidak terganggu.
-3. Penambahan kolom `Req-ID` pada kelima tabelmu cukup dimasukkan sekaligus pada pengiriman Tahap 2 malam nanti, dan tenggat tertulis Tahap 2 kita sesuaikan secara resmi dari pukul 21.00 menjadi pukul 22.00 WIB (tambahan 1 jam khusus untuk menyalin kode `Req-ID`).
-Revisi tenggat tertulis dan tabel referensi `Req-ID` sudah saya perbarui di dokumen kerja kita. Apakah langkah ini tetap menjaga keteraturan kerjamu?
+### U002 — Mahasiswa — Validasi Tanggung Jawab dan Discovery Hambatan A {#u002}
 
-### AI005 - Budi (K2-02) - Konfirmasi Final Uji Ulang
-"Baik. Karena daftar kode Req-ID sudah disediakan tertulis dan jadwal jam 12.00 tidak perlu dibongkar ulang, prosedurnya tetap rapi. Dua tabel pertama saya kirim sekarang tepat jam 12.00, dan kelima tabel lengkap dengan kolom Req-ID saya serahkan maksimal jam 22.00 malam ini sesuai revisi tertulis."
+Saya menghargai ketertiban kerjamu selama ini, Budi—pada tugas-tugas sebelumnya kamu selalu paling konsisten memegang jadwal. Saya menghubungi kamu bukan untuk memaksa format baru atau menuntut penjelasan pribadi, melainkan ingin memeriksa bersama kenapa perubahan kali ini terasa mengganggu. Dari sudut pandangmu, bagian mana dari pembagian tugas sekarang yang membuatmu merasa alurnya tidak jelas atau tidak terukur dibanding cara kita sebelumnya?
+
+### AI003 — Budi (K2-02) — Pengungkapan Hambatan A dan K {#ai003}
+
+Budi membuka catatannya, sikapnya sedikit lebih terbuka karena pendekatannya tertib:
+
+"Dulu kita selalu membagi per bab secara urut, rata-rata 4 halaman analisis per orang, sehingga bobotnya jelas dan setara. Sekarang tiba-tiba diubah jadi pembagian per modul fungsional tanpa pernah membandingkan bebannya. Di pembagian baru ini, bagian saya mencakup penyusunan prosedur uji sekaligus rekapitulasi yang totalnya 9 tabel verifikasi, sementara rekan lain rata-rata 4 tabel. Selain timpang, belum ada panduan urutan formatnya."
+
+### U003 — Mahasiswa — Koreksi Dugaan Awal dan Klarifikasi Fakta (Hambatan K & S) {#u003}
+
+Terima kasih sudah menunjukkan angkanya secara langsung, Budi. Saya perlu mengoreksi dugaan awal saya sendiri: tadi saya sempat mengira kamu sekadar enggan berpindah dari cara pembagian per bab. Faktanya, bukan soal enggan berubah, melainkan kami memang lalai membandingkan bobot kerjanya sehingga porsimu membengkak jadi 9 tabel dibanding 4 tabel milik anggota lain, sementara panduannya pun belum ditulis.
+
+Alasan utama tim beralih ke pembagian per modul adalah tuntutan rubrik dosen agar tabel uji kasus terhubung langsung dengan tiap modul. Namun alasan itu tidak membenarkan beban yang timpang atau aturan yang kabur. Supaya pembagian ini adil dan tertib menurut standarmu, ukuran bobot dan bentuk panduan tertulis seperti apa yang kamu perlukan agar kamu nyaman mengerjakannya?
+
+### AI004 — Budi (K2-02) — Pengungkapan Syarat Hambatan S {#ai004}
+
+"Kalau memang rubriknya mengharuskan per modul, saya bisa mengikuti, asalkan tiga hal dipenuhi secara tertulis: pertama, bobot tabelnya diseimbangkan agar setara dengan anggota lain; kedua, ada panduan urutan pengisian tabel yang baku beserta satu contoh terisi; ketiga, ada pembagian tahapan dan tenggat tertulis yang jelas supaya jadwal tidak berubah-ubah."
+
+### U004 — Mahasiswa — Penyeimbangan Bobot Terukur, Panduan Tertulis, dan Hak Memilih {#u004}
+
+Tiga syarat itu sangat masuk akal dan adil, Budi. Ini rancangan penyesuaian tertulis yang saya ajukan—kamu bebas mengoreksi atau menolak jika porsinya masih dirasa belum seimbang:
+
+1. **Penyeimbangan Bobot (Perbandingan Lama vs Baru):** Dari 9 tabel di bagianmu, 4 tabel bagian hilir saya ambil alih (saya sudah mengecek slot waktu saya: tersedia 3 jam malam ini dan 2 jam besok pagi). Dengan begitu porsimu menjadi tepat **5 tabel**, setara dengan kisaran jam kerja 4 halaman pada metode lama dan sebanding dengan 4–5 tabel anggota lain.
+2. **Panduan Urutan Tertulis:** Dalam 45 menit ke depan (paling lambat pukul 18.00 WIB hari ini), saya unggah dokumen acuan 4 langkah baku pengisian tabel (definisi input → langkah uji → hasil aktual → status verifikasi) lengkap dengan 1 contoh tabel yang sudah terisi penuh.
+3. **Batas Perubahan:** Format acuan tersebut kita kunci tertulis setelah kamu memeriksanya malam ini; tidak ada perubahan sepihak tanpa pemberitahuan tertulis bersama.
+
+Apakah porsi 5 tabel dan panduan 4 langkah ini sudah sesuai dengan ukuran keadilanmu?
+
+### AI005 — Budi (K2-02) — Penerimaan Pembagian dan Permintaan Jadwal Tertulis {#ai005}
+
+Budi meninjau perbandingan tersebut dan mengangguk singkat:
+
+"Lima tabel itu jauh lebih proporsional dan perbandingannya jelas terhadap cara lama kita. Kalau panduan 4 langkah dan 1 contoh terisi tersedia jam 18.00 hari ini, saya bisa mengerjakannya dengan tertib. Tolong tuliskan rincian tenggat bertahap, siapa yang memeriksa, dan batas waktunya."
+
+### U005 — Mahasiswa — Kesepakatan Tenggat Tertulis, PIC, dan Indikator (Action) {#u005}
+
+Berikut kesepakatan tertulis yang langsung saya catat di dokumen pembagian kerja kelompok kita:
+
+- **Hari ini, pukul 18.00 WIB (PIC: Fakhri):** Mengunggah panduan 4 langkah, 1 contoh tabel terisi, dan tabel pembagian beban tertulis (Budi: 5 tabel; Fakhri: 4 tabel hilir).
+- **Tahap 1 — Besok pukul 12.00 WIB (PIC: Budi & Fakhri):** Budi mengirimkan 2 tabel pertama; saya memeriksa kesesuaian format tepat pukul 12.00–12.30 WIB agar tidak menunda tahapan berikutnya.
+- **Tahap 2 — Besok pukul 21.00 WIB (PIC: Budi):** Pengiriman 3 tabel sisanya yang telah lengkap sesuai panduan.
+- **Indikator & Batas Eskalasi:** Seluruh 5 tabel mengikuti urutan 4 kolom baku tanpa bagian kosong; jika ada perubahan syarat dari kelas atau kendala teknis sebelum tenggat, kita bahas secara tertulis minimal 3 jam sebelum batas waktu untuk menyesuaikan jadwal secara adil.
+
+Apakah jadwal tertulis dan pembagian tanggung jawab ini dapat kamu setujui?
+
+### AI006 — Budi (K2-02) — Konfirmasi Kesepakatan Awal {#ai006}
+
+"Tertib dan jelas. Saya pegang jadwal tertulis ini: jam 18.00 saya baca panduannya, besok pukul 12.00 saya kirim 2 tabel pertama, dan pukul 21.00 saya kirim 3 tabel sisanya."
+
+### AI007 — Fasilitator — Evaluasi Sementara {#ai007}
+
+Sebelum masuk ke tahap uji ulang, mohon lakukan evaluasi sementara dengan memisahkan fakta terkonfirmasi dari respons Budi dan asumsi yang belum terbukti.
+
+### U006 — Mahasiswa — Evaluasi Sementara (Fakta vs Asumsi Belum Terbukti) {#u006}
+
+Fakta yang telah terkonfirmasi: (1) keberatan Budi bukan penolakan emosional, melainkan ketimpangan nyata 9 tabel vs 4 tabel dan ketiadaan panduan tertulis ([AI003](#ai003)); (2) Budi menyetujui porsi 5 tabel dan jadwal tertulis pukul 12.00 serta 21.00 setelah perbandingan bobot dan panduan disediakan ([AI005](#ai005), [AI006](#ai006)).
+
+Asumsi yang **belum terbukti**: (1) panduan 4 langkah yang akan diunggah pukul 18.00 belum diuji apakah benar-benar bebas ambiguitas saat digunakan Budi; (2) kesepakatan jadwal belum teruji terhadap perubahan mendadak dari luar kelompok (misalnya tambahan ketentuan format dari dosen/koordinator kelas).
+
+### AI008 — Fasilitator — Uji Ulang (Hambatan Baru Terkait Pembagian & Tenggat Tertulis / S) {#ai008}
+
+Keesokan harinya pukul 11.30 WIB (30 menit sebelum tenggat Tahap 1), koordinator kelas mengumumkan penambahan satu kolom wajib baru pada tabel verifikasi, yaitu kolom `Kode Referensi Kebutuhan (Req-ID)`. Budi menghubungi Anda dengan nada serius:
+
+"Fakhri, ada pengumuman tambahan kolom `Req-ID` dari kelas. Di panduan tertulis kita kemarin kolom ini belum ada aturannya dan belum dibagi siapa yang menyusun daftar kodenya. Kalau aturan berubah mendadak tanpa pedoman tertulis dan pembagian yang jelas, jadwal jam 12.00 dan jam 21.00 kita bakal kacau."
+
+### U007 — Mahasiswa — Adaptasi Uji Ulang dengan Kepastian Prosedur dan Revisi Jadwal Tertulis {#u007}
+
+Terima kasih sudah segera mengabari sebelum pukul 12.00, Budi. Kekhawatiranmu wajar sekali—tambahan kolom tanpa daftar kode memang akan mengacaukan jadwalmu jika dibebankan mendadak. Saya sudah menyiapkan pembaruan tertulis supaya alurmu tetap rapi:
+
+1. **Pembagian Tanggung Jawab Kode (PIC: Fakhri, selesai pukul 11.50 WIB):** Saya yang menyusun seluruh daftar pemetaan `Req-ID` (`REQ-01` s.d. `REQ-15`) di halaman pertama dokumen bersama kita dan memperbarui panduan tertulis menjadi Versi 1.1. Kamu tidak perlu membuat kode baru dari nol—cukup mencocokkan kode dari tabel referensi tersebut.
+2. **Melindungi Jadwal Tahap 1 (Pukul 12.00 WIB):** Untuk 2 tabel pertama yang jatuh tempo 30 menit lagi, kirimkan saja sesuai format awal **tanpa kolom `Req-ID` dulu** agar jadwal dan pekerjaanmu pagi ini tidak perlu dibongkar ulang.
+3. **Revisi Resmi Jadwal Tahap 2:** Penambahan kolom `Req-ID` untuk kelima tabel cukup dimasukkan sekaligus pada pengiriman Tahap 2 malam nanti, dan tenggat tertulis Tahap 2 kita sesuaikan secara resmi dari pukul 21.00 menjadi **pukul 22.00 WIB** (tambahan 1 jam untuk penyalinan kode). Jika setelah melihat daftar `REQ-01` s.d. `REQ-15` kamu merasa butuh waktu tambahan lagi, kabari saya paling lambat pukul 19.00 WIB agar kita atur ulang bersama.
+
+Apakah langkah ini tetap menjaga ketertiban prosedur dan jadwal kerjamu?
+
+### AI009 — Budi (K2-02) — Pemeriksaan Respons Aktual Pasca-Adaptasi {#ai009}
+
+"Ya, itu menjaga keteraturan prosedur kita. Karena daftar kode `Req-ID` kamu siapkan tertulis di dokumen bersama, jadwal jam 12.00 tidak dibongkar, dan revisi tenggat ke jam 22.00 dicatat resmi, saya tetap bisa bekerja sesuai urutan. Dua tabel pertama saya kirim tepat pukul 12.00, lalu kelima tabel lengkap dengan `Req-ID` saya serahkan maksimal pukul 22.00."
+
+### AI010 — Fasilitator — Pertanyaan Refleksi Relasional {#ai010}
+
+Simulasi dan uji ulang selesai. Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, apa bukti responsnya, strategi mana yang efektif atau berisiko, serta bagaimana transfer dan batas penerapannya?
+
+### U008 — Mahasiswa — Refleksi Kritis dan Lesson Learned {#u008}
+
+Pesan yang paling membantu rasa dipercaya dan dipedulikan adalah penghormatan atas rekam jejak ketertiban Budi tanpa memaksakan obrolan emosional di [U002](#u002), pengakuan jujur atas koreksi dugaan dan ketimpangan 9 vs 4 tabel di [U003](#u003), tindakan konkret mengambil alih 4 tabel + menyusun panduan tertulis di [U004](#u004), serta melindungi jadwal Tahap 1 dan mengambil alih penyusunan daftar `Req-ID` pada uji ulang di [U007](#u007). Buktinya terlihat pada pergeseran respons Budi dari defensif pada [AI002](#ai002) menjadi terbuka menguraikan data beban pada [AI003](#ai003), menerima pembagian tertulis di [AI006](#ai006), dan tetap tenang serta mematuhi jadwal saat muncul perubahan mendadak di [AI009](#ai009).
+
+Pendekatan awal yang berisiko adalah mengubah metode pembagian kelompok per bab menjadi per modul tanpa menyiapkan perbandingan bobot dan panduan tertulis terlebih dahulu ([U003](#u003)). Selain itu, jika pada [U007](#u007) saya meminta Budi langsung membongkar 2 tabel sebelum pukul 12.00 demi mengejar pengumuman baru, rasa percaya dan keteraturan kerjanya akan langsung terganggu.
+
+Strategi menjembatani metode lama dengan metode baru lewat perbandingan kuantitatif, SOP ringkas + contoh terisi, serta perubahan jadwal tertulis yang resmi sangat efektif ditransfer ke lingkungan tim yang menuntut kepatuhan mutu, dokumentasi, atau transisi SOP operasional. Namun batas penerapannya jelas: struktur tertulis yang sangat terperinci **tidak selalu cukup atau efisien** apabila diterapkan pada rekan yang membutuhkan ruang eksplorasi ide kreatif bebas di tahap awal (*brainstorming*) atau pada situasi lapangan yang membutuhkan keputusan sangat cepat tanpa sempat menyusun dokumen panjang.
+
+Saya memisahkan secara jujur bahwa seluruh komitmen pada [AI006](#ai006) dan [AI009](#ai009) adalah kesepakatan dalam simulasi teks; kualitas isi kelima tabel nyata dan ketepatan waktu unggah di dunia sebenarnya belum diuji di luar sesi ini.
+
+### AI011 — Fasilitator — Konfirmasi Ringkasan Akhir dan Batas Bukti {#ai011}
+
+Apakah Anda mengonfirmasi bahwa seluruh transkrip [U001](#u001)–[U008](#u008), evaluasi, dan batas bukti simulasi teks Sesi 2b ini sudah akurat?
+
+### U009 — Mahasiswa — Konfirmasi Formal Akhir {#u009}
+
+Saya, Fakhri Athallah Dwi Andeo (18225029), mengonfirmasi bahwa seluruh transkrip percakapan, koreksi dugaan, adaptasi uji ulang, dan refleksi Sesi 2b di atas sudah akurat. Saya mengakui batas bukti bahwa sesi ini adalah simulasi teks tanpa observasi nonverbal dan tanpa pelaksanaan pengumpulan berkas nyata di luar percakapan.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
+Tujuan sesi tercapai dalam ruang lingkup simulasi teks: keberatan prosedural dan ketimpangan bobot Budi teridentifikasi secara faktual ([U002](#u002), [AI003](#ai003)), porsi kerja diseimbangkan disertai panduan 4 langkah tertulis ([U004](#u004), [AI006](#ai006)), dan perubahan syarat mendadak pada uji ulang terselesaikan tanpa merusak jadwal Tahap 1 ([U007](#u007), [AI009](#ai009)). Hasil ini merupakan kesepakatan simulasi, bukan bukti penyelesaian dokumen tugas di dunia nyata.
+
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Budi memandang perubahan alur pembagian kerja sebagai ancaman (*Threat*) terhadap ketertiban dan keadilan beban kerja. | Perubahan dipandang terkelola dan menjadi peluang (*Opportunity*) penyelesaian tepat waktu setelah bobot disetarakan serta prosedur ditulis secara baku. | U002, U003, AI003 | Terbukti dari kesediaan menerima format baru yang terstruktur |
-| Attitude | Hati-hati, kaku terhadap prosedur lama, dan menolak perubahan yang dianggap tidak terukur. | Kooperatif, menghargai transparansi perbandingan beban, dan memegang teguh komitmen jadwal tertulis. | AI001 -> AI003, AI005 | Perubahan sikap teramati melalui kesepakatan bertahap |
-| Knowledge | Menguasai prosedur lama (pembagian per bab), namun belum memahami alasan perubahan dan belum melihat perbandingan bobot antar-anggota. | Memahami rasionalitas rubrik baru, perbandingan kuantitatif jumlah tabel (5 vs 4 tabel), serta urutan 4 langkah pengisian. | U002, U003 | Klarifikasi fakta dan dokumen acuan tertulis |
-| Skill | Operasional baik pada cara lama, namun terhambat memulai cara baru karena ketiadaan panduan dan tenggat tertulis. | Mampu menjalankan prosedur baru secara tertib termasuk mengintegrasikan penambahan kolom `Req-ID` dengan panduan tertulis. | U003, U005, AI005 | Teruji pada kesepakatan awal dan adaptasi uji ulang |
+| Kesimpulan SWOT | Budi memandang perubahan format kerja sebagai ancaman terhadap ketertiban dan keadilan beban. | Perubahan dipandang terkelola dan adil setelah bobot disetarakan (5 tabel) serta prosedur dan revisi dicatat tertulis. | [U004](#u004), [AI006](#ai006), [AI009](#ai009) | Respons simulasi teks; kualitas isi tabel nyata belum diamati |
+| Attitude | Hati-hati dan menolak perubahan yang tidak terukur; komunikator sempat keliru mengira penolakan sekadar enggan berubah. | Kooperatif, saling menghargai komitmen, dan tenang menghadapi perubahan aturan eksternal. | [AI002](#ai002) → [AI006](#ai006), [AI009](#ai009) | Teramati dari perubahan respons teks |
+| Knowledge | Menguasai pembagian lama per bab tetapi belum melihat alasan rubrik baru dan perbandingan beban kuantitatif. | Memahami alasan rubrik per modul, perbandingan beban (5 vs 4–5 tabel), panduan 4 langkah, serta pemetaan `Req-ID`. | [U003](#u003), [U004](#u004), [U007](#u007) | Klarifikasi faktual dalam transkrip |
+| Skill | Operasional tertib pada cara lama, namun terhambat memulai format baru tanpa pedoman tertulis. | Mampu menjalankan transisi bertahap dan mengintegrasikan pembaruan `Req-ID` pada Tahap 2 secara teratur. | [U005](#u005), [U007](#u007), [AI009](#ai009) | Kesiapan simulasi; pelaksanaan pengisian tabel riil di luar sesi |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| E1 (U001 / AI001) | Budi menolak perubahan cara kerja dan merasa pembagian tidak terukur (A-Hati-hati/skeptis pada perubahan). | Mengapresiasi kedisiplinan Budi dan menanyakan bagian mana yang dirasa kurang terukur tanpa menyalahkan. | Budi mengungkapkan keberatannya bahwa cara lama per bab sudah jelas, sedangkan cara baru tidak terukur. | Rasa aman terjaga; hambatan A teridentifikasi secara spesifik. | Menghindari paksaan emosional; beralih ke perbandingan faktual dengan prosedur lama. |
-| E2 (U002, U003 / AI002, AI003) | Budi membutuhkan perbandingan bobot kerja (K) serta panduan dan tenggat tertulis (S). | Membandingkan jumlah tabel secara kuantitatif, memangkas beban Budi dari 9 menjadi 5 tabel, serta memberikan panduan 4 langkah dan jadwal 2 tahap tertulis. | Budi menerima pembagian baru dan berkomitmen penuh pada jadwal jam 12.00 dan 21.00. | Hambatan K dan S teratasi melalui kejelasan prosedur tertulis; syarat Action terpenuhi. | Mengunci kesepakatan dalam dokumen tertulis bersama. |
-| E3 (U005 / AI004, AI005) | Uji ulang: pengumuman kolom tambahan `Req-ID` mengancam keteraturan jadwal tertulis. | Menyediakan daftar referensi `Req-ID` siap pakai, menjaga jadwal Tahap 1 tetap utuh, dan merevisi tenggat Tahap 2 secara tertulis (+1 jam). | Budi tenang, mengirim Tahap 1 tepat waktu, dan menyanggupi Tahap 2 pukul 22.00. | Kepercayaan dan kesiapan operasional bertahan stabil di tengah perubahan eksternal. | Mengambil alih beban pembuatan kode referensi agar prosedur kerja target tetap sederhana. |
+| E1 ([AI002](#ai002), [U002](#u002), [AI003](#ai003)) | Budi bertahan pada cara lama ("Cara sekarang sudah jelas. Mengapa harus berubah?"). | Mengapresiasi ketertiban kerja Budi dan bertanya terbuka letak ketidakjelasan ukuran. | Budi mengungkap ketimpangan 9 tabel vs 4 tabel dan ketiadaan panduan urutan. | Defensivitas turun; hambatan A dan K terungkap dengan angka konkret. | Mengakui kelalaian tim dan mengoreksi dugaan awal di [U003](#u003). |
+| E2 ([U003](#u003), [AI004](#ai004)) | Budi membutuhkan kejelasan syarat tertulis agar mau beralih (S). | Menjelaskan alasan rubrik baru, mengoreksi dugaan diri, dan menanyakan syarat tertulis yang dibutuhkan Budi. | Budi menyebut 3 syarat: keseimbangan bobot, panduan + contoh, dan tenggat tertulis. | Hambatan S terdefinisi konkret. | Merancang penyeimbangan 9 → 5 tabel dan panduan 4 langkah. |
+| E3 ([U004](#u004), [U005](#u005), [AI005](#ai005), [AI006](#ai006)) | Budi menilai pembagian baru adil jika jadwal dan PIC jelas. | Mengambil alih 4 tabel hilir secara transparan, menyusun panduan pukul 18.00, dan mengunci jadwal 12.00 & 21.00. | Budi menyetujui jadwal tertulis tanpa keberatan lanjutan. | Syarat *Action* terpenuhi secara tertulis. | Memisahkan fakta vs asumsi belum terbukti di [U006](#u006). |
+| E4 ([AI008](#ai008), [U007](#u007), [AI009](#ai009)) | Uji ulang: pengumuman kolom wajib `Req-ID` 30 menit sebelum Tahap 1 mengancam jadwal tertulis. | Menyusun daftar kode `REQ-01` s.d. `REQ-15` tertulis, melindungi Tahap 1 pukul 12.00, dan merevisi resmi Tahap 2 ke pukul 22.00. | Budi tetap tenang, mengirim Tahap 1 pukul 12.00, dan menyanggupi Tahap 2 pukul 22.00. | Kepercayaan dan ketertiban terjaga di tengah perubahan mendadak. | Mengambil alih beban penyusunan kode referensi agar prosedur target tetap sederhana. |
+
+*Perbandingan dugaan awal dengan profil tokoh:* Dugaan awal bahwa Budi sekadar enggan meninggalkan metode lama terbantahkan di [AI003](#ai003); penolakannya berakar pada beban timpang (9 vs 4 tabel) dan ketiadaan panduan serta jadwal tertulis—konsisten dengan konfigurasi fiktif K2-02 yang mengutamakan kepastian prosedur dan komitmen tertulis.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U001 | Mengakui rekam jejak tanggung jawab dan ketertiban Budi tanpa menuntut curhat pribadi. | Budi langsung menjelaskan keberatan proseduralnya secara lugas tanpa kemarahan personal. | Rasa aman meningkat dari Rendah ke Sedang. | Penghormatan pada etos kerja membuka saluran komunikasi yang sehat bagi rekan yang berorientasi tugas. |
-| U003 | Mengambil alih 4 tabel berlebih dan menuliskan panduan kerja yang rapi. | Budi menyetujui rencana kerja tanpa keraguan lebih lanjut. | Kepercayaan meningkat ke tingkat Tinggi. | Kepedulian konkret lewat keadilan beban kerja dan kepastian aturan terbukti jauh lebih efektif daripada bujukan verbal. |
-| U004, U005 | Menepati janji pemeriksaan dan langsung menyediakan daftar `Req-ID` tertulis saat ada perubahan mendadak. | Budi tetap kooperatif dan mengeksekusi tugas tepat waktu pada pukul 12.00. | Kepercayaan dan keterbukaan bertahan pada tingkat Tinggi. | Konsistensi tindakan menjaga stabilitas relasi kelompok di bawah tekanan tenggat. |
+| [U002](#u002) → [AI003](#ai003) | Menghargai rekam jejak konsistensi Budi tanpa memaksa cerita pribadi. | Budi langsung menjelaskan angka ketimpangan tabel secara lugas dan objektif. | Rasa aman: Rendah → Sedang; keterbukaan: Rendah → Tinggi. | Penghormatan atas etos kerja membuka dialog tanpa gesekan personal. |
+| [U004](#u004), [U005](#u005) → [AI006](#ai006) | Bantuan konkret mengambil alih 4 tabel berlebih, menyusun panduan tertulis, dan berkomitmen memeriksa tepat pukul 12.00. | Budi menerima pembagian dan berpegang pada jadwal tertulis. | Kepercayaan: Sedang → Tinggi. | Keadilan terukur dan ketepatan janji membangun kepercayaan lebih kuat daripada bujukan lisan. |
+| [U007](#u007) → [AI009](#ai009) | Melindungi pekerjaan Budi menjelang pukul 12.00 dan menyiapkan daftar `Req-ID` tertulis agar jadwalnya tidak kacau. | Budi mengonfirmasi prosedur tetap rapi dan melanjutkan pengerjaan tepat waktu. | Rasa dipedulikan & kepercayaan: bertahan Tinggi. | Konsistensi tindakan di tengah perubahan mendadak menjaga stabilitas relasi; indikator perilaku teks bukan ukuran motif batin. |
 
 ## Uji ulang dan pembelajaran
 
-Pada tahap uji ulang, muncul intervensi eksternal berupa penambahan kolom wajib `Req-ID` yang berpotensi memicu resistensi Budi terhadap perubahan mendadak. Dibandingkan respons awal di mana perubahan prosedur belum disertai panduan, pada uji ulang ini komunikator langsung mengantisipasi kebutuhan profil Budi (ISTJ/tertib prosedur) dengan menyediakan tabel pemetaan `Req-ID` tertulis, melindungi tenggat terdekat (pukul 12.00) agar tidak berubah, dan memperbarui tenggat malam secara resmi. Perbandingan ini menunjukkan kemampuan adaptasi komunikator dalam mempertahankan kepastian struktur bagi lawan bicara.
+Pada tahap uji ulang ([AI008](#ai008)), muncul perubahan syarat eksternal berupa tambahan kolom `Req-ID` hanya 30 menit sebelum tenggat Tahap 1—tepat menyentuh hambatan S Budi (kebutuhan pembagian dan tenggat tertulis). Adaptasi di [U007](#u007) berhasil karena (1) tidak membongkar tenggat terdekat yang tinggal 30 menit, (2) langsung menanggung penyusunan daftar kode referensi tertulis, dan (3) memperbarui tenggat Tahap 2 secara resmi dengan ruang negosiasi jika masih kurang. Respons aktual di [AI009](#ai009) menunjukkan stabilitas kerja tetap terjaga. Keterbatasannya, penyesuaian ini belum menguji keselarasan daftar kode `REQ-01` s.d. `REQ-15` dengan anggota kelompok lainnya di luar sesi.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U003, U005 | Tujuan penyelesaian tugas 48 jam dan keadilan pembagian kerja dijaga secara konsisten dan realistis. |
-| Persepsi dan validasi profil/status | 4 | U002, U003 | Mengenali secara presisi kebutuhan Budi akan perbandingan cara lama, ukuran beban kuantitatif, dan aturan tertulis. |
-| Pemilihan dan urutan repertoar | 4 | U001 -> U002 -> U003 -> U005 | Urutan logis dimulai dari validasi komitmen, klarifikasi komparasi bobot, penyusunan SOP tertulis, hingga mitigasi perubahan. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U003, U004, U005 | Kepedulian diwujudkan melalui pembagian beban yang adil, penepatan janji waktu review, dan dokumen acuan yang rapi. |
-| Evaluasi dan adaptasi | 4 | U005 | Merespons kendala tambahan kolom baru pada uji ulang dengan cepat melalui panduan referensi tertulis tanpa merusak jadwal utama. |
-| Refleksi dan lesson learned | 4 | Refleksi akhir | Mampu membandingkan secara tajam perbedaan pendekatan terhadap profil INTJ (Sesi 2a) dan profil ISTJ (Sesi 2b). |
+| Tujuan dan konteks | BT | [U001](#u001), [U004](#u004), [U005](#u005) | Menunggu moderasi dosen. Mengelola konflik tenggat 48 jam vs ketertiban prosedur dan keadilan beban dengan indikator operasional jelas. |
+| Persepsi dan validasi profil/status | BT | [U002](#u002), [U003](#u003), [U006](#u006) | Menunggu moderasi dosen. Melakukan *discovery* angka beban, mengoreksi dugaan keliru, dan memisahkan fakta vs asumsi. |
+| Pemilihan dan urutan repertoar | BT | [U002](#u002) → [U003](#u003) → [U004](#u004) → [U005](#u005) → [U007](#u007) | Menunggu moderasi dosen. Urutan sistematis: apresiasi tanggung jawab, *discovery*, koreksi dugaan, komparasi & panduan tertulis, kontrak jadwal, hingga revisi resmi uji ulang. |
+| Eksekusi jelas, peduli dan konsisten | BT | [U004](#u004), [U005](#u005), [U007](#u007) | Menunggu moderasi dosen. Eksekusi verbatim tertib, transparan soal kapasitas sendiri, bebas *overclaim*, dan konsisten menepati struktur tertulis. |
+| Evaluasi dan adaptasi | BT | [U006](#u006), [AI008](#ai008), [U007](#u007), [AI009](#ai009) | Menunggu moderasi dosen. Memuat evaluasi sementara dan adaptasi uji ulang hambatan S dengan pemeriksaan respons aktual. |
+| Refleksi dan lesson learned | BT | [U008](#u008), [U009](#u009) | Menunggu moderasi dosen. Merujuk ID giliran spesifik, menilai risiko proses awal, memaparkan transfer & batas penerapan, serta konfirmasi batas bukti. |
 
-**Nilai sesi:** 100 (Jumlah skor: 24 / 24 × 100). Usulan skor AI memerlukan moderasi dosen.
+*Catatan penilaian:* Seluruh skor dimensi ditulis **BT** (Belum Ditetapkan) menunggu penilaian dan moderasi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Sebelumnya saya menganggap semua rekan yang terlambat mengumpulkan tugas memiliki masalah yang sama. Dari perbandingan Sesi 2a (Dimas) dan Sesi 2b (Budi), saya menyadari bahwa meskipun skenario masalahnya identik, akar hambatannya berbeda: Dimas membutuhkan *otonomi ruang kerja dan kontrak antarmuka (interface)*, sedangkan Budi membutuhkan *perbandingan terukur dengan prosedur lama, panduan langkah kerja, serta tenggat tertulis*.
-- **Stimulus efektif/tidak efektif:** Stimulus yang menghambat bagi Budi adalah mengubah cara kerja secara tiba-tiba tanpa ukuran yang jelas atau menuntut kedekatan emosional yang berlebihan. Stimulus yang efektif adalah perbandingan kuantitatif (jumlah tabel lama vs baru), penyusunan contoh panduan 4 langkah, dan ketepatan menuliskan kesepakatan jadwal.
-- **Pertumbuhan PASK/ASK diri:** Persepsi saya semakin tajam dalam membedakan kebutuhan rekan yang berorientasi konsep-otonomi vs rekan yang berorientasi prosedur-ketertiban. Keterampilan saya meningkat dalam menerjemahkan perubahan tugas menjadi SOP tertulis yang mudah diikuti.
-- **Relasi:** Terhadap rekan yang menjunjung komitmen dan prosedur seperti Budi, rasa dipercaya dan dipedulikan dibangun melalui kejelasan aturan, pembagian beban yang terukur, dan ketepatan menepati janji, bukan lewat basa-basi emosional.
-- **Pelajaran untuk situasi berikutnya:** Ketika memperkenalkan metode kerja baru di dalam tim, selalu sertakan jembatan perbandingan dengan metode lama dan sediakan panduan tertulis sejak awal.
+- **Dugaan yang dikoreksi:** Pada [U003](#u003), saya mengoreksi dugaan bahwa Budi kaku menolak cara baru; data [AI003](#ai003) menunjukkan masalah nyatanya adalah ketimpangan beban (9 vs 4 tabel) dan ketiadaan panduan tertulis.
+- **Stimulus efektif dan pendekatan berisiko:** Stimulus yang efektif adalah perbandingan kuantitatif cara lama vs baru ([U004](#u004)), penyediaan panduan + contoh terisi, dan perlindungan tenggat Tahap 1 saat uji ulang ([U007](#u007)). Pendekatan yang berisiko adalah mengubah format kerja tanpa jembatan perbandingan atau memaksa pembongkaran tugas 30 menit sebelum tenggat.
+- **Perubahan ASK diri dan relasi:** Saya semakin memahami bahwa terhadap rekan yang berorientasi keteraturan, kepedulian paling bermakna ditunjukkan lewat keadilan beban yang terhitung dan komitmen dokumen tertulis, bukan dorongan emosional.
+- **Transfer dan batas penerapan:** Pola komparasi beban dan SOP bertahap efektif untuk koordinasi tim berstandar mutu ketat, tetapi **tidak memadai** bila dipakai secara kaku pada tahap eksplorasi ide kreatif awal atau situasi yang menuntut improvisasi instan.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator dan cara evaluasi | Status |
 |---|---|---|---|---|---|
-| Pemeriksaan 2 tabel verifikasi Tahap 1 | Mahasiswa & Budi | H-36 (Pukul 12.00 WIB) | Dokumen panduan 4 langkah | Format 2 tabel sesuai acuan | Terlaksana dalam simulasi |
-| Pengumpulan 5 tabel lengkap dengan kolom Req-ID | Budi | H-26 (Pukul 22.00 WIB) | Daftar referensi Req-ID tertulis | 5 tabel terisi lengkap dan valid | Terjadwal dalam rencana |
+| Unggah daftar referensi `REQ-01` s.d. `REQ-15` & panduan Versi 1.1 | Mahasiswa (Fakhri) | Hari ke-2, pukul 11.50 WIB | Dokumen bersama tim | Daftar kode lengkap dan dapat diakses Budi sebelum pukul 12.00 | Rencana dalam simulasi |
+| Pemeriksaan 2 tabel Tahap 1 (format awal) | Budi & Mahasiswa | Hari ke-2, pukul 12.00–12.30 WIB | Panduan 4 langkah | 2 tabel sesuai urutan kolom baku | Rencana (belum terlaksana nyata) |
+| Pengumpulan 5 tabel lengkap dengan kolom `Req-ID` | Budi | Hari ke-2, pukul 22.00 WIB | Daftar referensi `Req-ID` | 5 tabel lengkap terverifikasi tanpa kolom kosong | Rencana (belum terlaksana nyata) |
 
-*Batas bukti:* Seluruh interaksi dilakukan dalam bentuk teks simulasi; ekspresi nonverbal tidak teramati dan pelaksanaan riil di luar ruang simulasi merupakan proyeksi rencana kerja.
+*Batas bukti:* Seluruh interaksi merupakan simulasi berbasis teks dengan tokoh fiktif; aspek nonverbal, sinkronisasi anggota tim lainnya, serta kualitas pengisian tabel nyata belum terverifikasi di luar simulasi.
 
 ## Bobot dan nilai akhir UTS
 
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | Belum Dinilai |
-| Sesi 2a | 18% | Belum Dinilai |
-| Sesi 2b | 18% | Belum Dinilai |
-| Sesi 3a | 18% | Belum dilaksanakan |
-| Sesi 3b | 18% | Belum dilaksanakan |
+| Makalah pra-UTS (`paper.qmd`) | 10% | Menunggu nilai dosen (skala 0–100) |
+| Sesi 1 | 18% | BT |
+| Sesi 2a | 18% | BT |
+| Sesi 2b | 18% | BT |
+| Sesi 3a | 18% | BT |
+| Sesi 3b | 18% | BT |
 | **Total** | **100%** | **Belum dihitung** |
 
-**Ringkasan Kasus 2 (Rata-rata Sesi 2a dan 2b):** 100 (Kontribusi Kasus 2 = 36% dari nilai UTS).
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia lengkap.
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. BT berarti belum dapat ditetapkan (bukan nol) dan bobot tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia serta selesai dimoderasi dosen.
